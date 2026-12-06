@@ -1,267 +1,306 @@
 {
   "schema_version": 1,
-  "id": "test-20261206T022626Z",
-  "cutoff_at": "2026-12-06T02:24:02+00:00",
-  "written_at": "2026-12-06T02:26:26+00:00",
-  "manuscript": "まずは、社会・暮らしのニュースです。\n\n西日本で、12月としては異例の大雨。\n6日、西日本を中心に大雨となり、気象庁が土砂災害や川の増水への警戒を呼びかけています。午前中には、福岡県添田町で1時間に70ミリを超え、山口県萩市でも60ミリを超える雨を観測し、それぞれの地点の12月の記録を更新しました。日本の南で高気圧が強まり、梅雨の時期に匹敵する暖かく湿った空気が前線へ流れ込んでいます。前線の影響は8日にかけて続く見込みで、西日本では8日にかけて、北陸では6日、浸水や土砂災害などへの警戒が必要です。\n\n109シネマズ、新たに会員情報の漏えいの可能性。\n東急レクリエーションは5日、109シネマズのポイント会員情報、およそ170万件が漏れた可能性が高いと発表しました。氏名や住所、メールアドレスに加え、パスワードも対象で、カードなどの決済情報は含まれていません。今回の件数は、2日に発表した分とは別です。同社はチケット販売などのウェブサービスを止めており、8日と9日は全劇場を休館します。10日以降の営業や販売は、方針が決まり次第知らせるとしています。\n\n楽天証券、情報漏えいの原因と補償の考え方を公表。\n楽天証券は4日の追加報告で、システムの試験用の環境から、顧客情報が持ち出された経緯を説明しました。本物の顧客データを、氏名などを置き換えずに使っていたうえ、不正な通信を遮る仕組みを通らずに接続できる設定が残っていました。試験用という名前でも、本物の情報を置けば、漏れた際の被害は本番と同じです。会社は、この事案が原因で預かり資産に被害が出た場合、個別の事情に応じて補償を検討するとしています。報告時点では、口座への不正アクセスや不正取引は確認されていません。\n\n続いて、政治のニュースです。\n\n消費減税法案、7日に首相出席で参院質疑。\n食料品の消費税を減らす法案は、7日、参議院の特別委員会で、高市総理大臣も出席して質疑が行われます。与党は11日までの成立を目指していますが、参議院では過半数の議席を持たず、一部の野党の賛成も必要です。衆議院を通った法案も、それだけで成立したわけではなく、今回は参議院での審議と賛成の確保が残っています。議員定数を減らす法案は、そのあとに審議が始まる見通しで、与党内には会期延長が避けられないとの見方があります。\n\n労組系の政治団体、今年も議員会館で資金集め。\nNECグループ連合政治活動委員会は5日、今年10月にも、参議院議員会館で政治資金パーティーを開いていたと明らかにしました。議員会館での開催は、内規に違反するとしています。団体の説明では、国民民主党の平戸航太参議院議員の事務所には、政治研修会の会場確保を依頼し、パーティーを開くことは伝えていませんでした。平戸氏が参加したのは研修会だけで、その後のパーティーには議員も官僚も参加していないということです。今回問われているのは、参加者だけでなく、資金集めに会館を使ったという施設利用のルールです。\n\n続いて、国際・安全保障のニュースです。\n\n米軍のF16が墜落、パイロットは救出。\nアメリカ軍のF16戦闘機が4日、ホルムズ海峡付近で墜落しました。米中央軍は、オマーン沖で緊急脱出したパイロットの救出に成功し、健康状態は良好だとしています。イラン軍は5日、別の米軍機のミサイルによる誤射だったと主張しました。一方、米側は原因を調査中で、CNNもイラン側の説明を独自には確認できていません。救出という確認された出来事と、墜落原因についての当事者の主張は、分けて捉える必要があります。この海峡では、船の通航を管理しようとするイランと、海上封鎖を続けるアメリカの対立が続いています。\n\n核兵器禁止条約の会議、政治宣言を採択。\n国連で開かれた核兵器禁止条約の初めての再検討会議が4日、政治宣言を採択して閉幕しました。宣言は、核兵器の完全な廃絶を求め、核兵器で相手を思いとどまらせる「核抑止」に異議を唱えています。近代化した核兵器とAIなどの技術が組み合わさり、危険が高まることにも懸念を示しました。条約には101の国と地域が署名または批准していますが、核保有国や、アメリカの核の傘に頼る日本は加わっていません。宣言は条約に参加する側の意思を示すもので、核保有国の廃絶合意とは異なります。\n\n続いて、経済・家計のニュースです。\n\nアメリカの雇用、11月はほぼ横ばい。\nアメリカ労働省が4日に発表した11月の雇用統計は、農業以外で働く人が前月より6000人減り、市場が予想した9万人の増加を下回りました。一方、失業率は4.0パーセントで、前月から0.1ポイント下がりました。この2つの数字は、企業への調査で数える雇用と、家庭への調査で調べる失業という、別の調査に基づいています。仕事を探す人が減ると、雇用が大きく増えなくても失業率は下がります。今回は過去2か月の雇用も合わせて7万8000人下方修正されており、最新の1か月だけでなく、修正後の流れも判断材料になります。\n\n黒田前総裁、消費減税による物価上昇に懸念。\n黒田東彦・前日銀総裁は共同通信の取材に、食料品の消費税を下げると消費が刺激され、物価上昇がかえって強まる恐れがあるとの見方を示しました。減税で店頭の支払額を下げる効果と、買い物が増えて価格を押し上げる効果は、別の動きです。日銀は、税率変更で一時的に動く物価だけでなく、その影響を除いた基調を重視しています。黒田氏は、物価上昇が強まれば日銀がさらに金利を上げる可能性に言及しました。これは前総裁の見解で、今月の会合での利上げが決まったという発表ではありません。\n\n大型クロマグロの漁獲枠、25パーセント拡大。\n水産庁は5日、太平洋クロマグロの国際会議で、日本の大型魚の漁獲枠を25パーセント増やす案が、正式に採択されたと発表しました。対象は30キロ以上の魚で、来年と再来年の年間枠は、およそ1万500トンになります。一方、30キロ未満の小型魚の枠は6パーセント減らします。同じマグロでも、大型と小型では管理する枠が別で、全体を一律に増やす決定ではありません。来年からは、資源量に応じて2年ごとに漁獲枠を自動調整する方式も導入します。\n\n最後は、企業・AIのニュースです。\n\nホンダ、四竈氏の社長昇格へ調整。\nホンダが、四竈真人取締役を来春にも社長に昇格させる人事を固めたことが、5日、読売新聞などの取材で分かりました。三部敏宏社長は会長に就く方向で、正式には今月の取締役会で決めます。四竈氏は、自動運転や、次世代車「SDV」の開発を率いてきました。この次世代車は、購入後もソフトの更新で機能を高める仕組みです。ホンダはハイブリッド車の販売などで業績が回復する一方、中国では不振が続き、競争力の立て直しを進めています。\n\nエヌビディア、四半期報告の提出を延期。\nエヌビディアは4日、アメリカの証券当局に、四半期報告を期限内に出せないと届け出ました。経営幹部の利益相反などの調査に関連し、財務報告を支える社内管理に重大な不備があったと説明しています。関係情報が会計の責任者に届かず、内部通報も適切に引き継がれなかったということです。会社は、過去の財務諸表の数値に誤りは生じていない一方、誤りを防ぎ見つける仕組みに問題があるとしています。決算の数字そのものと、数字を信頼できるようにする管理体制は、分けて確認する必要があります。報告は延長期間内に提出する意向です。\n\nOpenAIとアンソロピック、暗号の弱点を発見。\nOpenAIとアンソロピックは5日、未公開のAIモデルを試す中で、インターネットを守る暗号技術の弱点を、それぞれ発見したと共同発表しました。弱点は暗号の土台となる数学にあるもので、一般の人への差し迫った脅威ではないと説明しています。別の数学の原理を使う、新しい耐量子暗号の標準には影響しないとしています。従来の暗号を長く使うより、弱点を受け継がない別の原理の暗号へ移すことを、両社は勧めています。両社は自社システムの移行を前倒しし、来年上半期までに進める方針です。\n\nYouTube、完全AI楽曲の収益分配を変更。\nYouTubeは、すべてをAIで生成した楽曲を、音楽の有料契約から得る収益の分配対象から外す取り組みを、段階的に始めています。人が作った音楽へ、より多くを還元する狙いです。楽曲を配信できるかどうかと、有料契約の収益を受け取れるかどうかは別で、今回の変更は配信の一律禁止ではありません。また、参加アーティストの歌声をAIでまねたコンテンツを探すツールも提供し始めました。見つかったものを削除するよう求めるか、そのまま残すかは、本人側が選べます。対象地域や導入の完了時期は示していません。",
+  "id": "test-20261206T221301Z",
+  "cutoff_at": "2026-12-06T22:11:52+00:00",
+  "written_at": "2026-12-06T22:13:01+00:00",
+  "manuscript": "まずは、政治・安全保障のニュースです。\n\n政治資金の電子提出、全面移行へ課題。\n国会議員関係の政治団体について、収支報告書をすべてオンラインで提出した議員が、調査対象632人のうち133人にとどまったと共同通信が6日に報じました。2025年分の報告書を調べた結果で、499人は少なくとも一つの団体で紙の提出が残っていました。電子提出は現在の努力義務から、来年は完全な義務へ変わります。背景には、2028年4月までに政治資金のデータベースを動かす計画があります。データで集めることは、収支を検索し、団体同士を比べやすくするための土台になります。\n\n非核三原則の例外を巡り、与野党が討論。\n自民党の小林鷹之政調会長は6日のNHK番組で、緊急時の核兵器持ち込みを認める例外を、安全保障関連3文書に明記する可能性を排除していないと述べました。論点は、非核三原則のうち、日本へ核兵器を「持ち込ませず」とする部分です。公明党の中野洋昌政調会長は、被爆国として核軍縮や核廃絶を進める役割を主張しました。国民民主党と共産党も例外に反対し、日本維新の会は緊急時の判断を先送りせず見直すべきだと訴えました。政府が例外を決定した段階ではなく、年内の文書改定に向けた政策の選択肢を巡る議論です。\n\n米国、日本の防衛費案に増額を要求。\n米国防総省の当局者が11月下旬の非公開会合で、日本側の防衛費案は不十分だと伝えていたと、共同通信が6日に報じました。対象は2027年度から5年間の予算規模です。日本政府の案は総額60兆円弱ですが、与党内でも増額幅の意見が分かれています。米側は同盟国に国内総生産、GDPの3.5％に当たる軍事支出を求めています。5年間を足した予算額と、経済規模に対する比率は、物差しが異なる数字です。増額要求の大きさを捉える際には、期間と計算の基準をそろえる必要があります。\n\n続いて、経済・家計のニュースです。\n\n食料品減税、2年後の税率復元が争点。\n自民党の小林政調会長は6日、食料品の消費税率を下げる措置について、2年後には元へ戻す制度設計が必要だとの考えを示しました。政府が提出している法案は、来年4月から2年間、飲食料品の税率を現在の8％から1％に引き下げる内容です。2029年4月から所得に応じた「就業者負担軽減支援金」を本格導入するまでの、つなぎに位置づけられています。家計支援の方法を、商品の税率を下げる仕組みから、所得を基準に支える仕組みへ移す構想です。一方、野党からは税率を戻すことへの反発が出ています。減税の期間と終了条件を含め、法案審議が続きます。\n\n米国株、主要取引所で23時間取引へ。\nニューヨーク証券取引所傘下の電子取引所やナスダックなどが、米東部時間6日夜、日本時間のきょう7日午前から、株式の売買時間を1日23時間へ広げます。新たに加わる夜間の時間帯は、日本では午前11時から午後6時に当たります。国内のネット証券も順次、対応したサービスを始める予定です。外部の電子取引サービスに加え、主要取引所も夜間に参入する形です。ただ、時間が長くなることと、いつでも売買が成立しやすいことは別です。米国の夜間は参加者が少なくなりやすく、少ない注文で価格が大きく動くおそれがあります。\n\n続いて、社会・暮らしのニュースです。\n\n7日も広い範囲で雨、夜に強まる所も。\nウェザーニュースのきょう午前5時半の予報によると、停滞する前線の影響で、東北南部から西日本は雨が降りやすい一日です。関東では朝の雨がいったん弱まり、昼間は曇っても、夕方以降に再び降り出す見込みです。西日本も雨の範囲が広がり、中国・四国・近畿では夜に強まる所があるとしています。いったん雨がやむ地域でも、それまでに降った雨が多い場所では土砂災害への警戒が必要です。気温は九州や四国で20度を超える予想の一方、北海道は0度前後、東北北部も10度に届かない所が多い見込みです。\n\nNAHAマラソン、暑さで途中打ち切り。\n6日に開かれたNAHAマラソンは、競技の途中で打ち切られました。大会本部は午後0時30分に判断し、0時45分に競技を終了しています。公式発表による理由は、暑さ指数が判断基準に達したことと、熱中症などが平年より多く、医療体制が逼迫するおそれが高まったことです。気象の指標に加え、救護を続けられるかどうかも判断材料になりました。午後0時20分までに中間点を通過した参加者には、中間点までの記録を記した完走証とメダルを渡すと案内しています。完走証という名前でも、今回載る記録は中間点までのものです。\n\n前橋の住宅地でクマ駆除、2人が軽傷。\n群馬県前橋市で6日、地下水路から逃げたとみられるクマが住民2人にけがを負わせ、市の判断による緊急銃猟で駆除されました。FM群馬によると、60代の女性と40代の男性が襲われ、いずれも軽傷とみられています。クマは午後、朝倉町の住宅敷地内で見つかり、市が緊急銃猟を実施しました。地下水路の出口ではわなが設置されていましたが、朝6時すぎに周囲の板を破って出る様子が監視カメラに映っていました。囲いを設けた水路からも移動していた経過が分かりました。市職員や警察、猟友会など100人以上が対応し、小川晶市長は、それまでの対応を検証する意向を示しました。\n\n続いて、国際情勢のニュースです。\n\nイスラエルで組閣報告、首相交代は信任投票へ。\nイスラエルの野党ヤシャルを率いるアイゼンコット元軍参謀総長が6日、連立政権の組閣を完了したとヘルツォグ大統領へ報告しました。10月の総選挙では、同氏とネタニヤフ首相のどちらの陣営も過半数を取れず、連立交渉が続いていました。数日以内に国会で信任投票が行われる見通しで、承認されればアイゼンコット氏が首相に就きます。組閣できると大統領へ報告する手続きと、議会が新政権を認める手続きは別です。現地メディアは、一部の政党との交渉が続き、アラブ系政党の閣外協力に頼る少数与党政権になる可能性も伝えています。\n\nガザへの攻撃、ハマス軍事部門トップ死亡。\nイスラエルは6日、ガザ地区への夜間の攻撃で、ハマスの軍事部門トップ、ナフェズ・サビフ氏を殺害したと発表しました。AFPに対しても、ハマスに近い複数の情報筋が死亡を確認しています。攻撃対象は高層住宅内の一室でした。イスラエル側は、同氏が民間人や兵士への攻撃に関わっていたと説明していますが、これはイスラエル側の主張です。イスラエルとハマスは2025年10月に停戦で合意したものの、その後もガザへの攻撃が繰り返されています。停戦合意が存在することと、現地で攻撃が止まっていることは、分けて確認する必要があります。\n\nレバノンで抗議続く、政府とヒズボラが対立。\nレバノンのヒズボラ指導者ナイム・カセム師が、政府の取り締まりに対する抗議を無期限に続けると表明したと、AFPが6日に報じました。支持者らは5日も街頭に出ており、抗議は5日連続となっています。発端には、政府が1日、押収したヒズボラ所有の爆発物を巡る問題を上級の司法機関へ付託したことがあります。サラム首相によると、それ以降の衝突で兵士や治安部隊員80人以上が負傷しました。AFPも首都で道路封鎖などを確認しています。指導部が平和的な抗議を掲げる一方、首相は一部参加者の行為を戦闘行為だと非難しており、抗議の手段を巡っても対立が深まっています。\n\nシューマー氏、2028年の上院選に不出馬。\nアメリカ上院の民主党トップ、シューマー院内総務が6日、次の2028年の選挙には立候補せず、引退すると表明しました。地元での会見で、世代交代を理由に挙げています。シューマー氏は2017年から院内総務を務め、今月1日にその役職へ再選されたばかりでした。院内総務という党内の指導役を選ぶことと、選挙区の有権者が上院議員を選ぶことは、別の選挙です。今回は次の議員選挙への不出馬を表明したもので、直ちに議員を辞めるという発表ではありません。党内の急進左派は、政権への対決姿勢や世代交代を求めていました。\n\n最後は、企業・AIのニュースです。\n\n米司法長官、エヌビディアに犯罪の証拠なし。\nブランチ米司法長官は6日、エヌビディアやフアン最高経営責任者が犯罪を犯したことを示す証拠は、現時点ではないと述べました。ABCの番組で、同社は捜査へ協力する相手であり、企業として責任を果たしていると評価しています。一方、司法省は高性能半導体が中国へ不正に流出した疑いを巡り、メガスピード・インターナショナルなどの捜査を続けています。長官は、仲介業者による虚偽説明や記録改ざんの解明が必要だとしています。製品が不正に運ばれた疑いと、その製造企業に犯罪の証拠があるかは、捜査上、別の問いになります。今回の発言は、捜査全体の終了や、今後の判断までを確定するものではありません。",
   "sources": [
     {
-      "title": "西日本で12月異例の大雨",
-      "url": "https://www.kobe-np.co.jp/news/zenkoku/compact/202612/0021109008.shtml"
+      "title": "政治資金報告書の電子提出",
+      "url": "https://kumanichi.com/articles/2065778"
     },
     {
-      "title": "109シネマズ新たに170万件漏えい可能性と8・9日休館",
-      "url": "https://www.watch.impress.co.jp/docs/news/2162284.html"
+      "title": "非核三原則例外を巡る与野党討論",
+      "url": "https://kumanichi.com/articles/2065649"
     },
     {
-      "title": "109シネマズ新たに170万件漏えい可能性と8・9日休館（一次資料・補足照合）",
-      "url": "https://www.tokyu-rec.co.jp/news/6102/"
+      "title": "米が日本の防衛費規模に不満伝達",
+      "url": "https://kumanichi.com/articles/2065779"
     },
     {
-      "title": "楽天証券原因第3報と被害補償検討",
-      "url": "https://www.rakuten-sec.co.jp/web/info/info20261204-02.html"
+      "title": "食料品減税の終了条件",
+      "url": "https://newsdig.tbs.co.jp/articles/withbloomberg/3137450?display=1"
     },
     {
-      "title": "参院で7日首相出席減税質疑",
-      "url": "https://news.tv-asahi.co.jp/news_politics/articles/000552974.html"
+      "title": "米主要取引所23時間化",
+      "url": "https://news.livedoor.com/article/detail/32994499/"
     },
     {
-      "title": "労組系政治団体26年10月も参院議員会館パーティー",
-      "url": "https://www.kobe-np.co.jp/news/zenkoku/compact/202612/0021107633.shtml"
+      "title": "7日の前線停滞と雨",
+      "url": "https://weathernews.jp/news/202612/070021/"
     },
     {
-      "title": "米F16墜落・パイロット救出・原因調査",
-      "url": "https://www.cnn.co.jp/usa/35255888.html"
+      "title": "NAHAマラソン途中打切り",
+      "url": "https://naha-marathon.jp/news/%E7%B7%8A%E6%80%A5%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/"
     },
     {
-      "title": "米F16墜落・パイロット救出・原因調査（一次資料・補足照合）",
-      "url": "https://www.afpbb.com/articles/biz/3665830?ctm_campaign=biz_news"
+      "title": "前橋でクマ駆除、2人軽傷",
+      "url": "https://www.fmgunma.com/fmgnews/?p=12855"
     },
     {
-      "title": "核禁条約初再検討会議政治宣言採択閉幕",
-      "url": "https://news.tv-asahi.co.jp/news_international/articles/000552952.html"
+      "title": "イスラエル組閣報告、信任投票へ",
+      "url": "https://newsdig.tbs.co.jp/articles/withbloomberg/3137910?display=1"
     },
     {
-      "title": "米11月雇用ほぼ横ばい・失業率4.0%",
-      "url": "https://www.newsweekjapan.jp/articles/-/342340"
+      "title": "イスラエル組閣報告、信任投票へ（独立報道との照合）",
+      "url": "https://newsdig.tbs.co.jp/articles/withbloomberg/3137908?display=1"
     },
     {
-      "title": "米11月雇用ほぼ横ばい・失業率4.0%（一次資料・補足照合）",
-      "url": "https://www.bls.gov/news.release/pdf/empsit.pdf#page=1"
+      "title": "ガザでハマス軍事部門トップ死亡",
+      "url": "https://www.afpbb.com/articles/biz/3665911?ctm_campaign=biz_news"
     },
     {
-      "title": "黒田前総裁減税の需要刺激とインフレ懸念",
-      "url": "https://news.livedoor.com/article/detail/32987037/"
+      "title": "ヒズボラ無期限抗議",
+      "url": "https://www.afpbb.com/articles/biz/3665909?ctm_campaign=biz_news"
     },
     {
-      "title": "クロマグロ大型25%増小型6%減正式採択",
-      "url": "https://news.livedoor.com/article/detail/32988782/"
+      "title": "シューマー氏次期上院選不出馬",
+      "url": "https://newsdig.tbs.co.jp/articles/withbloomberg/3137905?display=1"
     },
     {
-      "title": "ホンダ四竈氏社長昇格へ調整",
-      "url": "https://news.livedoor.com/article/detail/32985654/"
-    },
-    {
-      "title": "NVIDIA四半期報告提出遅延届",
-      "url": "https://www.cnn.co.jp/business/35255885.html"
-    },
-    {
-      "title": "NVIDIA四半期報告提出遅延届（一次資料・補足照合）",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
-    },
-    {
-      "title": "AI2社暗号弱点共同声明",
-      "url": "https://news.livedoor.com/article/detail/32990191/"
-    },
-    {
-      "title": "AI2社暗号弱点共同声明（一次資料・補足照合）",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
-    },
-    {
-      "title": "YouTube完全AI音楽のサブスク配分除外",
-      "url": "https://www.itmedia.co.jp/news/article/2612/05/2000003748/"
-    },
-    {
-      "title": "YouTube完全AI音楽のサブスク配分除外（一次資料・補足照合）",
-      "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/"
+      "title": "米司法長官NVIDIA現時点証拠なし",
+      "url": "https://newsdig.tbs.co.jp/articles/withbloomberg/3137909?display=1"
     }
   ],
   "edition": {
     "kind": "normal",
-    "story_count": 14
+    "story_count": 13
   },
   "listening_policy": "eight-minute-v1",
   "hosted_coverage": {
     "candidates": [
       {
+        "id": "political_reports",
+        "title": "政治資金報告書の電子提出",
+        "origin": "Kyodo",
+        "source_urls": [
+          "https://kumanichi.com/articles/2065778"
+        ],
+        "published_at": "2026-12-06T21:01:00+09:00",
+        "fact_notes": "632議員中133人が全団体オンライン、499人は紙を含む。2027年義務化、DB2028年4月まで運用予定。",
+        "ref": "turn491view0",
+        "body_verified": true,
+        "facts_verified": true,
+        "in_window": true,
+        "newsworthy": true,
+        "decision": "adopt"
+      },
+      {
+        "id": "nonnuclear",
+        "title": "非核三原則例外を巡る与野党討論",
+        "origin": "Kyodo",
+        "source_urls": [
+          "https://kumanichi.com/articles/2065649"
+        ],
+        "published_at": "2026-12-06T11:35:00+09:00",
+        "fact_notes": "小林政調会長が緊急持込例外の明記を選択肢から排除しないと発言。公明は軍縮、国民は堅持、共産は例外反対。政府決定ではない。",
+        "ref": "turn500view0",
+        "body_verified": true,
+        "facts_verified": true,
+        "in_window": true,
+        "newsworthy": true,
+        "decision": "adopt"
+      },
+      {
+        "id": "defense",
+        "title": "米が日本の防衛費規模に不満伝達",
+        "origin": "Kyodo",
+        "source_urls": [
+          "https://kumanichi.com/articles/2065779"
+        ],
+        "published_at": "2026-12-06T21:02:00+09:00",
+        "fact_notes": "11月下旬非公開会合で米側が2027年度以後5年日本案不十分と伝達と複数筋。日本案60兆円弱、与党内未合意。米GDP比3.5%要請。",
+        "ref": "turn490view0",
+        "body_verified": true,
+        "facts_verified": true,
+        "in_window": true,
+        "newsworthy": true,
+        "decision": "adopt"
+      },
+      {
+        "id": "tax",
+        "title": "食料品減税の終了条件",
+        "origin": "Bloomberg",
+        "source_urls": [
+          "https://newsdig.tbs.co.jp/articles/withbloomberg/3137450?display=1"
+        ],
+        "published_at": "2026-12-06T12:38:00+09:00",
+        "fact_notes": "小林氏6日2年後税率復元必要と発言。法案は2027年4月2年間8→1%、2029年4月支援金へつなぎ。野党反発、法案段階。",
+        "ref": "turn495view0",
+        "body_verified": true,
+        "facts_verified": true,
+        "in_window": true,
+        "newsworthy": true,
+        "decision": "adopt"
+      },
+      {
+        "id": "usmarket",
+        "title": "米主要取引所23時間化",
+        "origin": "Yomiuri",
+        "source_urls": [
+          "https://news.livedoor.com/article/detail/32994499/"
+        ],
+        "published_at": "2026-12-06T21:50:00+09:00",
+        "fact_notes": "米東部6日夜、日本7日午前から23h、夜間21～翌4時追加、日本11～18時。国内証券順次対応。薄商い変動リスクFINRA指摘。",
+        "ref": "turn497view0",
+        "body_verified": true,
+        "facts_verified": true,
+        "in_window": true,
+        "newsworthy": true,
+        "decision": "adopt"
+      },
+      {
         "id": "weather",
+        "title": "7日の前線停滞と雨",
+        "origin": "Weathernews",
+        "source_urls": [
+          "https://weathernews.jp/news/202612/070021/"
+        ],
+        "published_at": "2026-12-07T05:30:00+09:00",
+        "fact_notes": "7日東北南部～西日本雨、関東昼曇夕雨、西日本午後雨夜強まる所、九州四国20℃超予報、北日本冬の寒さ。既降雨多い地域土砂警戒。前日実測記事から新しい予報。",
+        "ref": "turn493view0",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
-        "source_urls": [
-          "https://www.kobe-np.co.jp/news/zenkoku/compact/202612/0021109008.shtml"
-        ]
+        "decision": "adopt"
       },
       {
-        "id": "109",
+        "id": "naha",
+        "title": "NAHAマラソン途中打切り",
+        "origin": "NAHA Marathon",
+        "source_urls": [
+          "https://naha-marathon.jp/news/%E7%B7%8A%E6%80%A5%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/"
+        ],
+        "published_at": "2026-12-06",
+        "fact_notes": "12:30判断12:45終了、暑さ指数基準到達と熱中症例増による医療逼迫恐れ。12:20まで中間点通過者に中間点記録の証・メダル。",
+        "ref": "turn492view0",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
-        "source_urls": [
-          "https://www.watch.impress.co.jp/docs/news/2162284.html",
-          "https://www.tokyu-rec.co.jp/news/6102/"
-        ]
+        "decision": "adopt"
       },
       {
-        "id": "rakuten",
+        "id": "bear",
+        "title": "前橋でクマ駆除、2人軽傷",
+        "origin": "FM GUNMA",
+        "source_urls": [
+          "https://www.fmgunma.com/fmgnews/?p=12855"
+        ],
+        "published_at": "2026-12-06",
+        "fact_notes": "6日朝地下水路脱出、60代女性40代男性軽傷。14:40頃市判断で住宅敷地ライフル5発駆除。100人以上対応、市長検証表明。",
+        "ref": "turn494view0",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
-        "source_urls": [
-          "https://www.rakuten-sec.co.jp/web/info/info20261204-02.html"
-        ]
+        "decision": "adopt"
       },
       {
-        "id": "diet",
+        "id": "israel",
+        "title": "イスラエル組閣報告、信任投票へ",
+        "origin": "JNN",
+        "source_urls": [
+          "https://newsdig.tbs.co.jp/articles/withbloomberg/3137910?display=1",
+          "https://newsdig.tbs.co.jp/articles/withbloomberg/3137908?display=1"
+        ],
+        "published_at": "2026-12-07T05:05:00+09:00",
+        "fact_notes": "6日アイゼンコットが組閣完了報告、数日以内信任投票見通し、承認なら首相交代。一部交渉継続アラブ系閣外協力可能性、10月選挙どちらも過半数なし。",
+        "ref": "turn499view0",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
-        "source_urls": [
-          "https://news.tv-asahi.co.jp/news_politics/articles/000552974.html"
-        ]
+        "decision": "adopt"
       },
       {
-        "id": "necp",
+        "id": "gaza",
+        "title": "ガザでハマス軍事部門トップ死亡",
+        "origin": "AFP",
+        "source_urls": [
+          "https://www.afpbb.com/articles/biz/3665911?ctm_campaign=biz_news"
+        ],
+        "published_at": "2026-12-06T16:53:00+09:00",
+        "fact_notes": "イスラエル6日攻撃でナフェズ・サビフ殺害発表、ハマス近い複数筋AFPに確認。高層住宅内一室、2025年10月停戦合意以後攻撃続く。",
+        "ref": "turn487view0",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
-        "source_urls": [
-          "https://www.kobe-np.co.jp/news/zenkoku/compact/202612/0021107633.shtml"
-        ]
+        "decision": "adopt"
       },
       {
-        "id": "f16",
+        "id": "lebanon",
+        "title": "ヒズボラ無期限抗議",
+        "origin": "AFP",
+        "source_urls": [
+          "https://www.afpbb.com/articles/biz/3665909?ctm_campaign=biz_news"
+        ],
+        "published_at": "2026-12-06T16:10:00+09:00",
+        "fact_notes": "5日カセム無期限抗議表明、5日連続デモ。1日の爆発物案件司法付託以降治安側80人以上負傷と首相。道路封鎖AFP確認、首相戦闘行為と非難。48h内重要継続の新しい報道。",
+        "ref": "turn489view0",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
-        "source_urls": [
-          "https://www.cnn.co.jp/usa/35255888.html",
-          "https://www.afpbb.com/articles/biz/3665830?ctm_campaign=biz_news"
-        ]
+        "decision": "adopt"
       },
       {
-        "id": "treaty",
+        "id": "schumer",
+        "title": "シューマー氏次期上院選不出馬",
+        "origin": "JNN",
+        "source_urls": [
+          "https://newsdig.tbs.co.jp/articles/withbloomberg/3137905?display=1"
+        ],
+        "published_at": "2026-12-07T04:16:00+09:00",
+        "fact_notes": "6日NY会見2028年選挙不出馬、世代交代理由、2017年から院内総務1日に再選、急進左派対決姿勢要求。今直ちに辞職ではない。",
+        "ref": "turn501view0",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
-        "source_urls": [
-          "https://news.tv-asahi.co.jp/news_international/articles/000552952.html"
-        ]
+        "decision": "adopt"
       },
       {
-        "id": "usjobs",
+        "id": "nvda_us",
+        "title": "米司法長官NVIDIA現時点証拠なし",
+        "origin": "Bloomberg",
+        "source_urls": [
+          "https://newsdig.tbs.co.jp/articles/withbloomberg/3137909?display=1"
+        ],
+        "published_at": "2026-12-07T03:57:00+09:00",
+        "fact_notes": "ブランチ6日ABCでNVIDIA/CEO犯罪証拠現時点なし、捜査協力評価。流出疑惑仲介メガスピード等捜査継続、仲介起訴。以前の会計問題と別の新司法発言。",
+        "ref": "turn496view0",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
-        "source_urls": [
-          "https://www.newsweekjapan.jp/articles/-/342340",
-          "https://www.bls.gov/news.release/pdf/empsit.pdf#page=1"
-        ]
-      },
-      {
-        "id": "kuroda",
-        "body_verified": true,
-        "facts_verified": true,
-        "in_window": true,
-        "newsworthy": true,
-        "source_urls": [
-          "https://news.livedoor.com/article/detail/32987037/"
-        ]
-      },
-      {
-        "id": "tuna",
-        "body_verified": true,
-        "facts_verified": true,
-        "in_window": true,
-        "newsworthy": true,
-        "source_urls": [
-          "https://news.livedoor.com/article/detail/32988782/"
-        ]
-      },
-      {
-        "id": "honda",
-        "body_verified": true,
-        "facts_verified": true,
-        "in_window": true,
-        "newsworthy": true,
-        "source_urls": [
-          "https://news.livedoor.com/article/detail/32985654/"
-        ]
-      },
-      {
-        "id": "nvidia",
-        "body_verified": true,
-        "facts_verified": true,
-        "in_window": true,
-        "newsworthy": true,
-        "source_urls": [
-          "https://www.cnn.co.jp/business/35255885.html",
-          "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
-        ]
-      },
-      {
-        "id": "crypto",
-        "body_verified": true,
-        "facts_verified": true,
-        "in_window": true,
-        "newsworthy": true,
-        "source_urls": [
-          "https://news.livedoor.com/article/detail/32990191/",
-          "https://openai.com/index/joint-statement-recent-advances-cryptography/"
-        ]
-      },
-      {
-        "id": "youtube",
-        "body_verified": true,
-        "facts_verified": true,
-        "in_window": true,
-        "newsworthy": true,
-        "source_urls": [
-          "https://www.itmedia.co.jp/news/article/2612/05/2000003748/",
-          "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/"
-        ]
+        "decision": "adopt"
       }
     ],
-    "elapsed_seconds": 360,
+    "elapsed_seconds": 635,
     "discovery_complete": true,
-    "coverage_gaps": [
-      "EUによるロシア攻撃非難の当該AFP本文取得不能",
-      "海外同性婚の尼崎市不服申立記事は有料部分未確認で除外"
-    ],
     "research_passes": 3,
     "publisher_origins": [
-      "ANN",
       "Kyodo",
       "AFP",
+      "ANN",
+      "FNN",
       "ITmedia",
+      "JNN",
       "Yomiuri",
-      "Mainichi",
-      "TBS",
-      "Impress Watch",
-      "CNN",
-      "Reuters"
+      "Bloomberg",
+      "Weathernews",
+      "FM GUNMA"
     ],
-    "examined_candidates": 43,
+    "examined_candidates": 38,
+    "coverage_gaps": [
+      "日銀利上げ方針・JNN世論調査は本文取得不能で不採用",
+      "主要AIの一般利用機能・FC・個人事業主は新規性確認不足で採用なし"
+    ],
     "exhaustion_reason": "",
     "expansion_attempted": false,
-    "manuscript_characters": 3606
+    "manuscript_characters": 3644
   }
 }
