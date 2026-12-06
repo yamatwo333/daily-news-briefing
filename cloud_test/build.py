@@ -147,6 +147,22 @@ def prepare_new_input(data):
     prepared = dict(data)
     prepared.setdefault("listening_policy", LISTENING_POLICY)
     validate(prepared)
+    if "hosted_coverage" in prepared:
+        if __package__:
+            from .daily_guard import coverage_decision
+        else:
+            from daily_guard import coverage_decision
+        evidence = dict(prepared["hosted_coverage"])
+        evidence["manuscript_characters"] = len(prepared["manuscript"])
+        decision = coverage_decision(**evidence)
+        if (not decision.get("write_input") or
+                decision.get("edition_kind") != prepared["edition"]["kind"] or
+                decision["verified_count"] != prepared["edition"]["story_count"]):
+            raise ValueError("ホスト型収集の確認記録と公開原稿が一致しません")
+        cited = {source["url"] for source in prepared["sources"]}
+        if any(not set(candidate["source_urls"]).issubset(cited)
+               for candidate in evidence["candidates"] if candidate["id"] in decision["verified_ids"]):
+            raise ValueError("確認した記事の出典が公開入力にありません")
     return prepared
 
 

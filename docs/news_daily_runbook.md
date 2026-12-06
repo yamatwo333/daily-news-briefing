@@ -6,6 +6,16 @@ the research and Japanese writing using the existing subscription. No paid API,
 other model, new schedule, Google Docs sync, credential access, or permission
 expansion. Public destination and repository remain unchanged.
 
+## 12月6日 配信を止めないための実行手順と原稿確認
+
+この節は以下のVM利用手順を、通常時とVM障害時に分ける。VM起動・接続だけの可用性エラー（executor configuration capabilitiesの照会失敗、selected environment unavailable等）では正式statusを再観測し、必要なら起動待ち合計180秒まで。その後も使えなければVMの操作を終了し、既存のホスト型検索・時計・正式GitHub接続で当日分を継続する。VMの権限やネットワーク設定は変更しない。これはサービス障害用の処理で、安全・認可の明示拒否や異常な権限設定は従来どおり該当操作を停止。VMで行わなかった検査・保存を実施済みと記録しない。
+
+VMを使えない場合も、正式時計で本日7時以後を確認して開始（早ければ既存の待機幅で時計を再確認）。本日の重複配信がないことを確認し、記事本文・出典・日付・事実を照合して同じ条件で原稿を作成する。書込直前に開始HEADと対象ファイルのSHAを再確認する。通常の入力に hosted_coverage を加える。値は daily_guard.coverage_decision の引数で、採用記事別の candidates（各id、body_verified、facts_verified、in_window、newsworthy、source_urls）、実 elapsed_seconds・research_passes・publisher_origins・examined_candidates 等。記事の出典は sources に含める。下書きの内容と事前判断を確認したうえで1回だけ保存し、正式読み戻しを行う。Actionsの新規入力検査で実文字数・記事数・出典とcoverage判定を照合し、合格した入力のみ音声化・公開する。詳細なエラー・照合はチャットの結果にも記録し、VM保存がないことだけで全停止しない。
+
+検索サービス全体の503（記事URLは未取得）は同じホスト型検索で30秒、90秒後に最大2回再確認。記事URL単位のエラーと安全・権限拒否にこの再試行を使わない。上限後は取得済みの確認可能な現在の情報で既存の編集基準を適用し、足りなければ未公開を報告。GitHub状態の監視で一時的な切断なら、書き込みを繰り返さず同じrunの状態を読み直す。公開成功はverify-publicationで判定する。
+
+原稿では主な記事のうち特に理解の助けが必要な話を選び、実際に読み上げる一文に「こういう仕組みなのか」「次はここを見ればいい」が分かる中身を持たせる。例えば「衆院を通過」を扱うなら、その段階では何が決まり、何がこれからかを当該法案に沿って言う。「争点です」「今後が焦点です」だけで終わる稿は書き直す。最終確認で異なる主な記事から実際の説明文を二つ抜き出し、聞き手が次のニュースにも使える知識を説明できるか確かめる。弱ければ公開前に書き直し、二つの抜粋は実行報告に残す（短縮版は該当本数まで）。音声にはラベルや重複のまとめを追加しない。
+
 ## 11月28日からの音声・原稿
 
 玄野武宏を通常の1.2倍で合成する。予約文に残る以前の速度指定はこの設定で更新する。音声8分前後・実測10分以内に合わせ、新しい原稿の目安は見出し込み3,350〜3,650字。題材・本数は重要度で選ぶ。編集時は、話の結論を最初の短い文に出し、背景の知識がないと分からない理由を次の文で一つ補う。数字や手続きが続くところは、どれが結論を理解するのに必要かを選ぶ。具体例は編集方針の11月28日節を参照。
@@ -284,7 +294,7 @@ authorization. Permission/budget/policy failures must not be disguised as transi
 
 Follow the workflow for the exact input commit. `checks`, `build`, `deploy`, and
 `verify-publication` must all succeed. Monitor with intervals no longer than
-45 seconds and a 15-minute limit after the write; no new monitoring task.
+45 seconds and a 45-minute limit after the write; no new monitoring task.
 GitHub's verification job fetches only this site's own fixed output files after
 deployment and compares current ID/times, script bytes/hash, source records,
 HTML edition ID, audio size/hash and duration. CDN propagation is bounded by

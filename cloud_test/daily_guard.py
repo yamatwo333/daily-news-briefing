@@ -130,6 +130,11 @@ def classify_fetch_error(error):
     if explicit:
         return {"action": "stop_operation", "retry_url": False,
                 "alternate_route": False, "reason": "explicit_tool_or_policy_denial"}
+    # A failed discovery query has no article URL to exclude.
+    if (error.get("kind") == "search_service" and
+            str(error.get("http_status")) == "503"):
+        return {"action": "retry_search_after_wait", "retry_url": False,
+                "alternate_route": False, "max_additional_attempts": 2}
     url_unavailable = re.search(
         r"(?:^|\n)URL https://\S+ is not accessible via this tool\.\s*$", text) is not None
     if (url_unavailable or "Failed to fetch restricted URL" in text or
