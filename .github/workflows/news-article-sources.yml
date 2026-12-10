@@ -1,0 +1,18 @@
+name: NEWS article sources
+on:
+  push:
+    branches: [news-cloud-test]
+    paths: [inbox/source-request.json]
+permissions:
+  contents: read
+jobs:
+  sources:
+    if: github.repository == 'yamatwo333/daily-news-briefing' && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Read publisher feeds and verify article pages
+        run: python3 scripts/news_public_sources.py
