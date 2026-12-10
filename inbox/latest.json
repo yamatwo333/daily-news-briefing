@@ -1,375 +1,249 @@
 {
   "schema_version": 1,
-  "id": "test-20261210T155350Z",
-  "cutoff_at": "2026-12-10T15:44:30+00:00",
-  "written_at": "2026-12-10T15:53:50+00:00",
-  "manuscript": "まずは、政治・安全保障のニュースです。\n\n北朝鮮、少なくとも2発の弾道ミサイル。\n防衛省は、北朝鮮が10日午後4時台に少なくとも2発の弾道ミサイルを発射し、日本海に落下したと推定されると発表しました。FNNが伝えています。弾道ミサイルは、ロケットで加速したあと、主に重力に従う軌道で飛ぶ兵器です。発射の把握に続き、飛んだ経路や落下地点の分析が必要になります。今回の落下場所も推定として示されており、確認が進んだ最終的な位置とは区別して受け止める段階です。\n\nプーチン氏、ウクライナ東部の制圧を主張。\nロシアのプーチン大統領は、ウクライナでの戦争の進み方が加速し、東部ドンバスの制圧は避けられないとの主張を示しました。BBCが10日に報じました。一方、FNNによると、年末の大規模記者会見では、北海道新聞の記者への言及はありませんでした。大統領の会見は、政権が何を主張し、何に答えるかを示す場です。制圧を避けられないとする言葉はロシア側の見解であり、その発言だけで現地の支配地域が変わったと確認されたわけではありません。\n\nFBI長官のモスクワ訪問、米司法長官が公表。\nアメリカのパテルFBI長官が週末にモスクワを訪れ、ロシア側の関係者と会ったと、ブランチ米司法長官が明らかにしました。BBCが10日に伝えています。FBIは、アメリカの連邦犯罪などを捜査する機関です。国同士の接触でも、首脳が会う外交と、捜査機関同士が会う協議では、窓口となる組織が異なります。\n\n続いて、社会・暮らしのニュースです。\n\n志賀原発2号機で弁が損傷。\n北陸電力は、志賀原子力発電所2号機のタービン建屋にある弁が損傷したと明らかにしました。FNNが10日夜に報じています。北陸電力は、発電所の安全性に問題はないと説明しています。タービンは、発電機を回すための設備です。発電所のトラブルでは、どの場所の、どの役割を持つ機器に異常が起きたかが、影響を捉える出発点になります。今回の安全性についての説明は、設備を運営する北陸電力によるものです。\n\nCygames、ゲーム利用データの漏えいを発表。\nゲーム会社のCygamesは10日、サーバーへの不正アクセスによって、一部のゲームで利用に関するデータが漏えいしたと発表しました。Impress Watchが報じています。不正アクセスは、権限のない侵入などの行為を指し、漏えいは、情報が外へ出た結果を指します。侵入の発生と、何が持ち出されたかは、調査でそれぞれ確かめる必要があります。\n\nチャンギ空港の支援システムから乗客情報が流出。\nシンガポールのチャンギ空港を利用した約170万人の個人データが、空港の支援システムへのハッキングで盗まれたと、BBCが10日に報じました。170万人という数字は、対象となる人の規模を示しています。一人についてどんな情報が含まれるかという、情報の項目とは別の数字です。情報流出の影響は、人数の大きさに加え、持ち出された情報の中身によっても変わります。\n\n続いて、国際・人道のニュースです。\n\nナイジェリアの学校襲撃、教師死亡、生徒が拉致。\nナイジェリア中北部の中等学校が武装集団に襲われ、教師1人が殺害され、少なくとも25人の生徒が連れ去られたと、警察が明らかにしました。BBCが10日に伝えています。警察の発表で示されている生徒の人数は、少なくとも25人という段階です。\n\nケニアの首都、水道事業者が来春の水危機を警告。\nケニアの首都で、今後の雨が減りつつある貯水池の水を補えなければ、2027年4月までに大きな水危機となるおそれがあると、水道事業者が警告しました。BBCが10日に報じています。水の供給は、その日に降った雨だけでなく、貯水池に残る水にも支えられています。雨が少ない期間を、その蓄えでどれだけ乗り切れるかが問題になります。来年4月という時期は、すでに断水が起きたという意味ではなく、今後の降雨を条件とした危機の見通しです。\n\nスーダンの飢え、戦争の手段との報告に英国が懸念。\nスーダンの戦争を巡る報告について、イギリスのアフリカ担当相は、飢えが罪のない市民に意図的に押しつけられる戦術になっていると述べました。ガーディアンが10日に伝えています。この指摘は、単に食料が足りないという状況にとどまらず、人を飢えさせること自体が戦争に利用されている、という意味です。今回は報告を踏まえた閣僚の評価として伝えられています。\n\nカナダ、約20年ぶりに外交方針を大幅更新。\nカナダが外交方針の大幅な更新を打ち出したと、ガーディアンが報じました。約20年ぶりの大きな見直しで、欧州との関係を土台に据え、中国とインドの重要性も示しています。外交方針は、一つの会談で何が決まったかという結果とは異なり、今後どの国や地域との関係に力を配分するかを示す指針です。今回の見直しでは、欧州とアジアの両方をどう位置づけるかが示されています。\n\n続いて、企業・産業のニュースです。\n\nエヌビディア、フアン氏の給与を1ドルに。\nエヌビディアがフアン氏を最高経営責任者に復帰させたうえで、給与を1ドルに引き下げたと、BBCが10日に報じました。会社は、多額の罰金を受ける可能性も警告しています。ここで示されているのは給与の金額です。経営者の報酬には、給与のほかに株式などを使う仕組みもあり、給与の数字と報酬全体は同じとは限りません。また、罰金の可能性を警告したことと、実際に罰金が確定したことも別です。今回は再任、給与の変更、会社によるリスクの説明が新たな動きです。\n\nスズキ、次世代の公共交通を事業の柱に。\nスズキは、空飛ぶクルマなどを使った公共交通システムを、新たな事業の柱とする方針を発表しました。10日にはGlydways、SkyDriveとの3社共同会見を開いています。FNNとImpress Watchが伝えました。スズキは出資に加え、開発や量産体制にも関わっています。量産は、試作品を一つ完成させることから、同じ品質のものを繰り返し生産できる体制へ進む段階です。今回の動きは資金を出すことにとどまらず、自動車会社が持つ製造の力を、新しい移動手段へ広げる取り組みと捉えられます。\n\n最後は、AI・技術のニュースです。\n\nGemini Notebook、チャットの中核モデルを更新。\nGoogleは、情報整理や調査を支援する「Gemini Notebook」のチャット機能を強化しました。最新の推論モデル「Gemini 4」の採用を、Impress Watchが10日に報じています。推論モデルは、与えられた情報から回答を組み立てる、AIの中核部分です。チャットの更新でも、画面の見せ方を変えることと、回答を作るモデルを替えることは異なります。今回は後者を含む変更です。\n\nGoogle、企業向けAIエージェントを段階的に展開。\nGoogleは9日、現地時間で、企業や組織向けの「Gemini エージェント」を世界で段階的に展開し始めました。ケータイ Watchが10日に伝えています。AIエージェントは一般に、指示を受け、目的に向けて作業を進める仕組みを指します。今回の提供対象として確認できるのは、企業と組織です。また、段階的な展開は、すべての対象者が同時に使えるようになるという意味ではありません。新しいサービスでは、発表された日と、自分の環境に提供される日を分けて捉える必要があります。\n\nRakuten Link、iPhoneの標準通話アプリに設定可能。\n楽天モバイルのアプリ「Rakuten Link」が、iPhoneのデフォルトの通話アプリに設定できるようになりました。対象はバージョン4.1.0以降です。ケータイ Watchが10日に報じました。デフォルトとは、利用者が毎回選び直さなくても、最初に使うものとして指定する設定です。電話をかけるときに、どのアプリを入口にするかを選べる変更となります。サービスの契約や料金とは別に、端末上でアプリをどう呼び出すかという使い勝手に関わる更新です。\n\n火星探査機オデッセイ、25年の任務を終了。\nNASAの火星探査機「マーズ・オデッセイ」が今週、燃料を使い切り、25年に及ぶ任務を終えたと、Ars Technicaが報じました。火星を回る軌道から観測を続けてきた探査機です。宇宙機の運用期間は、機器が動くかどうかだけでなく、残っている燃料にも制約されます。軌道や姿勢を保つための資源が限られるためです。長く観測を続けた探査機でも、燃料は任務を続けられるかを左右する条件になります。",
+  "id": "test-20261210T220855Z",
+  "cutoff_at": "2026-12-10T22:02:30+00:00",
+  "written_at": "2026-12-10T22:08:55+00:00",
+  "manuscript": "まずは、政治・経済のニュースです。\n\n食料品の減税法案、採決日程の調整が続く。\n食料品の消費税を減税する関連法案を巡り、与党と野党の調整が続いています。国会の会期末は12日です。与党側は11日に参議院の特別委員会と本会議で採決したい考えですが、野党側は応じない姿勢を崩していません。委員会での審査と本会議での議決は別の段階で、委員会が採決しただけでは法律の成立にはなりません。会期は、国会が審議する期間を区切ったものです。会期末を前に、採決日程で合意できるかが焦点になっています。\n\n大規模太陽光発電に、廃棄計画の提出を義務づける方針。\n国は、大規模な太陽光発電所の大半について、パネルの廃棄計画を事業者に提出させる方針を新たに示しました。計画には、リサイクルの検討も含めます。太陽光パネルの大量廃棄時代に備えるためです。発電事業では、電気を生み出している間だけでなく、設備を使い終えた後の回収や処分まで考える必要があります。今回は、その出口を計画として示すことを求める方針です。廃棄物として処分するだけでなく、資源として取り戻せるかも含めて準備する点が、リサイクルを検討する意味になります。\n\n続いて、国際・安全保障のニュースです。\n\nイスラエル新政権が発足、ネタニヤフ首相が退任。\nイスラエルで、アイゼンコット氏を首相とする新政権が発足しました。議会は現地10日、最大野党の党首で軍の元参謀総長でもあるアイゼンコット氏の新政権を、賛成多数で信任しました。政権はただちに発足し、ネタニヤフ首相は退任しました。議会の支持を得る信任投票は、政権を実際に動かせるかどうかを決める手続きです。これまでの組閣交渉や政権案の提示から、首相の交代が実現する段階に進みました。政権発足という事実と、中東情勢が今後どう変わるかという見通しは分けて捉える必要があります。\n\nアメリカのつなぎ予算、上院で成立へ動き。\nアメリカでは、政府の支出を暫定的に支える、つなぎ予算の期限が11日に迫っています。下院は新たなつなぎ予算案を可決し、与党・共和党の上院トップも成立を目指す考えを示しました。つなぎ予算は、本格的な予算がまとまるまでの間、政府が活動を続けるための資金をつなぐものです。アメリカの連邦議会は上院と下院で構成され、予算案でも両院の議決をそろえる必要があります。下院の可決に続き、上院でどう手続きを進めるかが、政府機関の活動を続けられるかに関わります。\n\nロシア南部への無人機攻撃、地元当局が14人死亡と発表。\nロシア南部の都市タガンログで、ウクライナによるドローン攻撃により14人が死亡したと、地元当局が発表しました。BBCが伝えています。ウクライナでの戦争が続くなか、ロシア側の都市での被害を伝える情報です。ドローンは人が乗り込まずに飛ぶ機体で、地上の前線から離れた場所にも攻撃が届く手段になっています。死者14人という被害の規模は、地元当局の集計として公表されたものです。戦時の被害情報は、どの当事者が発表した数字なのかを確認することも欠かせません。\n\nカナダ、国外の情報網の運用を公表。\nカナダのカーニー首相が、国外の情報を集めるネットワークを構築し、すでに運用していると明らかにしました。来年には、その権限を広げる法整備を検討するとしています。対外的な情報活動は、他国の動きを把握し、外交や安全保障の判断に役立てるものです。組織を動かすことと、法律でどこまで権限を認めるかは別の問題です。首相は、より大きな戦略上の自立につながると説明しています。自国で情報を持つことは、他国から受け取る情報だけに判断を頼らずに済む基盤にもなります。\n\nノーベル平和賞のピレイ氏、法の支配を強調。\nノーベル平和賞の授賞式で、ナビ・ピレイ氏が、正義の追求に生涯をささげてきたとして、正義が平和に不可欠だと訴えました。ピレイ氏は、国際刑事裁判所の裁判官などを務めた人物です。国際刑事裁判所は、戦争犯罪などの重大な犯罪について、個人の刑事責任を問う裁判所です。演説は、力を持つ人の判断だけに委ねるのでなく、法に基づいて責任を問うことの大切さを伝えています。式では、法の支配の重要性が強調されました。\n\n続いて、社会・暮らしのニュースです。\n\n東京都でインフルエンザが再拡大。\n東京都で、インフルエンザの患者数が再び注意報の基準を超えました。11月30日からの1週間は、1医療機関あたり15.37人でした。都内で報告された流行の強まりを示す数字です。この15.37人は、東京都全体の患者の総数ではなく、一つの医療機関あたりに換算した人数です。同じ単位で週ごとの数字を比べることで、流行の変化を捉えます。また、集計の対象は11月30日からの週で、今朝1日の患者数を表す数字ではありません。\n\n足利事件で再審無罪となった菅家さんが死去。\n足利事件で17年半にわたって服役し、その後の再審で無罪となった菅家利和さんが亡くなりました。80歳でした。事件は1990年に栃木県で起きました。再審は、いったん確定した裁判をやり直す仕組みです。菅家さんの場合、長い服役の後に有罪の判断が改められました。この事件を理解するうえでは、当初の判決だけでなく、その後の再審で無罪となったという経過が欠かせません。誤った有罪判断と、長期の拘束が人の人生に及ぼす重さを伝える出来事です。\n\n北朝鮮へのたばこ不正輸出の疑い、2人を書類送検。\n日本製のたばこを北朝鮮に不正に輸出した疑いで、中国籍の男2人が書類送検されました。対象とされる量は、およそ1万4000カートンです。書類送検は、捜査した事件の記録を検察に送り、起訴するかどうかの判断につなぐ手続きです。送検された時点で有罪が確定するわけではありません。検察は、送られた証拠や捜査の記録をもとに、裁判で責任を問うかどうかを判断します。\n\n続いて、科学のニュースです。\n\nノーベル化学賞のそあいさんに、メダルと賞状。\nスウェーデンのストックホルムでノーベル賞の授賞式が行われ、化学賞に選ばれた東京理科大学栄誉教授の、そあいけんそうさんが出席しました。そあいさんは、スウェーデン国王から記念のメダルと賞状を受け取りました。授賞式は、選ばれた研究者の仕事を国際的にたたえる場です。化学賞の受賞という研究上の評価を、メダルと賞状という形で本人に贈る節目となりました。\n\n最後は、企業・AIのニュースです。\n\nWindowsの重大な弱点を狙う攻撃が拡大。\nWindowsの重大な脆弱性を狙った攻撃が、多数の攻撃者によって行われていると、アメリカの技術系メディア、アーズ・テクニカが報じました。組織のクラウド基盤への侵入を試み、成功した例もあるとしています。脆弱性は、ソフトウエアの安全上の弱点のことです。弱点が発見されたという段階と、実際の攻撃に使われている段階では、危険の現れ方が違います。今回は、弱点の存在だけでなく、それを利用した侵入が進んでいると伝える報道です。\n\nアマゾン、来年は持ち運べるAI機器へ進出の方針。\nアマゾンが、2027年に持ち運び型のAI機器の分野へ進む方針を示しました。端末やサービスを担当するパノス・パネイ上級副社長が、来年は確実にこの分野へ進出すると、ブルームバーグの番組に語ったものです。AIを使う接点を、アプリやサービスだけでなく、持ち歩く機器にも広げようとする事業方針です。幹部が進出の意向を表明することと、具体的な製品を発売して利用できるようにすることは別の段階です。今回は、来年に向けた事業の方向が示されました。\n\n予測市場のポリマーケット、ユタ州を提訴。\n出来事の結果を予想して取引する予測市場のポリマーケットが、アメリカのユタ州を訴えました。州が賭博禁止を適用することは、憲法修正第1条が保障する表現の自由を侵害する、という主張です。予測市場を、結果にお金を賭ける行為として規制するのか、情報や意見の表現として捉えるのかが争われています。提訴は、事業者が自分の主張を裁判所に判断してもらうための手続きです。裁判所が規制と表現の自由の関係をどう判断するかは、訴えを起こした後の審理に委ねられます。",
   "sources": [
     {
-      "title": "2日連続“弾道ミサイル”発射　防衛省「日米韓で緊密に連携して分析中」",
-      "url": "https://www.fnn.jp/articles/-/1169321"
+      "title": "ノーベル賞授賞式 硤合憲三さんにメダル授与",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261208de88371"
     },
     {
-      "title": "2日連続“弾道ミサイル”発射　防衛省「日米韓で緊密に連携して分析中」（別報との照合）",
-      "url": "https://www.fnn.jp/articles/-/1169312"
+      "title": "【中継】ノーベル化学賞　授賞式で硤合憲三さんに大きな拍手「非常に重い賞」　晩さん会で食事楽しむ姿も",
+      "url": "https://www.fnn.jp/articles/-/1169397"
     },
     {
-      "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
-      "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss"
+      "title": "イスラエル議会が新政権を信任 ネタニヤフ首相退任",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261211de89921"
     },
     {
-      "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end（別報との照合）",
-      "url": "https://www.fnn.jp/articles/-/1169317"
+      "title": "イスラエルで新政権誕生　ネタニヤフ首相の退陣決まる　中東の緊張緩和につながる可能性",
+      "url": "https://www.fnn.jp/articles/-/1169400"
     },
     {
-      "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
-      "url": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss"
+      "title": "消費税減税法案の採決でぎりぎりの調整 与党は会期延長検討も",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261211de89911"
     },
     {
-      "title": "志賀原発2号機で冷却水系の弁が損傷　使用すべきではない工具で閉操作　「外部への放射能の影響はなし」",
-      "url": "https://www.fnn.jp/articles/-/1169315"
+      "title": "ノーベル平和賞授賞式 ピレイ氏「正義こそが平和に不可欠」",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261211de89915"
     },
     {
-      "title": "Cygames、不正アクセスでゲーム利用データ漏えい　ウマ娘など5作品はAWSに移行",
-      "url": "https://www.watch.impress.co.jp/docs/news/2163783.html"
+      "title": "太陽光パネルのリサイクル　メガソーラーの廃棄計画義務づけへ",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261210de89897"
     },
     {
-      "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
-      "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss"
+      "title": "米 つなぎ予算案上院で採決へ 政府機関閉鎖回避の可能性高まる",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261211de89920"
     },
     {
-      "title": "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
-      "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss"
+      "title": "再びインフル感染拡大　東京都2度目の注意報発表",
+      "url": "https://www.fnn.jp/articles/-/1169408"
     },
     {
-      "title": "Kenya's capital risks running out of water by April 2027 if rains fail",
-      "url": "https://www.bbc.co.uk/news/articles/cvn0d7yn1n02o?at_medium=RSS&at_campaign=rss"
+      "title": "日本製たばこ1万4000カートンを北朝鮮に不正輸出疑い　中国籍の男2人を書類送検　9500万円相当",
+      "url": "https://www.fnn.jp/articles/-/1169406"
     },
     {
-      "title": "Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister",
-      "url": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators"
+      "title": "えん罪で17年半服役　「足利事件」菅家さん死去",
+      "url": "https://www.fnn.jp/articles/-/1169405"
     },
     {
-      "title": "Canada unveils new ‘North Star’ foreign policy plan to reduce reliance on US",
-      "url": "https://www.theguardian.com/world/2026/dec/09/canada-north-star-foreign-policy-plan-reliance-us"
+      "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
+      "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
+      "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
+      "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "スズキは「次世代の公共交通」にも注力　SkyDriveの量産を支援",
-      "url": "https://www.watch.impress.co.jp/docs/news/2163731.html"
+      "title": "Canada launches first foreign spy agency ‘to determine own destiny’",
+      "url": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency"
     },
     {
-      "title": "スズキは「次世代の公共交通」にも注力　SkyDriveの量産を支援（別報との照合）",
-      "url": "https://www.fnn.jp/articles/-/1169319"
+      "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+      "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/"
     },
     {
-      "title": "Gemini Notebook、Gemini 4で誤答93%減　Web検索の無効化も",
-      "url": "https://www.watch.impress.co.jp/docs/news/2163741.html"
+      "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+      "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/"
     },
     {
-      "title": "グーグルが企業向け「Geminiエージェント」開始、同僚AI「minis」やClaude対応　一般向けもまもなく",
-      "url": "https://k-tai.watch.impress.co.jp/docs/news/2163559.html"
-    },
-    {
-      "title": "楽天モバイルの「Rakuten Link」、iPhoneの「デフォルトの通話アプリ」に設定できるように",
-      "url": "https://k-tai.watch.impress.co.jp/docs/news/2163769.html"
-    },
-    {
-      "title": "NASA's Mars Odyssey orbiter runs out of fuel after 25 years",
-      "url": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/"
+      "title": "Polymarket sues Utah, says gambling ban violates First Amendment speech rights",
+      "url": "https://arstechnica.com/tech-policy/2026/12/polymarket-sues-utah-says-gambling-ban-violates-first-amendment-speech-rights/"
     }
   ],
   "edition": {
     "kind": "normal",
-    "story_count": 16
+    "story_count": 14
   },
   "listening_policy": "eight-minute-v1",
   "hosted_coverage": {
     "candidates": [
       {
-        "id": "r18",
-        "index": 18,
-        "title": "2日連続“弾道ミサイル”発射　防衛省「日米韓で緊密に連携して分析中」",
-        "origin": "FNN",
-        "publisher": "FNN",
+        "id": "s00",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://www.fnn.jp/articles/-/1169321",
-          "https://www.fnn.jp/articles/-/1169312"
-        ],
-        "published_at": "2026-12-11T00:34:00+09:00",
-        "verified_scope": "NEWS_SOURCEの本文抜粋で確認した範囲のみ。全文取得を主張しない。"
+          "https://news.web.nhk/newsweb/na/nd-20261208de88371",
+          "https://www.fnn.jp/articles/-/1169397"
+        ]
       },
       {
-        "id": "r30",
-        "index": 30,
-        "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
-        "origin": "BBC",
-        "publisher": "BBC",
+        "id": "s01",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
-          "https://www.fnn.jp/articles/-/1169317"
-        ],
-        "published_at": "2026-12-10T13:44:50+00:00",
-        "verified_scope": "NEWS_SOURCEの本文抜粋で確認した範囲のみ。全文取得を主張しない。"
+          "https://news.web.nhk/newsweb/na/nd-20261211de89921",
+          "https://www.fnn.jp/articles/-/1169400"
+        ]
       },
       {
-        "id": "r32",
-        "index": 32,
-        "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
-        "origin": "BBC",
-        "publisher": "BBC",
+        "id": "s02",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss"
-        ],
-        "published_at": "2026-12-10T11:20:41+00:00",
-        "verified_scope": "NEWS_SOURCEの本文抜粋で確認した範囲のみ。全文取得を主張しない。"
+          "https://news.web.nhk/newsweb/na/nd-20261211de89911"
+        ]
       },
       {
-        "id": "r23",
-        "index": 23,
-        "title": "志賀原発2号機で冷却水系の弁が損傷　使用すべきではない工具で閉操作　「外部への放射能の影響はなし」",
-        "origin": "FNN",
-        "publisher": "FNN",
+        "id": "s04",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://www.fnn.jp/articles/-/1169315"
-        ],
-        "published_at": "2026-12-10T23:08:00+09:00",
-        "verified_scope": "NEWS_SOURCEの本文抜粋で確認した範囲のみ。全文取得を主張しない。"
+          "https://news.web.nhk/newsweb/na/nd-20261211de89915"
+        ]
       },
       {
-        "id": "r10",
-        "index": 10,
-        "title": "Cygames、不正アクセスでゲーム利用データ漏えい　ウマ娘など5作品はAWSに移行",
-        "origin": "Impress",
-        "publisher": "Impress Watch",
+        "id": "s05",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://www.watch.impress.co.jp/docs/news/2163783.html"
-        ],
-        "published_at": "2026-12-10T18:53:20+09:00",
-        "verified_scope": "NEWS_SOURCEの本文抜粋で確認した範囲のみ。全文取得を主張しない。"
+          "https://news.web.nhk/newsweb/na/nd-20261210de89897"
+        ]
       },
       {
-        "id": "r34",
-        "index": 34,
-        "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
-        "origin": "BBC",
-        "publisher": "BBC",
+        "id": "s06",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss"
-        ],
-        "published_at": "2026-12-10T11:25:53+00:00",
-        "verified_scope": "NEWS_SOURCEの本文抜粋で確認した範囲のみ。全文取得を主張しない。",
-        "fact_review": "約170万人。情報項目や運航影響は抜粋にないため言及しない。"
+          "https://news.web.nhk/newsweb/na/nd-20261211de89920"
+        ]
       },
       {
-        "id": "r39",
-        "index": 39,
-        "title": "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
-        "origin": "BBC",
-        "publisher": "BBC",
+        "id": "s20",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss"
-        ],
-        "published_at": "2026-12-10T07:27:46+00:00",
-        "verified_scope": "NEWS_SOURCEの本文抜粋で確認した範囲のみ。全文取得を主張しない。"
+          "https://www.fnn.jp/articles/-/1169408"
+        ]
       },
       {
-        "id": "r36",
-        "index": 36,
-        "title": "Kenya's capital risks running out of water by April 2027 if rains fail",
-        "origin": "BBC",
-        "publisher": "BBC",
+        "id": "s22",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://www.bbc.co.uk/news/articles/cvn0d7yn1n02o?at_medium=RSS&at_campaign=rss"
-        ],
-        "published_at": "2026-12-10T11:18:16+00:00",
-        "verified_scope": "NEWS_SOURCEの本文抜粋で確認した範囲のみ。全文取得を主張しない。"
+          "https://www.fnn.jp/articles/-/1169406"
+        ]
       },
       {
-        "id": "r40",
-        "index": 40,
-        "title": "Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister",
-        "origin": "The Guardian",
-        "publisher": "The Guardian",
+        "id": "s23",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators"
-        ],
-        "published_at": "2026-12-10T12:00:27+00:00",
-        "verified_scope": "NEWS_SOURCEの本文抜粋で確認した範囲のみ。全文取得を主張しない。"
+          "https://www.fnn.jp/articles/-/1169405"
+        ]
       },
       {
-        "id": "r48",
-        "index": 48,
-        "title": "Canada unveils new ‘North Star’ foreign policy plan to reduce reliance on US",
-        "origin": "The Guardian",
-        "publisher": "The Guardian",
+        "id": "s31",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://www.theguardian.com/world/2026/dec/09/canada-north-star-foreign-policy-plan-reliance-us"
-        ],
-        "published_at": "2026-12-09T19:04:07+00:00",
-        "verified_scope": "NEWS_SOURCEの本文抜粋で確認した範囲のみ。全文取得を主張しない。"
+          "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss"
+        ]
       },
       {
-        "id": "r38",
-        "index": 38,
-        "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-        "origin": "BBC",
-        "publisher": "BBC",
+        "id": "s33",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
-        ],
-        "published_at": "2026-12-10T10:10:25+00:00",
-        "verified_scope": "NEWS_SOURCEの本文抜粋で確認した範囲のみ。全文取得を主張しない。",
-        "fact_review": "給与1ドル。年額・総報酬・違反内容の切れた文は補完しない。"
+          "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
+          "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency"
+        ]
       },
       {
-        "id": "r11",
-        "index": 11,
-        "title": "スズキは「次世代の公共交通」にも注力　SkyDriveの量産を支援",
-        "origin": "Impress",
-        "publisher": "Impress Watch",
+        "id": "s60",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://www.watch.impress.co.jp/docs/news/2163731.html",
-          "https://www.fnn.jp/articles/-/1169319"
-        ],
-        "published_at": "2026-12-10T17:40:00+09:00",
-        "verified_scope": "NEWS_SOURCEの本文抜粋で確認した範囲のみ。全文取得を主張しない。"
+          "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/"
+        ]
       },
       {
-        "id": "r12",
-        "index": 12,
-        "title": "Gemini Notebook、Gemini 4で誤答93%減　Web検索の無効化も",
-        "origin": "Impress",
-        "publisher": "Impress Watch",
+        "id": "s61",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://www.watch.impress.co.jp/docs/news/2163741.html"
-        ],
-        "published_at": "2026-12-10T17:20:23+09:00",
-        "verified_scope": "NEWS_SOURCEの本文抜粋で確認した範囲のみ。全文取得を主張しない。"
+          "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/"
+        ]
       },
       {
-        "id": "r76",
-        "index": 76,
-        "title": "グーグルが企業向け「Geminiエージェント」開始、同僚AI「minis」やClaude対応　一般向けもまもなく",
-        "origin": "Impress",
-        "publisher": "ケータイ Watch",
+        "id": "s62",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://k-tai.watch.impress.co.jp/docs/news/2163559.html"
-        ],
-        "published_at": "2026-12-10T16:12:34+09:00",
-        "verified_scope": "NEWS_SOURCEの本文抜粋で確認した範囲のみ。全文取得を主張しない。"
-      },
-      {
-        "id": "r73",
-        "index": 73,
-        "title": "楽天モバイルの「Rakuten Link」、iPhoneの「デフォルトの通話アプリ」に設定できるように",
-        "origin": "Impress",
-        "publisher": "ケータイ Watch",
-        "body_verified": true,
-        "facts_verified": true,
-        "in_window": true,
-        "newsworthy": true,
-        "source_urls": [
-          "https://k-tai.watch.impress.co.jp/docs/news/2163769.html"
-        ],
-        "published_at": "2026-12-10T18:35:36+09:00",
-        "verified_scope": "NEWS_SOURCEの本文抜粋で確認した範囲のみ。全文取得を主張しない。"
-      },
-      {
-        "id": "r62",
-        "index": 62,
-        "title": "NASA's Mars Odyssey orbiter runs out of fuel after 25 years",
-        "origin": "Ars Technica",
-        "publisher": "Ars Technica",
-        "body_verified": true,
-        "facts_verified": true,
-        "in_window": true,
-        "newsworthy": true,
-        "source_urls": [
-          "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/"
-        ],
-        "published_at": "2026-12-09T23:04:03+00:00",
-        "verified_scope": "NEWS_SOURCEの本文抜粋で確認した範囲のみ。全文取得を主張しない。"
+          "https://arstechnica.com/tech-policy/2026/12/polymarket-sues-utah-says-gambling-ban-violates-first-amendment-speech-rights/"
+        ]
       }
     ],
-    "elapsed_seconds": 361,
+    "elapsed_seconds": 165,
     "discovery_complete": true,
+    "coverage_gaps": [
+      "朝日フィードはタイムアウト。Al Jazeeraの本文は空で採用せず。主要AIの新モデル・一般提供条件を裏付ける新しい本文は得られず。",
+      "取得範囲は記事冒頭などの短い本文抜粋。記事全文の確認ではない。マーケティング・FCに十分重要な新展開は確認できず。"
+    ],
     "research_passes": 3,
     "publisher_origins": [
       "NHK",
-      "Impress",
+      "Impress Watch",
       "FNN",
+      "nippon.com",
       "BBC",
       "The Guardian",
+      "Al Jazeera",
       "Ars Technica"
     ],
-    "examined_candidates": 69,
-    "coverage_gaps": [
-      "NHK本文空欄で米CPI・陸自隊員死亡の詳細は不採用",
-      "国内減税法案は新たな決定の本文根拠なしで再掲回避",
-      "一般検索未提供。既存収集の短い本文抜粋のみで確認。全文・切れた文・見出しだけの数値は使用しない"
-    ],
+    "examined_candidates": 68,
     "exhaustion_reason": "",
-    "expansion_attempted": false,
-    "manuscript_characters": 3543
+    "expansion_attempted": false
   }
 }
