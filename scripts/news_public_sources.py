@@ -103,8 +103,9 @@ def items(data):
 
 
 class Paragraphs(HTMLParser):
-    def __init__(self):
+    def __init__(self, host):
         super().__init__()
+        self.host = host
         self.stack = []
         self.parts = []
         self.paragraphs = []
@@ -115,6 +116,8 @@ class Paragraphs(HTMLParser):
             return
         marker = " ".join(str(v or "") for k, v in attrs if k in {"class", "id", "itemprop", "data-component"})
         article = tag == "article" or re.search(r"article[Bb]ody|article[-_]body|article[-_]text|articleMain|news_txt|article-main|entry-content", marker)
+        if self.host == "news.web.nhk" and tag == "p" and "_1i1d7sh2" in marker.split():
+            article = True
         self.stack.append((tag, bool(article)))
         if tag == "p" and any(active for _, active in self.stack) and not any(t in {"aside", "nav", "footer", "figure", "header", "script", "style"} for t, _ in self.stack):
             self.parts = []
@@ -136,14 +139,14 @@ class Paragraphs(HTMLParser):
         del self.stack[index:]
 
 
-def evidence(data, charset):
+def evidence(data, charset, host):
     if not charset:
         match = re.search(br'charset\s*=\s*["\']?([a-zA-Z0-9_-]+)', data[:6000], re.I)
         charset = match[1].decode() if match else "utf-8"
     raw = data.decode(charset, "replace")
     if re.search(r'"isAccessibleForFree"\s*:\s*"?(?:false|0)|この記事は有料記事|ここから先は有料', raw, re.I):
         return ""
-    parser = Paragraphs()
+    parser = Paragraphs(host)
     parser.feed(raw)
     lines = [s for s in parser.paragraphs if not re.search(r"cookies|sign up|subscribe|ログイン|通知を受け|会員登録|メールマガジン", s, re.I)]
     if not lines:
@@ -169,7 +172,7 @@ def collect(source):
             row = dict(publisher=publisher, title=html.unescape(title)[:220], url=url, published_at=published)
             try:
                 page, charset = reader.get(url)
-                row["body_excerpt"] = evidence(page, charset)
+                row["body_excerpt"] = evidence(page, charset, host)
             except (OSError, ValueError, LookupError) as exc:
                 row["unavailable"] = str(exc)[:100]
                 denied = getattr(exc, "code", None) in (401, 403, 429)
