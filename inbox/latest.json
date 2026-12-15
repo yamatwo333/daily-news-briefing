@@ -1,268 +1,299 @@
 {
   "schema_version": 1,
-  "id": "test-20261214T221417Z",
-  "cutoff_at": "2026-12-14T22:02:34+00:00",
-  "written_at": "2026-12-14T22:14:17+00:00",
-  "manuscript": "まずは、国際のニュースです。\n\nトランプ氏、プーチン氏との停戦合意を表明。\nアメリカのトランプ大統領はG20の冒頭で、クリスマス期間の停戦について、ロシアのプーチン大統領と合意したと表明しました。BBCも、ロシア側がクリスマスや年始などの期間に停戦を守ることで合意したと報じています。オーストラリアの首相は発表を歓迎する一方、恒久的な停止を求めました。合意の表明があっても、現場で攻撃が止まったかは、実施状況として別に確かめる必要があります。\n\n中国・甘粛省で地震、少なくとも61人死亡とBBC。\n中国の甘粛省で地震があり、少なくとも61人が死亡し、100人以上がけがをしたと、BBCが伝えました。がれきの下に取り残されている人がいるとの報道もあり、生存者を捜す活動が続いています。甘粛省は中国北西部に位置する省です。地震で建物などに被害が出た場合には、救助と、けがをした人への医療、避難した人の生活を支える対応が重なって必要になります。「少なくとも」という人数は、その時点の報道で示された下限で、最終的な集計として伝えられた数字ではありません。\n\nイスラエル新政府、2023年の襲撃を調査へ。\nイスラエルの新政府は、2023年10月7日に起きたハマス主導の襲撃について、最高レベルの調査を設けることを、全会一致で承認しました。BBCが伝えています。調査は、出来事がどう起きたのか、対応にどのような問題があったのかを明らかにするための手続きです。設置を承認した段階と、調査を終えて結論が出た段階は異なります。今回の決定は、過去の事件を検証する枠組みを新たに動かすもので、すでに誰かの刑事責任が認定されたという結果ではありません。\n\nセルビア爆発、周囲2キロ以内で2000棟超に被害との分析。\nセルビアの爆薬工場で起きた爆発について、周囲2キロ以内で、2000棟を超える建物に損傷や破壊があったとする分析を、BBCが伝えました。これまでの死傷者数の続報に加え、建物への被害の広がりが示された形です。この集計には、損傷した建物と、破壊された建物が合わせて含まれます。そのため、2000棟すべてが全壊したことを示す数字ではありません。また、建物の棟数は、人の被害を数えた人数とも別です。被害の種類と、集計した範囲をそろえて見る必要があります。\n\nニューヨークの料理人殺害事件、17歳の被告が無罪を主張。\nニューヨークの地下鉄で料理人が襲われ、殺害された事件を巡り、17歳の被告が、殺人罪について無罪を主張しました。BBCが伝えています。被告が無罪を主張することは、訴えられている内容に対する本人の応答です。裁判所が無罪と判断したこととは異なります。捜査で容疑をかけられること、裁判で罪が問われること、審理の結果として判断が出ることには、それぞれ段階があります。\n\nソマリア航空が再開、ナイロビへ旅客便。\nソマリア航空の運航再開を示す式典が、モガディシオの空港で行われ、ナイロビへ向かう最初の旅客便が運航されました。ガーディアンが伝えています。モガディシオはソマリアの首都、ナイロビは隣国ケニアの首都です。国際旅客便は、国境を越えて人が移動するための交通手段で、仕事や家族の往来を支える役割も持ちます。\n\n続いて、社会・暮らしのニュースです。\n\nおたふくかぜワクチン、来年4月から定期接種へ。\nおたふくかぜのワクチンが、2027年4月から定期接種になることが決まりました。FNNが伝えています。定期接種は、予防接種法に基づいて公的に行う接種の枠組みです。接種の対象や時期などを定めて行う制度で、個人が判断して受ける任意接種とは、制度上の扱いが変わります。今回示されたのは、来年4月から、この公的な枠組みに移すという変更です。接種の制度が変わる時期と、個々の人がいつ受けるかは、分けて捉える必要があります。\n\nJR3社、みせるモバイル定期券を来年3月に開始。\nJR西日本、JR東海、JR四国は、2027年3月13日から、みせるモバイル定期券のサービスを始めます。ICOCAアプリで定期券を購入でき、IC利用エリアの中ではタッチして利用できるとしています。モバイル定期券は、スマートフォンで定期券を購入し、扱うための仕組みです。定期券の買い方や使う際の媒体が変わるサービスです。\n\n続いて、企業・セキュリティのニュースです。\n\nヨドバシカメラ、メールアドレス約1043万件が流出。\nヨドバシカメラは14日、第三者による不正アクセスで、およそ1043万件のメールアドレスが外部に流出したと発表しました。会社は、流出した情報はメールアドレスのみと説明しています。メールアドレスの件数と、影響を受けた人の人数は同じとは限りません。一人が複数のアドレスを使う場合もあるためです。また、連絡先の情報が流出したことと、決済に使う情報まで流出したことでは、影響の内容が異なります。\n\nAKIRAの攻撃を支えるインフラ運営者を拘束。\n日本を含む国際共同捜査で、ランサムウェア攻撃グループ、アキラが利用する犯罪インフラの運営者の身柄が拘束されました。FNNが伝えています。ランサムウェアは、データを暗号化するなどして、復旧と引き換えに金銭を要求する攻撃の手口です。攻撃を支えるサーバーなどの基盤も、活動を続けるための土台になります。今回は、その基盤を運営する側を対象とした捜査の動きです。攻撃グループ全体の活動がなくなったという発表とは区別されます。\n\nWindowsの重大な弱点、新たな攻撃で政府サイトにも侵入。\nWindowsの重大な脆弱性を狙う新たな攻撃が週末に現れ、数十の政府系サイトが侵入を受けたと、アーズ・テクニカが報じました。脆弱性は、ソフトウエアの安全上の弱点のことです。弱点の存在が分かったという情報と、その弱点が現実の侵入に使われたという情報は、危険が表に出ている段階が異なります。今回の報道は、新たな攻撃と、政府系サイトへの侵入を伝えるものです。\n\nAzureで11時間超の障害、マイクロソフトが説明。\nマイクロソフトが、11時間以上続いたクラウドサービス、アジュールの障害について、自社の説明を公表したと、アーズ・テクニカが伝えました。記事は、数百便の航空便の欠航の一因にもなったとしています。クラウドは、ネットワークを通じて、外部の計算やデータ保存などの機能を使う仕組みです。利用する企業の仕事が、その基盤の稼働に依存する場合があります。今回の事例は、クラウドの障害が、そのサービス内だけでなく、利用する企業の業務にも関わることを示しています。\n\n最後は、AI・デジタルサービスのニュースです。\n\nClaudeの販売プログラム、日本と韓国で開始へ。\nアンソロピックは15日、クロード・パートナー・ネットワークの再販プログラムを始めます。日本と韓国で合わせて9社のパートナー企業とともに開始し、日本からはクラスメソッドなどが参加します。再販は、サービスの提供元と利用企業の間に、販売を担う企業が入る仕組みです。AIモデルそのものを更新する話とは別に、企業がどの窓口を通じて導入するかという経路が増える動きです。今回は、日本と韓国での販売の枠組みが示されました。\n\n松屋銀座でステーブルコイン決済を実証。\nJCBなど4社は、松屋銀座の店頭で、ステーブルコインを使う決済の実証実験を行います。期間は12月14日から2027年2月28日までです。ステーブルコインは、円やドルなどの資産と価値を連動させ、価格を安定させることを目指すデジタル資産の一種です。名称に安定という意味があっても、価値が常に保証されることを意味するわけではありません。今回の取り組みは、店頭での支払いに使う仕組みを試すもので、実証実験と本格的な導入は別の段階です。\n\niPhone向けiOS27.3、無料提供を開始。\nアップルは14日、iPhone向けの基本ソフト、iOS27.3の無料提供を始めました。基本ソフトは、個々のアプリを動かす土台となり、端末全体の機能を支える部分です。アプリを一つ更新することと、本体の基本ソフトを更新することでは、更新される範囲が異なります。新しい版の提供と、特定の機能がどの機種で使えるかという条件は、それぞれ分けて確認する情報になります。",
+  "id": "test-20261215T221555Z",
+  "cutoff_at": "2026-12-15T22:10:41+00:00",
+  "written_at": "2026-12-15T22:15:55+00:00",
+  "manuscript": "まずは、政治・行政のニュースです。\n\n陸自隊員死亡事件、別の参加者にも多数の傷。\n長野県松本市で、25歳の陸上自衛隊員が「私的な訓練」と称する集まりのあと死亡した事件で、別の参加隊員にも、むちでたたかれたような傷が多数あったと、NHKが伝えました。荒井正芳陸上幕僚長は15日、今月報道が出るまで、小泉防衛大臣に直接報告していなかったと明らかにしました。現場の被害の把握に加え、情報が組織の中をどう伝わったかが問われる事件です。\n\nG20閉幕、重要鉱物などの輸出規制回避を求める。\n主要20か国の首脳会議、G20が、首脳宣言を採択して閉幕しました。日本側の提案を踏まえ、重要鉱物などの不要な輸出規制を避けるよう、各国に強く求める内容が盛り込まれました。宣言は、戦争や紛争の解決が持続的な成長に欠かせないともしています。輸出規制は、資源などを外国へ売る際に制限をかける仕組みです。共同文書で回避を求めた段階で、各国の規制が一斉に撤廃されたわけではありません。\n\n福岡県議会、調査委員の議員が海外活動中のゴルフを説明。\n福岡県議会の海外活動などを調べる委員会の委員が、自らも海外活動の際にゴルフをしていたと明らかにしました。NHKによると、自民党県議団の議員の一人で、7年前にベトナムを訪れたときのことです。委員会は、高額な海外活動などを調査しています。百条委員会は、地方自治法に基づく議会の調査権を使い、証人の出席や記録の提出などを求められる仕組みです。今回は、調べる側の委員自身の活動が明らかになりました。\n\n続いて、国際・人権のニュースです。\n\nロシアとウクライナ、500人ずつ捕虜を交換。\nロシアとウクライナが、新たに500人ずつ、合わせて1000人の捕虜を交換しました。BBCは、両国の発表として、大規模な交換の最初の段階がベラルーシで実施されたと伝えています。NHKは、トランプ大統領が仲介した大規模な捕虜交換の合意の一環とみられるとしています。捕虜の交換は、拘束されている人を相手側に戻す取り組みです。戦争の当事国どうしが、人の帰還について合意し、実際の受け渡しに進んだ動きです。\n\n南アフリカ、性犯罪法の一部に違憲判断。\n南アフリカで、性犯罪に関する法律の一部が、憲法に反すると判断されました。BBCによると、最上級の裁判所が、性行為への同意を巡る判断で示したものです。法律は議会が定めますが、その内容も、国の基本的なルールである憲法に合っている必要があります。違憲判断は、その法律の一部を憲法に照らして審査した結果です。\n\nハイチの治安作戦で約300人死亡、国連が懸念。\nハイチで今月初めに行われた、犯罪組織に対する治安作戦で、300人近くが死亡したことに、国連が強い懸念を示しました。BBCが伝えています。ガーディアンによると、国連の人権部門のトップは、ハイチの警察とエルサルバドルの兵士が関わった作戦について、死者数が作戦の遂行方法に疑問を投げかけるとしています。治安を回復するための活動でも、人命をどう守ったかは検証の対象になります。\n\nベネズエラ、約1200人を対象に含む恩赦を表明。\nベネズエラの暫定指導者、デルシー・ロドリゲス氏が、大統領の恩赦を発表しました。ガーディアンによると、ロドリゲス氏は、対象におよそ1200人が含まれるとしています。恩赦は、刑を免除したり、刑の扱いを変えたりする制度です。裁判所が事件を審理し、無罪と判断することとは仕組みが異なります。今回示された約1200人は、恩赦の対象についての数です。\n\nコンゴ民主共和国で性暴力増加、診療所も攻撃対象に。\nコンゴ民主共和国で集団性暴力が増え、診療所も攻撃の対象になっていると、ガーディアンが伝えました。人権のための医師団による報告として、2025年には9万件を超えたとしています。この数字は、今年の被害件数ではなく、前年について示されたものです。診療所が襲われることは、そこで働く人だけでなく、被害を受けた人が治療につながる機会も脅かします。暴力の被害と、被害後に医療へたどり着けるかという問題が重なっています。\n\n欧州、独自の有人宇宙計画の開発を前へ。\n欧州各国の閣僚が、独自に宇宙飛行士を宇宙へ送り出せる計画の開発を進めることに賛成しました。BBCが伝えています。人を宇宙へ運ぶには、打ち上げる能力に加え、搭乗者の安全を守る仕組みが必要になります。今回の判断は、そうした能力を自分たちで備えるための開発を前に進めるものです。人を運べる仕組みを新たに持つには、機体だけでなく、その運用を支える能力も必要になります。\n\n続いて、社会・暮らしのニュースです。\n\nSuicaとPASMO、運賃計算をサーバーへ移行。\nSuicaとPASMOの全エリアで、2027年3月13日から、新しい共通の改札システムへ移ります。運賃計算などの処理を、改札機や精算機からサーバーに移す仕組みです。これまでは改札機などの側で担っていた処理を、ネットワークの先にある共通の計算基盤で行う形になります。カードをかざす場面だけを見ると分かりにくいものの、裏側でどこが運賃を計算するかが変わる更新です。\n\n楽天モバイル、SIM再発行の本人確認を変更。\n楽天モバイルは、きょう16日以降、SIMを再発行する際の本人確認方法を順次変更します。対象は、ウェブの「my楽天モバイル」と、「楽天リンク」アプリでの手続きです。会社は、サービスを安全に利用するための変更としています。SIMは、携帯電話の回線を契約者に結び付ける役割を持ちます。再発行の手続きをする人が本人かどうかを確かめることは、その回線を誰が使えるかに関わる確認になります。\n\nBunkamura、来年1月から全館休館へ。\n東急文化村が運営する複合文化施設、Bunkamuraは、2027年1月4日から全館を休館します。同じ月の18日に大規模な改修工事に入り、工事の完成は2029年度、再開業は2030年を予定しています。「年度」は、1月から12月までの暦年と区切りが異なる期間です。また、建物の工事が終わる時点と、客を迎えて営業を再開する時点も、同じとは限りません。今回は、休館、工事、再開業がそれぞれ示されました。\n\n続いて、企業のニュースです。\n\nルネサス、シャープ亀山第2工場を850億円で取得する契約。\nルネサス・エレクトロニクスは、シャープの亀山第2工場を850億円で取得する、不動産の売買契約を結びました。両社が15日に発表しました。三重県亀山市にある工場の土地、建物、付帯設備が対象です。ここで示された金額と契約は、その不動産などの取得に関するものです。工場の売買では、契約を結んだあと、対象となる資産の引き渡しに進みます。今回は、その取得契約を結んだ段階の発表です。\n\nANA、停止していた会員向けサービスを一部再開。\nANAは、不正アクセスの検知で一時停止していた、マイレージクラブの会員専用ページなどを、一部再開しました。15日公開の報道によると、再開したのは14日午後9時ごろからです。利用者向けのサービスを止めることと、不正なアクセスによる影響を調べることは、それぞれ役割が異なります。今回の更新は、停止していたサービスのうち、一部が再び使えるようになったという情報です。\n\n最後は、AIのニュースです。\n\nClaudeとGemini、スマホで使う機能を拡大。\nアンソロピックは、スマートフォンなどのホーム画面に置く小さな表示や操作の窓、ウィジェットを、Claudeで作れる機能を、ベータ版として提供し始めました。提供開始はアメリカ時間の14日です。一方、グーグルは、音声会話でAIを使うGemini Liveに、タスクをこなすエージェント機能を加える更新を始めました。会話の中で答えを返すだけでなく、作業を行う方向へ機能を広げる動きです。ベータ版は、試験的な提供の段階を示します。\n\nGoogle、最大5分の音声を生成するLyria4。\nグーグルが、音楽を生成するAIモデル、リリア4を発表しました。アーズ・テクニカによると、最大5分の音声を作れます。音楽生成AIは、曲の構成や演奏に当たる音を、AIによって作り出す技術です。今回示された5分は、生成できる音声の長さの上限を指します。長い音声を作れるという性能と、誰がどの条件で利用できるか、生成物をどう扱えるかという条件は、それぞれ別の情報です。",
   "sources": [
     {
-      "title": "Claudeをパートナー企業から日本円で導入可能に アンソロピック新プログラム",
-      "url": "https://www.watch.impress.co.jp/docs/news/2164692.html"
+      "title": "陸自隊員死亡 もう1人の「受講者」にも むちのような多数の傷",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261216de92177"
     },
     {
-      "title": "JR西日本・東海・四国が「みせるモバイル定期券」27年3月13日開始",
-      "url": "https://www.watch.impress.co.jp/docs/news/2164661.html"
+      "title": "陸自隊員死亡事件 陸自トップ “報道まで大臣に直接報告せず”",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261215de91678"
     },
     {
-      "title": "ヨドバシカメラ、不正アクセスでメールアドレス1043万件漏えい",
-      "url": "https://www.watch.impress.co.jp/docs/news/2164608.html"
+      "title": "G20閉幕 このあと議長国会見と米中首脳会談へ",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261216de92193"
     },
     {
-      "title": "ヨドバシカメラに不正アクセス、メールアドレス1000万件超が外部流出",
-      "url": "https://k-tai.watch.impress.co.jp/docs/news/2164716.html"
+      "title": "G20首脳宣言 日本提案踏まえ“重要鉱物など輸出規制回避”",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261216de92176"
     },
     {
-      "title": "松屋銀座でステーブルコイン決済の実証実験　USDC・JPYC対応",
-      "url": "https://www.watch.impress.co.jp/docs/news/2164563.html"
+      "title": "G20閉幕、首脳宣言採択　エネルギー政策めぐりトランプ大統領と各国の意見分かれる　米中首脳4度目の会談へ",
+      "url": "https://www.fnn.jp/articles/-/1172331"
     },
     {
-      "title": "トランプ大統領、プーチン大統領とクリスマス停戦で合意　イギリスのバーナム首相は「違法な侵略」と非難、“終戦”迫る　G20サミット",
-      "url": "https://www.fnn.jp/articles/-/1171530"
+      "title": "福岡県議会 百条委の委員の議員“ベトナム訪問時にゴルフ”",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261215de92032"
     },
     {
-      "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
-      "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss"
+      "title": "ロシアとウクライナが500人ずつ捕虜を交換",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261216de92183"
     },
     {
-      "title": "‘It needs to end now’: Albanese joins chorus of G20 leaders demanding Putin stop Ukraine war",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/15/it-needs-to-end-now-albanese-joins-chorus-of-g20-leaders-demanding-putin-stop-ukraine-war"
+      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "おたふくかぜワクチン　来年4月から定期接種に",
-      "url": "https://www.fnn.jp/articles/-/1171523"
+      "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
+      "url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "ランサム被害1万社超　サーバー提供業者を拘束",
-      "url": "https://www.fnn.jp/articles/-/1171521"
+      "title": "UN decries Haiti raids that killed nearly 300 people",
+      "url": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-      "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss"
+      "title": "Nearly 300 killed in security operation against Haitian gangs in Carrefour",
+      "url": "https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour"
     },
     {
-      "title": "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
-      "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures"
+      "title": "Venezuela announces presidential pardon for more than 1,000 political prisoners",
+      "url": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon"
     },
     {
-      "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-      "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss"
+      "title": "Europe votes for programme to send astronauts to space without Nasa or SpaceX",
+      "url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Satellite images reveal scale of Serbia blast damage",
-      "url": "https://www.bbc.co.uk/news/videos/cw8084m18ry3o?at_medium=RSS&at_campaign=rss"
+      "title": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
+      "url": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report"
     },
     {
-      "title": "Teenager pleads not guilty to murder of chef in New York subway attack",
-      "url": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss"
+      "title": "SuicaとPASMO、27年3月13日に「新しい改札システム」に移行　サーバー型",
+      "url": "https://www.watch.impress.co.jp/docs/news/2164934.html"
     },
     {
-      "title": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
-      "url": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu"
+      "title": "楽天モバイルのSIM再発行、「ワンタイムパスワード」→「マイナカード」などへ。16日～",
+      "url": "https://k-tai.watch.impress.co.jp/docs/news/2164948.html"
     },
     {
-      "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
-      "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/"
+      "title": "Bunkamura、27年1月から全館休館　2030年再開業へ",
+      "url": "https://www.watch.impress.co.jp/docs/news/2165034.html"
     },
     {
-      "title": "A month after declaring \"Code Red,\" Microsoft suffers another outage",
-      "url": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/"
+      "title": "ルネサス、シャープから亀山第2工場を取得　AI向けにパワー半導体強化",
+      "url": "https://www.watch.impress.co.jp/docs/news/2165005.html"
     },
     {
-      "title": "iPhone向け「iOS 27.3」提供開始、Siri AI強化など",
-      "url": "https://k-tai.watch.impress.co.jp/docs/news/2164750.html"
+      "title": "シャープ、亀山第2工場をルネサスに売却　AIデータセンター向けパワー半導体生産へ",
+      "url": "https://k-tai.watch.impress.co.jp/docs/news/2165011.html"
+    },
+    {
+      "title": "ANA、会員向けサービスを一部再開　不正アクセス検知も流出なし",
+      "url": "https://www.watch.impress.co.jp/docs/news/2165053.html"
+    },
+    {
+      "title": "Claude、スマホのホーム画面にウィジェット作成する新機能",
+      "url": "https://www.watch.impress.co.jp/docs/news/2164942.html"
+    },
+    {
+      "title": "グーグル、リアルタイム会話AI「Gemini Live」にエージェント機能 無料",
+      "url": "https://www.watch.impress.co.jp/docs/news/2164874.html"
+    },
+    {
+      "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+      "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/"
     }
   ],
   "edition": {
     "kind": "normal",
-    "story_count": 15
+    "story_count": 16
   },
   "listening_policy": "eight-minute-v1",
   "hosted_coverage": {
     "candidates": [
       {
-        "id": "s02",
+        "id": "army",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://www.watch.impress.co.jp/docs/news/2164692.html"
+          "https://news.web.nhk/newsweb/na/nd-20261216de92177",
+          "https://news.web.nhk/newsweb/na/nd-20261215de91678"
         ]
       },
       {
-        "id": "s05",
+        "id": "g20",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://www.watch.impress.co.jp/docs/news/2164661.html"
+          "https://news.web.nhk/newsweb/na/nd-20261216de92193",
+          "https://news.web.nhk/newsweb/na/nd-20261216de92176",
+          "https://www.fnn.jp/articles/-/1172331"
         ]
       },
       {
-        "id": "s08",
+        "id": "fukuoka",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://www.watch.impress.co.jp/docs/news/2164608.html",
-          "https://k-tai.watch.impress.co.jp/docs/news/2164716.html"
+          "https://news.web.nhk/newsweb/na/nd-20261215de92032"
         ]
       },
       {
-        "id": "s11",
+        "id": "pow",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://www.watch.impress.co.jp/docs/news/2164563.html"
+          "https://news.web.nhk/newsweb/na/nd-20261216de92183",
+          "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
         ]
       },
       {
-        "id": "s12",
+        "id": "southafrica",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://www.fnn.jp/articles/-/1171530",
-          "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
-          "https://www.theguardian.com/australia-news/2026/dec/15/it-needs-to-end-now-albanese-joins-chorus-of-g20-leaders-demanding-putin-stop-ukraine-war"
+          "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss"
         ]
       },
       {
-        "id": "s19",
+        "id": "haiti",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://www.fnn.jp/articles/-/1171523"
+          "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
+          "https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour"
         ]
       },
       {
-        "id": "s21",
+        "id": "venezuela",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://www.fnn.jp/articles/-/1171521"
+          "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon"
         ]
       },
       {
-        "id": "s27",
+        "id": "europe",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-          "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures"
+          "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss"
         ]
       },
       {
-        "id": "s28",
+        "id": "drc_health",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss"
+          "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report"
         ]
       },
       {
-        "id": "s33",
+        "id": "suica",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://www.bbc.co.uk/news/videos/cw8084m18ry3o?at_medium=RSS&at_campaign=rss"
+          "https://www.watch.impress.co.jp/docs/news/2164934.html"
         ]
       },
       {
-        "id": "s34",
+        "id": "sim",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss"
+          "https://k-tai.watch.impress.co.jp/docs/news/2164948.html"
         ]
       },
       {
-        "id": "s37",
+        "id": "bunkamura",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu"
+          "https://www.watch.impress.co.jp/docs/news/2165034.html"
         ]
       },
       {
-        "id": "s56",
+        "id": "renesas",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/"
+          "https://www.watch.impress.co.jp/docs/news/2165005.html",
+          "https://k-tai.watch.impress.co.jp/docs/news/2165011.html"
         ]
       },
       {
-        "id": "s61",
+        "id": "ana",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/"
+          "https://www.watch.impress.co.jp/docs/news/2165053.html"
         ]
       },
       {
-        "id": "s66",
+        "id": "mobile_ai",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://k-tai.watch.impress.co.jp/docs/news/2164750.html"
+          "https://www.watch.impress.co.jp/docs/news/2164942.html",
+          "https://www.watch.impress.co.jp/docs/news/2164874.html"
+        ]
+      },
+      {
+        "id": "lyria",
+        "body_verified": true,
+        "facts_verified": true,
+        "in_window": true,
+        "newsworthy": true,
+        "source_urls": [
+          "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/"
         ]
       }
     ],
-    "elapsed_seconds": 595,
+    "elapsed_seconds": 385,
     "discovery_complete": true,
     "coverage_gaps": [
-      "NHK/朝日新聞のフィードはHTTP 403 Forbidden、両操作を停止して再取得/別経路復元なし。Al Jazeera本文は空で採用せず。",
-      "消費税減税法案の採決結果と渡邉被告の判決結果は本文の根拠不足で不採用。地震の規模は媒体間不一致のため使わない。",
-      "確認範囲は短い本文抜粋。Claudeの円建て契約条件、iOSのSiriAI機能、Windows攻撃のAI関与、鉄道IC区域外の具体手続き、ワクチン対象年齢・費用は未確認で補完しない。"
+      "朝日新聞フィードの実エラー The read operation timed out：当該操作停止、再試行・別経路復元なし。",
+      "Al Jazeeraの本文抜粋は空。本文なし候補は除外し、同ホストへの追加取得なし。",
+      "国内の食料品消費税・国会採決・再審制度・憲法改正の新しい確定情報は今回の候補内で確認できず。米中会談結果・停戦実施も未確認。",
+      "出典は既存Actionsが返した短い本文抜粋。全文通読を主張せず、途切れた箇所・見出しだけの詳細は不採用。AIの料金・利用対象の詳細、ANAの流出有無は本文で未確認。"
     ],
     "research_passes": 3,
     "publisher_origins": [
+      "NHK",
       "Impress Watch",
       "FNN",
       "nippon.com",
       "BBC",
       "The Guardian",
-      "Al Jazeera",
       "Ars Technica"
     ],
-    "examined_candidates": 63,
+    "examined_candidates": 68,
     "exhaustion_reason": "",
-    "expansion_attempted": false
+    "expansion_attempted": false,
+    "manuscript_characters": 3473
   }
 }
