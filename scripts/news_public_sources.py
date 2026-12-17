@@ -2,6 +2,7 @@
 import concurrent.futures
 import html
 from html.parser import HTMLParser
+from http.client import HTTPException, IncompleteRead
 import json
 import re
 import time
@@ -51,9 +52,13 @@ class Reader:
     def raw(self, url, limit):
         req = urllib.request.Request(url, headers={"User-Agent": AGENT})
         with self.opener.open(req, timeout=8) as response:
+            # Bounded reads may return a short body without raising IncompleteRead.
+            expected = response.length
             data = response.read(limit + 1)
             if len(data) > limit:
                 raise ValueError("size limit")
+            if expected is not None and len(data) < expected:
+                raise IncompleteRead(data, expected - len(data))
             return data, response.headers.get_content_charset()
 
     def get(self, url):
@@ -173,14 +178,14 @@ def collect(source):
             try:
                 page, charset = reader.get(url)
                 row["body_excerpt"] = evidence(page, charset, host)
-            except (OSError, ValueError, LookupError) as exc:
+            except (OSError, HTTPException, ValueError, LookupError) as exc:
                 row["unavailable"] = str(exc)[:100]
                 denied = getattr(exc, "code", None) in (401, 403, 429)
                 failed_hosts[host] = 2 if denied else failed_hosts.get(host, 0) + 1
             output.append(row)
             if len(output) >= 10:
                 break
-    except (OSError, ValueError, ET.ParseError, LookupError) as exc:
+    except (OSError, HTTPException, ValueError, ET.ParseError, LookupError) as exc:
         output.append(dict(publisher=publisher, feed_error=str(exc)[:100]))
     return output
 
