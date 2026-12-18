@@ -1,85 +1,89 @@
 {
   "schema_version": 1,
-  "id": "test-20261217T221037Z",
-  "cutoff_at": "2026-12-17T22:04:05+00:00",
-  "written_at": "2026-12-17T22:10:37+00:00",
-  "manuscript": "まずは、政治・安全保障のニュースです。\n\n安保3文書、きょう閣議決定する方針。\n政府は、安全保障関連の3文書を、18日に閣議決定する方針です。NHKによると、非核三原則は「政策上の方針として堅持する」と記す一方、「持ち込ませず」を巡る考え方の明記は見送られます。非核三原則は、核兵器を持たず、作らず、持ち込ませずという、日本の政策上の原則です。今回伝えられたのは、その原則を文書でどう表現するかという方針で、閣議決定を終えたという発表ではありません。\n\n法人事業税、地方への再配分を約52％にする方針。\n自民党と日本維新の会は、法人事業税のうち地方に配り直す割合を、現在のおよそ30％から、およそ52％に引き上げる方針です。NHKが伝えています。来年度の税制改正に向け、東京とそれ以外の地域の税収格差を是正するための動きです。この割合は、集まった税収を地域に再配分する比率を示します。企業の活動から得られる税収を、どの地域の財源として使うかという、配分の仕組みを変える方針です。\n\n続いて、経済・家計のニュースです。\n\n日銀、政策金利1.5％程度への引き上げを判断へ。\n日銀は18日、2日目の金融政策決定会合を開きます。NHKは、政策金利を1.5％程度に引き上げる決定をする見通しだと伝えました。金融環境がなお緩和的で、物価を押し上げる圧力がかかっているという判断が背景です。政策金利は、金融機関の資金調達などを通じて、経済全体のお金の借りやすさに働きかける金利です。現段階では、決定前の見通しです。\n\nシチリア、島で暮らし続ける若者に月500ユーロの給付。\nイタリアのシチリア島で、島にとどまって暮らすことを選ぶ若者に、月500ユーロを支給する措置が成立しました。BBCが伝えています。住む場所を選ぶことと、公的な生活支援を結び付けた制度です。毎月の給付は、一度きりの支援とは違い、一定の間隔でお金が入る仕組みになります。地域で暮らし続ける人を、定期的な給付で支えようとする動きです。\n\n三菱UFJ銀行、中小企業向けデジタル金融サービスを発表。\n三菱UFJ銀行は17日、中小企業を主な対象とする、法人向けの金融サービス、ビズモを発表しました。手続きをデジタルで進めるサービスで、開始予定は2027年1月26日です。法人は、会社など、法律上の権利や義務の主体として扱われる組織です。会社の資金の出入りは、売上の入金や、取引先への支払いなど、日々の事業と結び付いています。今回は、そうした事業者向けの金融の枠組みを新たに設ける発表です。\n\n続いて、国際のニュースです。\n\n先端半導体の対中輸出疑惑、米商務長官が上院で証言。\nアメリカのラトニック商務長官は17日、エヌビディアの先端半導体が中国に迂回輸出されていた疑惑などを巡り、上院で証言しました。長官は、商務省が密輸の阻止に取り組んでいたと強調しました。BBCも、長官が責任を否定したと伝えています。公聴会は、議会が関係者の説明を聞き、政府の対応などを調べる仕組みです。今回は輸出管理を巡る疑惑について、行政を担う長官の説明が、議会の場で問われました。\n\nフィリピン上院、サラ・ドゥテルテ副大統領の罷免を議決。\nフィリピンの上院は、サラ・ドゥテルテ副大統領を罷免し、公職に就くことも禁じる議決を行いました。BBCが伝えています。罷免は、その人を役職から外すことです。今回の議決では、現在の副大統領という地位と、今後、公職に就けるかという資格の両方について、判断が示されました。議会が政治家の責任を問い、役職や資格を判断する手続きと、刑事裁判で刑罰を決めることは、制度上の役割が異なります。\n\nイスラエル新政府、3000戸超の入植住宅計画を前へ。\nイスラエルの新政府が、3000戸を超える入植者向け住宅の建設計画を進めることを認め、パレスチナ側とイスラエルの平和団体が批判しました。BBCが伝えています。入植地の拡大は、建物の戸数だけでなく、その土地を誰が支配し、誰が住めるかという問題と結び付きます。今回の動きは、住宅が完成したという結果ではなく、建設に向けた計画を前に進めることを認めた段階です。その判断に対して、批判が出ています。\n\nペルーのアンデス山間部で泥流、少なくとも13人死亡。\nペルーのアンデスの山間部で、住宅の集まる場所を泥流が襲い、少なくとも13人が死亡し、10人がけがをしたと、BBCが伝えました。泥流は、水を多く含んだ土砂が流れ下る現象です。地面の一部が崩れるだけでなく、流れてきた土砂が、建物のある場所まで達することで、生活する区域に被害が広がる場合があります。今回の死者数は、報道時点で確認された下限として、少なくとも13人と示されています。\n\n気候変動の損失・損害を支える資金、最初の5か国が受領。\n気候変動に伴う損失や損害を和らげるための資金を、最初の5か国が受け取ったと、BBCが伝えました。資金を用意する計画から、実際に受け取る国へ届ける段階に進んだ動きです。温室効果ガスの排出を減らして、将来の温暖化を抑える費用と、いま生じている被害を支える費用は、目的が異なります。損失や損害への支援では、被害を受けた地域に、実際に資金が届くことが、対応を進めるための節目になります。\n\n続いて、社会・暮らしのニュースです。\n\nEU、TikTokに約3300億円の制裁金を発表。\nEUのヨーロッパ委員会は17日、ティックトックが、利用者の依存を助長する機能に十分な対策を取らなかったとして、日本円で約3300億円の制裁金を科すと発表しました。FNNが伝えています。アーズ・テクニカは、デジタルサービス法に基づく制裁だと報じています。この制度は、大規模なプラットフォームに対し、自らのサービスが人に与える危険を調べ、対策を取るよう求めるものです。利用者保護の対応が問われた処分です。\n\n江戸川区のゴンドラ落下、作業員3人死亡を捜査。\n東京・江戸川区のタワーマンションでゴンドラが落下し、作業員3人が死亡した事故で、警視庁は、業務上過失致死の疑いも視野に捜査しています。FNNが伝えました。業務上過失致死は、仕事で求められる注意を怠り、その結果、人を死亡させたかが問われるものです。設備に何が起きたかと、安全管理をどのように行っていたかは、事故を調べる際の手掛かりになります。\n\n保護者から集めた約35万円を横領として、教師を懲戒免職。\n札幌市教育委員会は、保護者から集めた物品購入費など、およそ35万円を横領したとして、市内の中学校に勤務する36歳の男性教師を、17日付で懲戒免職にしたと発表しました。FNNが伝えています。懲戒免職は、職員の身分を失わせる、最も重い懲戒処分です。保護者から特定の目的で集めた金は、その目的のために預かる金で、受け取った職員が自由に使えるものではありません。\n\nシェアサイクルのノル、来年1月に新車両と新料金。\nドコモ・バイクシェアは、シェアサイクルのノルについて、東京広域、横浜、仙台の各エリアで、2027年1月5日午前10時から、新型の電動アシスト自転車と、新たな料金体系を導入します。電動アシスト自転車は、人がペダルをこぐ力を、モーターが補助するタイプです。今回は、その車両と料金という、利用条件の二つを切り替える変更になります。\n\n最後は、AIのニュースです。\n\nGoogle、音声・映像でやり取りする対話モデルを発表。\nグーグルは、リアルタイムの音声と映像による対話モデル、ジェミニ・ライブ・デュプレックス1と、ジェミニ・ライブ1を、アメリカ時間の16日に発表しました。文字を入力して返答を読む使い方に加え、声や映像を、やり取りに使うためのモデルです。音声や映像を扱えることと、どのサービスで、どの利用者が使えるかは、別の条件になります。\n\nLINEヤフー、Agent iを3倍使える月480円のプラン。\nLINEヤフーは17日、LYPプレミアムで、AIエージェント、エージェント・アイを通常の3倍利用できる、エージェント・アイ・プラス・プランを提供し始めました。月額料金は480円です。AIエージェントは、依頼に応じて調べたり、作業を進めたりするAIの仕組みです。今回は、サービスを利用できる量と、月ごとの料金を組み合わせた、新しい利用条件が示されました。",
+  "id": "test-20261218T221137Z",
+  "cutoff_at": "2026-12-18T22:05:24+00:00",
+  "written_at": "2026-12-18T22:11:37+00:00",
+  "manuscript": "まずは、地震・気象のニュースです。\n\n北海道東方沖でM7.4、後発地震注意情報を発表。\n18日午後10時前、北海道東方沖を震源とするマグニチュード7.4の地震があり、北海道で震度5強を観測しました。気象庁は19日午前0時15分、北海道・三陸沖後発地震注意情報を発表しました。政府は、対象地域の住民に、今後1週間程度、災害への備えを確認するよう呼びかけています。この注意情報は、千島海溝や日本海溝沿いで、大きな地震の可能性が普段より高まっていることを知らせるものです。発生する日時や場所を特定した予知ではなく、備えを点検するための情報です。\n\n北日本で荒天、20日から21日は関東甲信で大雪のおそれ。\n北日本を中心に、強い冬型の気圧配置で荒れた天気となり、気象庁は猛吹雪や暴風などへの警戒を呼びかけています。一方、本州の南を進む低気圧の影響で、20日から21日にかけては、関東甲信の山沿いを中心に大雪となるおそれがあります。国土交通省と気象庁は、東京23区でも積雪が見込まれるとして注意を呼びかけました。北日本の今の荒天と、あす以降の関東甲信の雪の予報は、時期と地域が異なります。\n\n続いて、政治・経済のニュースです。\n\n政府、5年間の防衛費約66兆3000億円を盛り込む3文書を決定。\n政府は、新たな安全保障関連の3文書を決定しました。NHKによると、来年度からの5年間の防衛費を、66兆3000億円程度とすることが盛り込まれています。安全保障の文書は、国がどのような方針で防衛などを進めるかを示す枠組みです。示された金額は、1年分の支出ではなく、5年間を通じた規模です。決定した方針を実際の整備に移す際には、年度ごとの予算や財源の確保が関わることになります。\n\n日銀、政策金利を1.5％程度に引き上げると決定。\n日銀は18日、政策金利を1.5％程度に引き上げることを決めました。これに連動して、多くの銀行が、円の普通預金金利の引き上げを発表しています。前回は会合の見通しでしたが、今回は日銀が実際に引き上げを決定したという進展です。政策金利は金融政策のために定める金利で、個々の銀行が利用者の預金に付ける金利とは、役割が異なります。銀行ごとの預金金利は、それぞれの発表で、変更時期や条件が示されます。\n\nPayPay銀行、対象預金の金利を来年2月に引き上げへ。\nPayPay銀行は18日、ステップアップ円預金の金利を、2027年2月1日に引き上げると発表しました。普通預金の金利は最大で年0.8％となり、年0.1％分のPayPayポイントも組み合わせます。「最大」という表示は、すべての利用者に同じ条件で適用されるという意味ではありません。また、預金利息として受け取る部分と、ポイント特典として受け取る部分は、性質が異なります。金額に相当する表示を見る際には、その内訳が利用条件を理解する鍵になります。\n\n続いて、社会・暮らしのニュースです。\n\nえきねっとへの不正アクセス、1万3336人のJRE ID漏えいを把握。\nJR東日本は18日、えきねっとへの不正なアクセスにより、一部の利用者のJRE IDが、第三者に漏えいしたと発表しました。会社がその時点で把握している対象は、1万3336人です。えきねっとは、JR東日本のインターネット予約サービスです。IDは、利用者をアカウントで識別するための情報で、パスワードや決済に使う情報とは役割が異なります。\n\nMeta、米国の10代向けSNS保護機能を強化。\nメタは、アメリカのインスタグラムとフェイスブックで、10代向けの保護機能を強化すると発表しました。15分ごとに休憩を促す機能や、おすすめ投稿を制限する機能を提供し始めるとしています。SNSのおすすめ表示は、利用者が自分で探したもの以外の投稿にも触れる入口になります。その表示を制限することと、一定の間隔で休憩を促すことは、それぞれ利用の仕方に働きかける仕組みです。今回の発表は、米国の10代向けの対応です。\n\n名鉄蒲郡線、国の交付金を活用して全駅にIC対応設備を導入へ。\n来年4月以降の存続が決まった名鉄蒲郡線で、整備費用に国の交付金を使うことが認められました。FNNによると、全ての駅に、交通系ICカードに対応した改札機などが導入される見通しです。鉄道を維持する判断と、利用する設備を更新することは、別の段階です。交付金は、国が特定の目的のために地方などへ配る資金で、今回は路線の整備費用に使う枠組みが認められました。設備がすでに稼働したという発表ではありません。\n\n警視庁、16の警察署を8署に統合すると発表。\n警視庁は、67年ぶりに警察署を再編し、16署を8署に統合すると発表しました。FNNが伝えています。今回示された数は、統合の対象となる警察署の数です。警察署は、地域の事件対応や捜査などを担う拠点です。組織をまとめる際には、拠点をどこに置くかと、地域で担っていた仕事をどう引き継ぐかが関わります。\n\n続いて、国際・司法のニュースです。\n\nカナダの裁判所、無作為の車両停止を認める法律の一部に違憲判断。\nカナダの最高裁判所は、無作為に車を止めることを認める道路交通法の一部が、憲法に反すると判断しました。BBCが伝えています。ガーディアンによると、ケベック州の警察には幅広い裁量がありましたが、裁判所は、誰が止められるかに人種が大きな役割を果たしていたと認定しました。法律で認められた権限でも、実際に誰に対して、どう使われていたかが、権利の審査で問われることを示す判断です。\n\nドイツ上院、AfDの禁止の可能性を検討する委員会を設置へ。\nドイツの上院は、極右政党、ドイツのための選択肢、AfDを禁止できるかを調べる委員会を設ける議決を行いました。BBCが伝えています。政党の活動を禁じる判断は、その党の組織だけでなく、支持する人が投票で意思を示す選択肢にも関わります。今回の議決は、禁止そのものを決めた結果ではなく、検討するための組織を作る段階です。\n\nチリ、元消防士ら7人に大規模火災を起こしたとして拘禁刑。\nチリの裁判所は、大規模な火災を起こしたとして、元消防士や森林行政の職員、合わせて7人に、20年から38年の拘禁刑を言い渡しました。BBCが伝えています。この数字は、7人への刑を合計した長さではなく、それぞれに言い渡された刑期の範囲です。消防や森林行政に関わっていた人たちが、火を起こした行為について責任を問われました。\n\nランペドゥーザ島沖でボートが岩に衝突、少なくとも15人死亡。\nイタリアのランペドゥーザ島沖で、ゴムボートが岩に衝突し、少なくとも15人の移民が死亡したと、BBCが伝えました。亡くなった人には、女性や子どもが含まれるとしています。ランペドゥーザ島は、地中海にあるイタリアの島です。「少なくとも」という表現は、その時点で確認された人数の下限を示します。今回の15人は、被害の最終的な集計として伝えられた数字ではありません。\n\nクリミアにつながる橋への攻撃、ロシア側が発表。\nロシア側が任命した現地のトップは、ウクライナが、ロシアと占領下のクリミアを結ぶ重要な橋を攻撃したと述べました。BBCが伝えています。橋は、地域の間を人や物が移動するための交通基盤です。地域をつなぐ通路への攻撃は、交通や物流を確保する問題と関わります。\n\n最後は、AIのニュースです。\n\nMeta、自然な音声対話を目指すMuseのモデルを発表。\nメタは、アメリカ時間の17日、リアルタイムの音声対話モデル、ミューズ・リアルタイム・ボイスを発表しました。AIエージェントと、自然な声の会話をするためのモデルです。文章を入力して返答を読む方法に加え、声でやり取りする接点を作る技術になります。モデルそのものの発表と、どのサービスや利用者に提供するかという条件は別です。\n\nBox、Claude向けプラグインを全ユーザーに一般提供。\nボックスは、アメリカ時間の17日、アンソロピックとの提携を広げると発表しました。クロード向けのプラグインを強化し、ボックスの全ユーザーを対象に、一般提供を始めています。プラグインは、AIと外部のサービスなどをつなぐ追加機能のことです。クロード側の契約や料金の条件と、ボックス側で対象になる範囲は、それぞれ別の情報になります。",
   "sources": [
     {
-      "title": "政府 安全保障関連3文書 きょう閣議決定へ",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261217de93388"
+      "title": "対象182自治体は 北海道・東北・関東7道県 後発地震注意情報",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261218de94083"
     },
     {
-      "title": "東京と地方の税収格差是正へ きょう税制改正大綱決定",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261218de93423"
+      "title": "後発地震注意情報 気象庁「周辺では過去にM8級や続発事例も」",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261218de94027"
     },
     {
-      "title": "日銀 金融政策決定会合2日目 利上げを決定か",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261218de93415"
+      "title": "「自らの命は自らが守る」防災庁など災害への備え呼びかけ　「北海道・三陸沖後発地震注意情報」発表　北海道で最大震度5強地震",
+      "url": "https://www.fnn.jp/articles/-/1174682"
     },
     {
-      "title": "Sicily to offer €500 a month to stop young people leaving",
-      "url": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss"
+      "title": "あす～あさってにかけて関東甲信山沿い大雪 東京23区も積雪か",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261219de94146"
     },
     {
-      "title": "三菱UFJ銀、中小企業強化へ新ブランド「BizMO」 口座もカードもフルデジタル",
-      "url": "https://www.watch.impress.co.jp/docs/news/2165729.html"
+      "title": "20日～21日は関東で大雪警戒　月曜朝の通勤・通学に影響のおそれ",
+      "url": "https://www.watch.impress.co.jp/docs/news/2166208.html"
     },
     {
-      "title": "米商務長官 公聴会出席 エヌビディア先端半導体う回輸出疑惑で",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261217de93386"
+      "title": "政府 安保3文書決定 理解得ながら防衛力整備の考え",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261219de94110"
     },
     {
-      "title": "エヌビディア問題でアメリカ商務長官が議会上院で証言　中国への半導体密輸疑惑で閣僚対立",
-      "url": "https://www.fnn.jp/articles/-/1173934"
+      "title": "普通預金金利は0.6%に　1%超えなど独自優待キャンペーンも",
+      "url": "https://www.watch.impress.co.jp/docs/news/2166191.html"
     },
     {
-      "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
-      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+      "title": "PayPay銀行の普通預金金利、ポイント込みで最大年0.9％相当へ",
+      "url": "https://k-tai.watch.impress.co.jp/docs/news/2166054.html"
     },
     {
-      "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
-      "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss"
+      "title": "JR東日本「えきねっと」に不正アクセス　JRE IDログインを一時停止",
+      "url": "https://www.watch.impress.co.jp/docs/news/2166154.html"
     },
     {
-      "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
-      "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss"
+      "title": "Meta、10代のSNS利用を1日2時間に制限　深夜はアクセス禁止　米国で",
+      "url": "https://www.watch.impress.co.jp/docs/news/2165969.html"
     },
     {
-      "title": "At least 13 killed by mudslide in Peruvian Andes",
-      "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss"
+      "title": "全駅に交通系ICカード対応の改札機など…来年4月以降の存続決まった名鉄蒲郡線 整備費用に国の交付金活用へ",
+      "url": "https://www.fnn.jp/articles/-/1174748"
     },
     {
-      "title": "Five countries first to receive cash from UN loss and damage climate fund",
-      "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss"
+      "title": "警視庁の警察署を67年ぶりに再編　102署から94署に　少子高齢化の中、統合で機能強化へ",
+      "url": "https://www.fnn.jp/articles/-/1174679"
     },
     {
-      "title": "TikTokにEUが制裁金3300億円　未成年者の15％が1日4時間以上利用　「無限スクロール無効化」などサービス変更要求",
-      "url": "https://www.fnn.jp/articles/-/1173936"
+      "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
+      "url": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
-      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/"
+      "title": "Canada’s top court cites racial profiling in forbidding arbitrary police stops",
+      "url": "https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police"
     },
     {
-      "title": "29階建てタワマンからゴンドラ落下3人死亡　業務上過失致死も視野に捜査　東京・江戸川区",
-      "url": "https://www.fnn.jp/articles/-/1173935"
+      "title": "German states back commission to assess possible ban on far-right AfD",
+      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "中学校の女子バレー部顧問の36歳男性教師が部活費用から35万円横領し懲戒免職…教頭の聞き取りに「預かった金が盗まれた」とウソ報告も…20万円は生活費や外食費に…市教委は刑事告発も検討　＜北海道札幌市＞",
-      "url": "https://www.fnn.jp/articles/-/1173944"
+      "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+      "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "ドコモバイクシェア「ノル」、東京でも新型車両・新料金　1月5日から",
-      "url": "https://www.watch.impress.co.jp/docs/news/2165649.html"
+      "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
+      "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "グーグル、見る・聞く・話すを同時にできる「Gemini Live Duplex 1」",
-      "url": "https://www.watch.impress.co.jp/docs/news/2165822.html"
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "LINEヤフー、「LYPプレミアム」にAgent i専用プラン 月額480円で3倍使える",
-      "url": "https://www.watch.impress.co.jp/docs/news/2165641.html"
+      "title": "Meta、会話中に作業を並行処理する音声モデル「Muse Realtime Voice」",
+      "url": "https://www.watch.impress.co.jp/docs/news/2165994.html"
+    },
+    {
+      "title": "Box、Claude向けプラグイン強化　Anthropicと提携拡大",
+      "url": "https://k-tai.watch.impress.co.jp/docs/news/2166114.html"
     }
   ],
   "edition": {
@@ -90,176 +94,177 @@
   "hosted_coverage": {
     "candidates": [
       {
-        "id": "security_docs",
+        "id": "hokkaido_quake",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://news.web.nhk/newsweb/na/nd-20261217de93388"
+          "https://news.web.nhk/newsweb/na/nd-20261218de94083",
+          "https://news.web.nhk/newsweb/na/nd-20261218de94027",
+          "https://www.fnn.jp/articles/-/1174682"
         ]
       },
       {
-        "id": "tax_reallocation",
+        "id": "snow_weather",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://news.web.nhk/newsweb/na/nd-20261218de93423"
+          "https://news.web.nhk/newsweb/na/nd-20261219de94146",
+          "https://www.watch.impress.co.jp/docs/news/2166208.html"
         ]
       },
       {
-        "id": "boj_outlook",
+        "id": "defense_decision",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://news.web.nhk/newsweb/na/nd-20261218de93415"
+          "https://news.web.nhk/newsweb/na/nd-20261219de94110"
         ]
       },
       {
-        "id": "sicily_grant",
+        "id": "boj_hike",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss"
+          "https://www.watch.impress.co.jp/docs/news/2166191.html"
         ]
       },
       {
-        "id": "bizmo",
+        "id": "paypay_deposit",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://www.watch.impress.co.jp/docs/news/2165729.html"
+          "https://k-tai.watch.impress.co.jp/docs/news/2166054.html"
         ]
       },
       {
-        "id": "nvidia_hearing",
+        "id": "ekinet_leak",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://news.web.nhk/newsweb/na/nd-20261217de93386",
-          "https://www.fnn.jp/articles/-/1173934",
-          "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+          "https://www.watch.impress.co.jp/docs/news/2166154.html"
         ]
       },
       {
-        "id": "sara_duterte",
+        "id": "meta_teen_controls",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss"
+          "https://www.watch.impress.co.jp/docs/news/2165969.html"
         ]
       },
       {
-        "id": "israel_settlements",
+        "id": "gamagori",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss"
+          "https://www.fnn.jp/articles/-/1174748"
         ]
       },
       {
-        "id": "peru_mudslide",
+        "id": "tokyo_police_reorg",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss"
+          "https://www.fnn.jp/articles/-/1174679"
         ]
       },
       {
-        "id": "climate_payments",
+        "id": "canada_stops",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss"
+          "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
+          "https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police"
         ]
       },
       {
-        "id": "tiktok_penalty",
+        "id": "germany_afd_commission",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://www.fnn.jp/articles/-/1173936",
-          "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/"
+          "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss"
         ]
       },
       {
-        "id": "gondola",
+        "id": "chile_arson_sentences",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://www.fnn.jp/articles/-/1173935"
+          "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss"
         ]
       },
       {
-        "id": "school_money",
+        "id": "lampedusa",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://www.fnn.jp/articles/-/1173944"
+          "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss"
         ]
       },
       {
-        "id": "noll",
+        "id": "crimea_bridge",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://www.watch.impress.co.jp/docs/news/2165649.html"
+          "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
         ]
       },
       {
-        "id": "gemini_live_models",
+        "id": "meta_voice",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://www.watch.impress.co.jp/docs/news/2165822.html"
+          "https://www.watch.impress.co.jp/docs/news/2165994.html"
         ]
       },
       {
-        "id": "agent_i_plan",
+        "id": "box_claude",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://www.watch.impress.co.jp/docs/news/2165641.html"
+          "https://k-tai.watch.impress.co.jp/docs/news/2166114.html"
         ]
       }
     ],
-    "elapsed_seconds": 470,
+    "elapsed_seconds": 453,
     "discovery_complete": true,
     "coverage_gaps": [
-      "朝日新聞フィード The read operation timed out は当該操作停止、再試行・別経路復元なし。Al Jazeera10件は本文抜粋が空で不採用。",
-      "安保3文書の閣議決定、税制大綱・法律の成立、日銀の利上げ決定はいずれも確認基準時点では未確認。方針・見通しとして収録。",
-      "米議会の拒否権を覆す議決は本文にあるが、法案の内容の文が途切れ、見出しにしかない内容で記事を作らず不採用。陸自事件の供述も途中で切れており補完しない。",
-      "確認範囲は既存Actionsが返した短い本文抜粋の完全な事実節。元記事全文通読は主張しない。AIモデルの提供対象・料金、NOLLの新料金額などは未確認。"
+      "朝日新聞フィード The read operation timed out は当該操作を停止、再試行・別経路復元なし。Al Jazeera10件は本文抜粋が空で不採用。",
+      "地震・雪は本文で確認した発生、注意情報発表、政府の備え呼び掛け、予報に限定。津波の現況、最新被害、注意情報の全対象自治体一覧、積雪量・運休は未確認。",
+      "国内税制大綱の成立結果、陸自事件の押収動画詳細、レバノンの撤収範囲などは本文が途切れた部分や見出しだけの内容を補完しない。",
+      "既存Actionsの短い本文抜粋の完全な事実節を確認。元記事全文通読は主張せず、Metaの1日2時間制限・深夜禁止、メルカリの7216人など本文未確認の詳細は不採用。AIの料金や利用条件の未確認部分も補完しない。"
     ],
     "research_passes": 3,
     "publisher_origins": [
@@ -271,7 +276,7 @@
       "The Guardian",
       "Ars Technica"
     ],
-    "examined_candidates": 72,
+    "examined_candidates": 70,
     "exhaustion_reason": "",
     "expansion_attempted": false,
     "manuscript_characters": 3435
