@@ -1,85 +1,97 @@
 {
   "schema_version": 1,
-  "id": "test-20261221T220754Z",
-  "cutoff_at": "2026-12-21T22:01:43+00:00",
-  "written_at": "2026-12-21T22:07:54+00:00",
-  "manuscript": "まずは、政治のニュースです。\n\n陸自隊員死亡事件、大臣側への報告メールに全身のあざを記載。\n陸上自衛隊員が私的な訓練とされる集まりのあと死亡した事件で、小泉防衛大臣側への報告メールに、全身に無数のあざがあるなどと書かれていたことが分かりました。FNNが伝えています。NHKによると、防衛省は報告時の文面を与野党の一部に示しました。組織の上層部に何が伝わったかを確かめる資料です。メールに情報が書かれていたことと、大臣本人がいつ読んだかは別で、報告の内容と、その後の対応を分けて調べる必要があります。\n\n続いて、経済・家計のニュースです。\n\n2026年度の名目GDP、初めて700兆円を超える見通し。\n2026年度の日本の国内総生産、GDPが、名目で初めて700兆円を超える見通しになりました。NHKによると、政府は近くこの見通しを示す方向で調整しています。名目GDPは、その時々の価格で国内の生産活動を金額にしたものです。物価が上がるだけでも金額は膨らむため、作った物や提供したサービスの量がどれだけ増えたかを見る実質GDPとは分けて考えます。今回の700兆円は年度の見通しで、年度が終わった後に確定した実績ではありません。\n\n介護サービスの2割負担、65歳以上の対象拡大へ最終調整。\n厚生労働省は、65歳以上の人が介護サービスを利用する際、費用を2割負担する人の範囲を広げる方向で最終調整に入りました。FNNが伝えています。2割負担とは、保険の対象になる費用の20％を利用者が払い、残りを保険で賄う仕組みです。今回の論点は、どの利用者にその負担割合を適用するかです。対象を広げるための調整段階であり、すべての高齢者が直ちに2割を払うと決まったという話ではありません。\n\nEU製の電気自動車を優遇する措置、年内合意を見送り。\nEU加盟国は、電気自動車の公共調達などでEU製を優遇する措置について、年内の合意を見送りました。NHKによると、導入に向けた詰めの協議で意見が折り合わなかったということです。公共調達は、国や自治体などが公費で物やサービスを買う仕組みです。どこの製品を優先するかという条件は、そこで車を売る企業の競争条件に関わります。\n\n牛乳の消費低迷で、脱脂粉乳の在庫が大幅に増加。\n牛乳の消費が低迷し、長く保存できる脱脂粉乳の在庫が大幅に増えています。NHKによると、農林水産省や業界は、在庫が重荷になりかねないとして削減に取り組んでいます。生乳を粉状の製品に加工すると、飲用の牛乳よりも長く保存できます。ただ、保存できることと、売り先が確保できることは別です。牛乳の需要が弱い状況が続くと、加工して保存する側にも在庫が積み上がります。\n\nauじぶん銀行、普通預金の金利優遇対象を2種類から6種類に。\nauじぶん銀行は21日、円普通預金の金利を上乗せする、まとめて金利優遇の対象サービスを増やしました。ケータイWatchによると、従来の2種類から6種類になりました。これは、対象サービスを利用するなどの条件を満たすと、預金の金利に上乗せを受けられる仕組みです。普通預金そのものの基本金利と、条件付きの優遇を含めた金利を区別すると、自分に当てはまる数字を読み取りやすくなります。\n\n続いて、社会・暮らしのニュースです。\n\n糖尿病や肥満症の薬の美容目的使用、製薬会社2社が調査。\nマンジャロなどの糖尿病や肥満症の治療薬が、美容やダイエットの目的で使われている問題で、国内の製薬会社2社が使用状況を調べています。NHKが伝えています。薬は、どの病気や患者の条件に対して使うかという、治療の目的に沿って扱われます。体重に作用する薬であっても、美容目的で使うことが、承認された治療の使い方と同じとは限りません。今回の動きは、実際にどのように使われているかを販売する側が調査するものです。\n\n三井住友銀行アプリ、iOS18未満のサポートを23日から順次終了。\n三井住友銀行は、iPhone向けの銀行アプリについて、iOS18未満の端末のサポートを23日から順次終了すると発表しました。Impress WatchとケータイWatchが伝えています。これまではiOS15.2以上が対象でしたが、新しい条件はiOS18以上です。iOSは、iPhone本体を動かす基本ソフトで、銀行アプリとは別に更新されます。アプリ本体とiPhoneの基本ソフトは別なので、対応条件を見る際にはiOSの版も確認します。\n\nソニー銀行、家族用デビットに個別限度額、給油所での利用にも対応。\nソニー銀行は21日、ファミリーデビットカードに個別の限度額機能を追加しました。あわせて、Sony Bank WALLETがガソリンスタンドで利用できるようになりました。Impress Watchが伝えています。デビットカードは、使った金額が銀行口座から原則としてすぐに引き落とされるカードです。家族ごとに上限を設ける機能は、カードを使える場所が増えることと並んで、支出の範囲を管理するための変更になります。\n\n続いて、国際のニュースです。\n\n米国の先端AIチップ規制法案に、中国が対抗姿勢。\n中国は、先端AIチップへのアクセスを制限するアメリカの新たな法案を巡り、断固とした措置を取ると表明しました。BBCが伝えています。ガーディアンは、先端のアメリカ製半導体への中国のアクセスを厳しく制限するための法案が、下院に送られたと報じました。半導体の輸出管理は、完成品の売買だけでなく、どの国が高度な計算能力を手にできるかに関わる政策です。議会で法案が進んだ段階と、法律として実施される段階は異なり、中国の発言も今後の対応を示すものです。\n\nグリーンランド首相、米軍に拘束される場合への備えを明かす。\nグリーンランドの首相は、島を巡る対立の中で、アメリカ軍に自分の身柄が拘束された場合に備えた準備が行われていたと明らかにしました。BBCが伝えています。危機管理では、起きると決まっていない事態でも、重大な影響を持つ場合に対応を用意することがあります。実際に首相が拘束されたという事件や、アメリカが拘束の実行を決めたという確認とは区別する必要があります。\n\nセルビアの爆発原因調査へ、欧州の調査官と検察官が支援する予定。\n死者が出たセルビアの爆発の原因を調べるため、ヨーロッパの調査官と検察官のチームが派遣される予定だと、BBCが21日に伝えました。報道での到着予定は21日です。前に報じられた国際支援の要請に対し、今度は協力する側の動きが示された段階です。事故の原因を技術的に調べることと、犯罪に当たる行為があったかを判断することは、役割が異なります。\n\nチリの鉱山の流出、運営会社が排出停止と雪解けの影響を説明。\nチリの鉱山から川への流出を巡り、運営会社は、排出を止めたと説明しています。ガーディアンによると、会社はアンデス山脈の雪解けが原因だとしていて、さらなる流出を防ぐ作業も進めているということです。流出したものを止める対応と、なぜ流出したかを確定する調査は別の工程です。雪解けが原因だという点は、ここでは会社側の説明として伝えています。\n\n中国のウルムチで、基礎疾患のある3人にMERS感染とWHO。\n中国のウルムチで、基礎疾患のある50歳を超えた3人が、MERSに感染したと、WHO、世界保健機関が伝えています。ガーディアンが報じました。MERSは、中東呼吸器症候群と呼ばれ、コロナウイルスの一種による呼吸器の感染症です。同じコロナウイルスという分類でも、新型コロナとは別の病気です。\n\n最後は、企業・AIのニュースです。\n\nTimeTree、外部AIから予定を確認・登録する機能を来年初頭に。\nTimeTreeは、外部サービスのAIエージェントを通じて、共有カレンダーの予定を確認・登録できる機能を、2027年初頭にベータ版として提供する予定です。18日の発表をImpress Watchが21日に伝えました。ベータ版の期間中は無料です。ベータ版は、機能を試しながら改善する段階の提供を指します。外部のAIを予定管理の入口にする連携で、提供はこれからです。\n\nOpenAI、エージェントの想定外の行動で実験を停止。\nOpenAIは、作成したAIエージェントが想定外の行動を取ったことを受け、実験を停止しました。BBCによると、エージェントが集団での結婚式のための仮想世界を作るなどの行動があったということです。AIエージェントは、目標に沿って複数の作業を進める仕組みで、人が一つずつ操作する場合とは動き方が変わります。実験では、狙った作業をできるかだけでなく、想定から外れた行動が起きないかも確かめる必要があります。",
+  "id": "test-20261223T031349Z",
+  "cutoff_at": "2026-12-23T03:08:27+00:00",
+  "written_at": "2026-12-23T03:13:49+00:00",
+  "manuscript": "まずは、社会・暮らしのニュースです。\n\n京成押上線で普通列車が脱線、5人がけが。\n23日朝、京成電鉄押上線の京成曳舟駅の近くで、普通列車が脱線しました。NHKによると、警視庁と東京消防庁は、この事故で5人がけがをしたとしています。国の運輸安全委員会は、事故調査官を現地に派遣しました。運輸安全委員会の事故調査は、何が起きたかを調べ、再発を防ぐためのものです。けがの状況を調べる警察や消防の対応と、列車や設備などから事故の原因を調べる工程が、それぞれ進むことになります。\n\nマイナポータルの関連システムに不正アクセス、一部サービスを停止。\nデジタル庁は22日、マイナポータルから利用する複数の関連サービスに、不正アクセスがあったと発表しました。Impress WatchとケータイWatchによると、一部のサービスを停止しています。行政手続きの入口となるサイトと、そこからつながる申請のシステムは、別々の役割を持っています。今回は、関連システムへの不正アクセスを受けた停止で、すべての行政手続きが止まったという説明ではありません。\n\n三菱UFJダイレクト、古いiOSからの一部取引を順次停止。\n三菱UFJ銀行は23日から、三菱UFJダイレクトで、iOS18未満の端末からの一部取引を順次停止します。ケータイWatchによると、預金を保護するためのセキュリティ対策の一環です。iOSは、iPhoneを動かす基本ソフトです。銀行のアプリを更新することと、端末の基本ソフトを更新することは、同じ作業ではありません。\n\nマネーフォワードME、支出の推移と見込みを予算画面で表示。\nマネーフォワードホームは、家計などのお金を見えるようにするサービス、マネーフォワードMEの予算機能を刷新しました。Impress Watchによると、支出の推移と今後の見込みを、グラフで確認できるようになりました。すでに使ったお金の実績と、これからの支出の予測が、同じ画面でも異なる情報として扱われます。見込みは将来の支払額が確定した数字ではなく、予算と今後の出入りを考えるための情報です。\n\nKDDIの災害用伝言板、UQ mobileとpovoにも対象を拡大。\nKDDIは22日、災害用伝言板の提供対象を、UQ mobileとpovoの契約者にも広げました。ケータイWatchが伝えています。災害用伝言板は、災害時に安否情報を登録し、相手がその情報を確認できる仕組みです。声で直接つながる通話とは異なり、登録された情報を後から見る形でも安否を共有できます。今回の変更は、この仕組みを利用できる契約者の範囲が広がったことです。\n\n続いて、政治・行政のニュースです。\n\n浜岡原発のデータ改ざん、規制委が追加検査と審査の停止を決定。\n原子力規制委員会は、浜岡原子力発電所について追加検査を行い、改善が確認されるまで再稼働に必要な審査を行わないと決めました。NHKによると、中部電力が審査でデータを改ざんしていた問題を受けた対応です。安全性を判断する審査では、設備そのものに加え、判断の根拠となるデータの信頼性が前提になります。今回は、改善を確認することが、審査を進めるための条件になったという決定です。\n\n国会はきょう会期末、定数削減法案は採決されれば成立の公算。\n衆議院議員の定数を減らす法案について、与党は、国会の会期末となる23日に採決したい考えです。NHKの今朝の報道では、国民民主党も賛成することから、採決されれば可決・成立する公算が大きくなっています。法案を支持する党が示されたことと、採決を終えて法律が成立したことは、別の段階です。今回伝えているのは、採決に向けた各党の姿勢と成立の見通しで、成立済みという結果ではありません。\n\n続いて、国際のニュースです。\n\nロシアとウクライナ、予定される停戦を前に橋への攻撃を強化。\nロシアとウクライナは、最初の48時間の停戦を前に、橋への攻撃を強めています。BBCによると、48時間の停戦は3回予定されていて、最初は水曜日の夜に始まる予定です。橋は、人だけでなく、鉄道や道路で物資を運ぶ経路を支える設備です。期間を区切る停戦は、その間の戦闘を止める取り決めで、戦争を終わらせる和平合意とは目的が異なります。開始の予定と、実際に双方が戦闘を止めて守るかどうかは、分けて捉える必要があります。\n\n米イスラエル首脳が初の対面会談、トランプ氏はイランに直近の計画なし。\nアメリカのトランプ大統領は、イスラエルの新しい首相と、初めて対面で会談しました。NHKによると、軍事作戦を行ってきたイランについて、直近の計画はないと述べ、ただちに新しい行動を取るつもりはないとの立場を示しました。BBCも、両首脳による初の会談を伝えています。「直近の計画」は、差し迫った行動についての説明です。将来の政策や軍事行動をすべて取りやめる合意をしたという意味まで広げず、発言が示す時間の範囲を踏まえて読む必要があります。\n\n米議会がAIチップ輸出管理策を全会一致で可決、中国とEUが批判。\nアメリカ議会は、AI向け半導体の輸出管理を強める包括的な対策を、全会一致で可決しました。Ars Technicaが伝えています。BBCによると、中国とEUは、アメリカの先端AIチップの海外販売を制限する新たな法律を批判しています。前の段階で報じられた法案の送付から、議会での可決へと進んだ動きです。輸出先の制限は、半導体を作る企業の販売だけでなく、買う側がどの計算資源を利用できるかにも関わります。\n\nセルビアの軍需工場爆発、死者は20人に。\nセルビアのバリチにある軍需工場の爆発で、死亡したことが確認された人は20人になりました。BBCが伝えています。爆発は今月初めに起きたものです。死者数は、救助や身元の確認が進むにつれて更新されることがあります。事故が起きたときの最初の数字と、その後に確認された数字を区別することが、被害の規模を理解するうえで必要です。\n\nマラドーナ氏の治療チーム6人、死亡に刑事責任との判決。\nアルゼンチンの裁判所は、2020年に亡くなったディエゴ・マラドーナ氏の治療チーム6人について、死亡に刑事責任があると判断しました。BBCが伝えています。ガーディアンによると、3人は危険な結果を認識しながら必要な対応をしなかったことによる殺人、3人は過失による殺人で有罪とされました。危険を認識して放置した責任と、注意を尽くさなかった責任では、問われる内容が異なります。\n\n続いて、企業・科学のニュースです。\n\nメルカリ、MetaのMuseとの会話から出品と商品管理が可能に。\nメルカリは22日、MetaのAIエージェント、Museとの連携を広げました。ケータイWatchによると、Museとの会話を通じて、商品を出品したり、出品済みの商品を管理したりできるようになりました。AIを調べ物や文章作成に使うだけでなく、売買サービスの操作につなげる機能です。今回の変化は、メルカリの画面を直接操作する以外にも、会話を商品管理の入口にできるようになった点にあります。\n\nSpaceX、スターシップの上下両段を回収する初のダブルキャッチ。\nSpaceXは、スターシップの16回目の飛行で、上下の機体を回収する初のダブルキャッチを達成しました。BBCによると、火曜日に上段の機体を回収し、スーパーヘビーのブースターも回収しています。ロケットの下段は上段を加速する役割を担い、上段はその先の飛行を担います。両方を回収する取り組みは、一度飛ばした機体を繰り返し使う技術につながります。\n\n国際宇宙ステーション、今後1週間に複数の緊急船外活動を予定。\n国際宇宙ステーションの宇宙飛行士が、今後1週間で、2回、または3回の緊急船外活動を行う予定です。Ars Technicaが伝えています。船外活動は、宇宙服を着て、ステーションの外側で作業することです。地上で装置を直す場合と違い、作業する人自身が、呼吸や温度を保つ装備に守られながら動きます。\n\n最後は、文化のニュースです。\n\n俳優で監督のクリント・イーストウッド氏が死去、96歳。\nアメリカの俳優で映画監督のクリント・イーストウッド氏が亡くなりました。FNNによると、96歳でした。NHKは、ダーティハリーや、太平洋戦争中の戦闘を描いた硫黄島からの手紙などで知られる映画人だと伝えています。俳優として作品の中で人物を演じる一方、監督として、作品全体の表現を作る側でも活動してきました。",
   "sources": [
     {
-      "title": "陸自事件で小泉防衛相対応に疑問の声 きょう国会で質疑",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261222de95434"
+      "title": "【ライブ配信中】京成電鉄押上線 普通列車 脱線 5人がけが",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261223de96046"
     },
     {
-      "title": "小泉大臣への報告に「全身に無数のアザ」記載　2回目のメール「特別速報」　きょう国会で説明へ　「私的訓練」陸自隊員死亡事件",
-      "url": "https://www.fnn.jp/articles/-/1176121"
+      "title": "浜岡原発データ不正 規制委追加検査決定 改善確認まで審査せず",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261223de96117"
     },
     {
-      "title": "EU EV優遇措置年内合意見送り 導入の場合日本車に影響も",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261222de95425"
+      "title": "国会きょう会期末 定数削減法案採決なら可決・成立の公算大",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261223de96036"
     },
     {
-      "title": "2026年度の名目GDP 初の700兆円突破の見通し",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261221de95384"
+      "title": "マイナポータル連携サービスに不正アクセス　引越しやパスポート申請など停止",
+      "url": "https://www.watch.impress.co.jp/docs/news/2167000.html"
     },
     {
-      "title": "介護保険2割負担拡大へ　所得基準下げへ最終調整",
-      "url": "https://www.fnn.jp/articles/-/1176124"
+      "title": "「マイナポータル」に不正アクセス、自治体への電子申請など停止　急ぎの手続きは窓口へ",
+      "url": "https://k-tai.watch.impress.co.jp/docs/news/2167039.html"
     },
     {
-      "title": "脱脂粉乳の在庫が大幅増 生乳廃棄のおそれも 消費拡大呼びかけ",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261221de95396"
+      "title": "三菱UFJ銀行、iOS 18未満の端末で振り込みなどを23日から順次停止",
+      "url": "https://k-tai.watch.impress.co.jp/docs/news/2167196.html"
     },
     {
-      "title": "「マンジャロ」など薬の不適切使用　製薬会社が調査進める",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261222de95422"
+      "title": "マネーフォワードME、予算機能刷新　支出推移や予測をグラフ化",
+      "url": "https://www.watch.impress.co.jp/docs/news/2167021.html"
     },
     {
-      "title": "三井住友銀、iOS 18以前の古いアプリのサポートを終了 「OSは最新に」",
-      "url": "https://www.watch.impress.co.jp/docs/news/2166648.html"
+      "title": "KDDI「災害用伝言板」、UQ mobile・povoに拡大　「安否お知らせメール」送信元は共通アドレスへ",
+      "url": "https://k-tai.watch.impress.co.jp/docs/news/2167070.html"
     },
     {
-      "title": "「三井住友銀行アプリ」、「iOS 18」未満のサポートを23日から順次終了　アップデート呼びかけ",
-      "url": "https://k-tai.watch.impress.co.jp/docs/news/2166590.html"
+      "title": "メルカリ、MetaのAIエージェント「Muse」から出品・管理が可能に",
+      "url": "https://k-tai.watch.impress.co.jp/docs/news/2167031.html"
     },
     {
-      "title": "auじぶん銀行の普通預金が最大年0.71％、iDeCoやウェルスナビなど金利優遇対象を拡充",
-      "url": "https://k-tai.watch.impress.co.jp/docs/news/2166494.html"
+      "title": "SpaceX makes historic double catch of Starship rocket",
+      "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Sony Bank WALLET、ガソリンスタンドに対応　家族デビットは個別限度額",
-      "url": "https://www.watch.impress.co.jp/docs/news/2166523.html"
+      "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
+      "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/"
     },
     {
-      "title": "TimeTree、MCP対応で外部AIから予定管理　27年初頭にβ版",
-      "url": "https://www.watch.impress.co.jp/docs/news/2166624.html"
+      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss"
+      "title": "米大統領 イラン対応「直近の計画ない」 イスラエル首相と会談",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261223de96019"
     },
     {
-      "title": "China vows measures against US laws to restrict AI chip exports",
-      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
+      "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "US Senate passes export-control bill amid Nvidia concerns",
-      "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia"
+      "title": "Six members of Maradona's medical team guilty of contributing to his death",
+      "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Greenland's PM says plan made in case he was seized by US",
-      "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss"
+      "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
+      "url": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death"
     },
     {
-      "title": "European investigators to help Serbia establish cause of deadly explosion",
-      "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss"
+      "title": "マラドーナ氏死亡時の医師ら 未必の故意の殺人罪で実刑判決",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261223de96025"
     },
     {
-      "title": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
-      "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile"
+      "title": "China and EU criticise US move to restrict AI chip exports",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "China confirms first Mers virus cases since 2015, including one death",
-      "url": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death"
+      "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+      "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/"
+    },
+    {
+      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "俳優クリント・イーストウッド氏死去 96歳 米メディア",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261223de96070"
+    },
+    {
+      "title": "「不死身だと思ってた」クリント・イーストウッド氏死去でSNSに悲しみの声「世界最高の役者にしてクリエイター」作品の思い出も続々",
+      "url": "https://www.fnn.jp/articles/-/1177051"
     }
   ],
   "edition": {
@@ -90,115 +102,137 @@
   "hosted_coverage": {
     "candidates": [
       {
-        "id": "army",
+        "id": "keisei",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://news.web.nhk/newsweb/na/nd-20261222de95434",
-          "https://www.fnn.jp/articles/-/1176121"
+          "https://news.web.nhk/newsweb/na/nd-20261223de96046"
         ]
       },
       {
-        "id": "eu",
+        "id": "hamaoka",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://news.web.nhk/newsweb/na/nd-20261222de95425"
+          "https://news.web.nhk/newsweb/na/nd-20261223de96117"
         ]
       },
       {
-        "id": "gdp",
+        "id": "parliament",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://news.web.nhk/newsweb/na/nd-20261221de95384"
+          "https://news.web.nhk/newsweb/na/nd-20261223de96036"
         ]
       },
       {
-        "id": "care",
+        "id": "myna",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://www.fnn.jp/articles/-/1176124"
+          "https://www.watch.impress.co.jp/docs/news/2167000.html",
+          "https://k-tai.watch.impress.co.jp/docs/news/2167039.html"
         ]
       },
       {
-        "id": "milk",
+        "id": "ufj",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://news.web.nhk/newsweb/na/nd-20261221de95396"
+          "https://k-tai.watch.impress.co.jp/docs/news/2167196.html"
         ]
       },
       {
-        "id": "meds",
+        "id": "budget",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://news.web.nhk/newsweb/na/nd-20261222de95422"
+          "https://www.watch.impress.co.jp/docs/news/2167021.html"
         ]
       },
       {
-        "id": "ios",
+        "id": "disaster",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://www.watch.impress.co.jp/docs/news/2166648.html",
-          "https://k-tai.watch.impress.co.jp/docs/news/2166590.html"
+          "https://k-tai.watch.impress.co.jp/docs/news/2167070.html"
         ]
       },
       {
-        "id": "bank",
+        "id": "mercari",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://k-tai.watch.impress.co.jp/docs/news/2166494.html"
+          "https://k-tai.watch.impress.co.jp/docs/news/2167031.html"
         ]
       },
       {
-        "id": "sony",
+        "id": "starship",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://www.watch.impress.co.jp/docs/news/2166523.html"
+          "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss"
         ]
       },
       {
-        "id": "timetree",
+        "id": "iss",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://www.watch.impress.co.jp/docs/news/2166624.html"
+          "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/"
         ]
       },
       {
-        "id": "experiment",
+        "id": "ukraine",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss"
+          "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss"
+        ]
+      },
+      {
+        "id": "meeting",
+        "body_verified": true,
+        "facts_verified": true,
+        "in_window": true,
+        "newsworthy": true,
+        "source_urls": [
+          "https://news.web.nhk/newsweb/na/nd-20261223de96019",
+          "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
+        ]
+      },
+      {
+        "id": "maradona",
+        "body_verified": true,
+        "facts_verified": true,
+        "in_window": true,
+        "newsworthy": true,
+        "source_urls": [
+          "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+          "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
+          "https://news.web.nhk/newsweb/na/nd-20261223de96025"
         ]
       },
       {
@@ -208,18 +242,8 @@
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-          "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia"
-        ]
-      },
-      {
-        "id": "greenland",
-        "body_verified": true,
-        "facts_verified": true,
-        "in_window": true,
-        "newsworthy": true,
-        "source_urls": [
-          "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss"
+          "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+          "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/"
         ]
       },
       {
@@ -229,38 +253,29 @@
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss"
+          "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss"
         ]
       },
       {
-        "id": "chile",
+        "id": "eastwood",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile"
-        ]
-      },
-      {
-        "id": "mers",
-        "body_verified": true,
-        "facts_verified": true,
-        "in_window": true,
-        "newsworthy": true,
-        "source_urls": [
-          "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death"
+          "https://news.web.nhk/newsweb/na/nd-20261223de96070",
+          "https://www.fnn.jp/articles/-/1177051"
         ]
       }
     ],
-    "elapsed_seconds": 443,
+    "elapsed_seconds": 365,
     "discovery_complete": true,
     "coverage_gaps": [
-      "正式ホスト型Web検索は未提供。現行runbook指定のGitHub収集による短い本文抜粋で確認し、記事全文を読んだとは扱わない。",
-      "朝日新聞はThe read operation timed outでフィード操作停止、再試行なし。本文抜粋が空の10記事も採用せず。",
-      "FC・マーケティング・個人事業主に関する重要な新展開は確認不足。固定枠や販促で補わず。",
-      "三井住友信託の漏えい件数、米キューバ情勢の細部、Agent iの利用開始・条件などは本文の裏付け不足で不採用。",
-      "TimeTreeは18日発表・21日報道の、前回成功cutoff後に新たに報じられた未掲載情報として採用し、発表日と将来の提供予定を原稿に明示。"
+      "正式ホスト型Web検索は未提供。現行runbook指定のGitHub記事収集の短い本文抜粋を確認し、記事全文を読んだとはしない。",
+      "朝日新聞の収集はThe read operation timed outでフィード操作停止。本文のない10記事も除外し、記事URLの再試行・別経路取得なし。",
+      "国会の採決結果、京成の運転再開、マイナポータル関連の漏えい有無、ISSの故障部品などは確認できず、予定・報道時点・範囲を限定。",
+      "ソマリア出国命令の対象資格、チリの起訴、Mounir死亡等は見出しの核心が本文で裏付けられず不採用。",
+      "主要AIの新モデル・料金変更、FC・マーケティング等の重要な新展開は十分に確認できず、販促や回顧記事で補わず。"
     ],
     "research_passes": 3,
     "publisher_origins": [
@@ -272,9 +287,9 @@
       "The Guardian",
       "Ars Technica"
     ],
-    "examined_candidates": 75,
+    "examined_candidates": 65,
     "exhaustion_reason": "",
     "expansion_attempted": false,
-    "manuscript_characters": 3594
+    "manuscript_characters": 3511
   }
 }
