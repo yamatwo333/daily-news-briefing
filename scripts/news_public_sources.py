@@ -170,7 +170,10 @@ def collect(source):
     try:
         data, _ = reader.get(feed)
         for title, url, published in items(data):
-            host = urlsplit(url).hostname
+            try:
+                host = urlsplit(url).hostname
+            except ValueError:
+                continue
             if not title or not public_url(url, hosts) or url in seen or failed_hosts.get(host, 0) >= 2:
                 continue
             seen.add(url)
@@ -190,9 +193,21 @@ def collect(source):
     return output
 
 
-if __name__ == "__main__":
+def collect_publishers(feeds):
+    # A publisher-specific parser failure must not discard other completed feeds.
     with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
-        groups = list(pool.map(collect, FEEDS))
+        futures = {pool.submit(collect, feed): feed[0] for feed in feeds}
+        groups = []
+        for future in concurrent.futures.as_completed(futures):
+            try:
+                groups.append(future.result())
+            except Exception as exc:
+                groups.append([dict(publisher=futures[future], feed_error=type(exc).__name__)])
+    return groups
+
+
+def main():
+    groups = collect_publishers(FEEDS)
     for group in groups:
         for item in group:
             print("NEWS_SOURCE " + json.dumps(item, ensure_ascii=False))
@@ -200,3 +215,7 @@ if __name__ == "__main__":
     print("NEWS_SOURCE_TOTAL", len(verified), "articles with article-body evidence")
     if not verified:
         raise SystemExit("No recent verifiable article body")
+
+
+if __name__ == "__main__":
+    main()

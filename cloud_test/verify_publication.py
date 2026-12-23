@@ -6,6 +6,7 @@ URLs are never fetched. No credentials, API keys, redirects, or remote code.
 import argparse
 from datetime import datetime, timezone
 import hashlib
+from http.client import IncompleteRead
 import json
 from pathlib import Path
 import time
@@ -49,7 +50,7 @@ def fetch_file(name, edition_id, deadline):
         if exc.code in {404, 408, 429, 500, 502, 503, 504}:
             raise PublicationPending(f"HTTP {exc.code}: publication not ready") from exc
         raise
-    except (urllib.error.URLError, TimeoutError) as exc:
+    except (urllib.error.URLError, TimeoutError, ConnectionError, IncompleteRead) as exc:
         raise PublicationPending("Publication transport not ready") from exc
     if len(body) > LIMITS[name]:
         raise ValueError(f"Published {name} exceeds the size limit")

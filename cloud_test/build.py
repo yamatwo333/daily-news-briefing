@@ -7,6 +7,7 @@ import argparse
 from datetime import datetime, timedelta, timezone
 import hashlib
 import html
+from http.client import IncompleteRead
 import io
 import json
 from pathlib import Path
@@ -14,6 +15,7 @@ import re
 import shutil
 import subprocess
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 import wave
@@ -173,8 +175,23 @@ def request(base, path, params=None, body=None, method="GET"):
     payload = None if body is None else json.dumps(body, ensure_ascii=False).encode()
     req = urllib.request.Request(url, data=payload, method=method,
                                  headers={"Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=180) as response:
-        return response.read()
+    # These local VOICEVOX endpoints only compute data. Append a chunk once,
+    # after its entire response arrives, so a retry cannot duplicate speech.
+    delays = (2, 5)
+    for attempt in range(len(delays) + 1):
+        try:
+            with urllib.request.urlopen(req, timeout=180) as response:
+                return response.read()
+        except urllib.error.HTTPError as exc:
+            if exc.code not in (502, 503, 504) or attempt == len(delays):
+                raise
+        except (ConnectionError, TimeoutError, IncompleteRead, urllib.error.URLError) as exc:
+            if isinstance(exc, urllib.error.URLError) and not isinstance(
+                    exc.reason, (ConnectionError, TimeoutError)):
+                raise
+            if attempt == len(delays):
+                raise
+        time.sleep(delays[attempt])
 
 
 def check_engine(base):

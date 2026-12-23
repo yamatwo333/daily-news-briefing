@@ -6,6 +6,18 @@ the research and Japanese writing using the existing subscription. No paid API,
 other model, new schedule, Google Docs sync, credential access, or permission
 expansion. Public destination and repository remain unchanged.
 
+## 毎朝の配信と欠配時の再開（2026年12月23日改訂、以前の停止手順に優先）
+
+毎日、日本時間7時に朝刊を開始し、同じ予約の8時・9時は未配信を確認する。朝刊は1日1本。最初に当日7時以後のcutoffの inbox/latest.json と、そのファイルを最後に変更したコミットの NEWS delivery を照合する。HEADの別の変更で動いた検査だけのrunを使わない。原稿のIDと公開照合のIDが一致し、checks、build、deploy、verify-publicationがすべて成功なら追加の調査・生成・更新・再通知をせず終了。7時回が早く始まれば所定の待機を行う。
+
+未完了なら現在の状態に応じて次の操作を選ぶ。前の実行がまだ作業中なら並行で書かない。今回の予約時刻だけから前回の成否を推測しない。過去の拒否・書き込み結果不明を確認し、同日同一操作で拒否を回避しない。保存済みか不明なら正式な読み取りで解消するまで再送禁止。
+
+- 当日原稿なし。収集依頼を正式に読み、前日以前なら通常調査に進む。当日morningがあるときはそのファイルの変更コミットで NEWS article sources を探し、完了済みならその結果を再利用する。収集済みの時刻をcutoffに反映し、復旧時刻を情報確認時刻として扱わない。進行中は同じrunを待つ。情報不足を未確認情報で補わない。
+- 当日原稿あり。原稿の再生成・更新をせず、該当runを調べる。未確定・進行中ならその状態を見届ける。runが見えないときは15秒後、さらに45秒後に再照合する。見つからなければ報告する。
+- 失敗したrunでは最新試行の失敗ステップと実ログを読む。今回の復旧対象は当日の指定ブランチの自分の依頼または原稿に対応し、現在のHEADと同一、初回の実行が終了し、一時的なタイムアウト、接続断、HTTP 502/503/504、実行基盤の一時停止、公開反映待ちの時間切れを確認できたものに限る。再実行前にHEAD・run_attempt・最新状態を読み直す。正式GitHub接続の rerun_failed_workflow_run_jobs が使用可能なら失敗ジョブのみ1回再開し、同じrunの次の試行を監視。成功したジョブは前の試行の結果も照合する。全体再実行・無意味なコミット・再送は禁止。安全、権限、課金、入力不備、品質検査、個別記事への拒否、原因不明、手動取消、競合、再開済みは再実行しない。
+- ローカル検査時は固定SHAの daily_guard.py recovery にJSONを渡す。now、current_cutoffはタイムゾーン付き実時刻。source_date は確認した収集依頼の日付。未取得はnull。blocked、write_uncertain は拒否や結果未解決のときtrue。pipelineは対象runの name、head_sha、status、conclusion、run_attempt、run_id、input_commit（該当ファイルの変更SHA）、branch_head（現在HEAD）、jobs（ジョブ名から結果への辞書）、denied、failure_kind。failure_kind は確認できた場合だけ connection_reset、timeout、http_502、http_503、http_504、runner_lost、publication_pending。retry_failed_jobs_once のみが上記限定再開の候補。start_research と reuse_sources は調査開始・継続だけを許し、原稿更新には通常の品質検査と直前の競合検査が必要。VM不調時も同じ条件で判定する。
+- 途中の一時障害は記録し、自力で解消した場合は完了時だけ報告。9時枠で未解決の場合、または利用者対応が必要な場合、止まった工程・最後の成功時刻・行った復旧・残る原因を明記する。前日版を成功扱いしない。
+
 ## 12月23日 GitHub読み取り失敗時の扱い
 
 正式GitHub接続の読み取り専用操作（HEAD・ファイル・履歴・Actionsの状態やログ）で、応答が「Action failed / error_code: UNKNOWN」、タイムアウト、接続切断、HTTP 502・503・504のときは、同じ読み取りを15秒後、さらに45秒後の最大2回まで再確認する。最初の成功で打ち切る。固定SHA・パス・引数を維持し、成功後は最新版のHEAD・原稿SHA・当日重複を検査する。失敗内容、回数、結果を記録する。上限で解消しなければ停止し、失敗箇所を報告する。安全審査・認証・権限・利用制限の拒否が含まれれば直ちに停止し、この再確認を使わない。書き込み・記事URL取得・別経路への切替には適用しない。書き込み結果が不明なら読み戻しのみで確認し、再送しない。
@@ -106,8 +118,7 @@ The November 5 user change supersedes the older length instructions embedded in
 the existing daily schedule. Always use these current repository editing rules
 and the current coverage guard results after fetching the pinned HEAD. An old
 4,300-character floor must not be used to pad a new script or reject prepare_normal.
-The schedule itself remains at 07:00; no schedule mutation is required for this
-repository policy to apply. The prepared replacement prompt is saved separately
+Delivery starts at 07:00 JST with recovery checks at 08:00 and 09:00. The prepared replacement prompt is saved separately
 for eventual schedule-text alignment, not an instruction to create another task.
 
 ## 1. Read current code, not the historical local checkout

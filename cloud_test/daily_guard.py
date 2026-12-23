@@ -175,12 +175,59 @@ def delivery_decision(now, current_cutoff=None, pipeline=None):
     return {"action": "prepare_new_edition", "write_input": "after_quality_and_conflict_checks"}
 
 
+def recovery_decision(now, current_cutoff, source_date=None, pipeline=None,
+                      blocked=False, write_uncertain=False):
+    """Choose a checkpoint from current GitHub evidence, never from the clock alone."""
+    no_write = {"write_input": False}
+    if blocked or write_uncertain or not current_cutoff:
+        return dict(no_write, action="stop_and_report")
+    checkpoint = delivery_decision(now, current_cutoff)
+    if checkpoint["action"] in {"stop", "wait_until_schedule"}:
+        return checkpoint
+    today = datetime.fromisoformat(now.replace("Z", "+00:00")).astimezone(JST).date()
+    has_input = checkpoint["action"] != "prepare_new_edition"
+    if not has_input and source_date is None:
+        return dict(no_write, action="inspect_source_request")
+    if not has_input and source_date != today.isoformat():
+        if datetime.fromisoformat(source_date).date() >= today:
+            return dict(no_write, action="stop_and_report")
+        return dict(no_write, action="start_research")
+
+    expected = "NEWS delivery" if has_input else "NEWS article sources"
+    run = pipeline or {}
+    if (run.get("name") != expected or not run.get("head_sha") or
+            run["head_sha"] != run.get("input_commit")):
+        return dict(no_write, action="inspect_matching_run")
+    if run.get("status") != "completed":
+        return dict(no_write, action="monitor_existing_pipeline")
+    if run.get("conclusion") == "success":
+        if not has_input:
+            return dict(no_write, action="reuse_sources")
+        stages = ("checks", "build", "deploy", "verify-publication")
+        if all(run.get("jobs", {}).get(stage) == "success" for stage in stages):
+            return dict(no_write, action="already_verified")
+        return dict(no_write, action="inspect_matching_run")
+
+    # Only a first, confirmed transient failure at the current branch tip is
+    # eligible. Never replay a stale deploy, a permission denial or bad input.
+    retryable = {"connection_reset", "timeout", "http_502", "http_503", "http_504",
+                 "runner_lost", "publication_pending"}
+    if (run.get("conclusion") in {"failure", "timed_out"} and
+            run.get("run_attempt") == 1 and run.get("head_sha") == run.get("branch_head") and
+            run.get("failure_kind") in retryable and run.get("run_id") and
+            run.get("denied") is False):
+        return dict(no_write, action="retry_failed_jobs_once", run_id=run["run_id"])
+    return dict(no_write, action="stop_and_report")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("decision", choices=["environment", "fetch-error", "delivery", "coverage"])
+    parser.add_argument("decision", choices=["environment", "fetch-error", "delivery", "coverage", "recovery"])
     args = parser.parse_args()
     data = json.load(sys.stdin)
-    if args.decision == "environment":
+    if args.decision == "recovery":
+        result = recovery_decision(**data)
+    elif args.decision == "environment":
         result = environment_decision(data["observation"], data.get("elapsed_seconds", 0))
     elif args.decision == "fetch-error":
         result = classify_fetch_error(data)
