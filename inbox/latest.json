@@ -1,81 +1,77 @@
 {
   "schema_version": 1,
-  "id": "test-20261226T221110Z",
-  "cutoff_at": "2026-12-26T22:06:56.7688250+00:00",
-  "written_at": "2026-12-26T22:11:10+00:00",
-  "manuscript": "まずは、社会・交通のニュースです。\n\n日本海側で雪が強まる、新千歳空港では利用客が一夜。\n27日朝、東日本から西日本の日本海側を中心に雪が強まっています。NHKによると、上空の強い寒気の影響で、夜にかけても発達した雪雲が流れ込み、大雪になるおそれがあります。北海道の新千歳空港では、26日の大雪で予定の便が欠航になるなどし、利用客が空港内で一夜を過ごしました。天候の影響は雪が降っている時間だけで終わらず、運べなかった利用客や機体の配置の調整にも及びます。\n\n京成押上線、26日に全線で運転再開。\n京成電鉄の押上線は26日、全線で運転を再開しました。FNNによると、車両の脱線事故で一部区間の運転を見合わせていましたが、通して運転できる状態に戻りました。鉄道では、一部区間だけが止まっていても、その区間を通る移動は途中で分断されます。「全線で再開」という案内は、運休していた区間を含め、路線を通した運転が戻ったことを示します。事故の原因調査とは別に、日々の移動に関わる運行の変化です。\n\n湯沢町の側溝で3歳男児を発見、死亡を確認。\n26日、新潟県湯沢町の道路脇の側溝で、3歳の男の子が意識不明で倒れているのが見つかり、死亡が確認されました。NHKによると、男の子は幼稚園のスキーキャンプのため、神奈川県から訪れていました。側溝は、道路にたまる水を流すため、道の脇などに設ける溝です。なぜその場所にいたのか、死亡に至った詳しい経緯までを、発見場所だけから判断することはできません。\n\n名古屋の強盗、実在する人物になりすまし買い取りを持ちかけ。\n名古屋市中心部で腕時計の買い取り業者が狙われた連続強盗事件で、被害者を呼び出した人物が、実在する人になりすましていたことが分かりました。NHKによると、スイスの高級腕時計の買い取りを持ちかけていました。業者の通常の商談に見せた連絡が、現場への呼び出しにつながった形です。実在する人の名前が出ていることと、連絡してきた相手が本当にその本人であることは別です。\n\n続いて、政治・行政のニュースです。\n\n福岡県議2人に辞職勧告決議案を提出へ。\n福岡県議会で、原口剣生議員と松本國寛議員に対する辞職勧告決議案が、近く提出されることになりました。NHKによると、正副議長のポストをめぐり、金銭の受け渡しが指摘されている問題です。2人は自民党県議団で強い影響力を持っていたとされています。辞職勧告は、議会として辞めるよう求める意思を示すもので、可決だけで自動的に議員の資格を失わせるものではありません。提出後に、議会で案を審議することになります。\n\n小泉防衛相、隊員死亡をめぐる意思疎通の不備を認める。\n小泉防衛大臣は、陸上自衛隊の隊員の死亡について、幹部との意思疎通を適切に行わなかったことなどの不備を認めました。BBCが報じています。防衛省が報告体制の見直しを進める中で、大臣自身の対応についても認識を示したものです。重大な事案の報告では、情報を組織のどこかが持っていることと、対応を決める人へ必要な内容が伝わることは同じではありません。情報を受け取ったかだけでなく、幹部同士で内容を共有し、判断につなげる仕組みも、組織の説明責任に関わります。\n\n次は、国際・安全保障のニュースです。\n\n停戦終了後のキーウ攻撃で14人が死傷。\nロシアとウクライナのクリスマス停戦が終わり、首都キーウでは、弾道ミサイル攻撃によって14人が死傷しました。FNNが報じています。BBCは、ゼレンスキー大統領が、年明けを前にロシアによる大規模な攻撃の可能性を警告したと伝えています。「死傷者」は、亡くなった人とけがをした人を合わせた人数です。今回の14人を、そのまま死者14人と読み替えることはできません。\n\nフィンランド、ロシア軍機の新たな領空侵犯を非難。\nフィンランドは、ロシアの軍用機が自国の領空を侵したと非難しました。BBCが報じています。先に撃墜した飛行物体をめぐる説明に続き、別の軍用機についての新たな訴えが出た形です。領空は、国が主権を持つ領土や領海の上の空域で、外国の軍用機が入ることは安全保障に関わる問題になります。今回はフィンランドがロシア軍機による侵犯だとする立場を示したという報道です。\n\nイスラエル軍、ヒズボラ軍事トップを空爆の標的に。\nイスラエル軍は、レバノンのベイルート南方で、ヒズボラの軍事部門のトップを標的とする空爆を行ったと発表しました。BBCが報じています。ヒズボラは、レバノンで政治活動と武装活動の両方を行う組織です。政治上の代表者と、軍事部門で指揮を執る人物は、役割が異なります。今回の発表は軍事指揮官を標的としたという軍の説明で、標的にしたという発表だけで、その人物の死亡が確認されたことにはなりません。\n\nレバノンで抗議が再開、空港へ向かう道路を封鎖。\nレバノンでは、クリスマスの間、2日間中断していたヒズボラ支持者による反政府抗議が再開しました。BBCによると、ベイルートの空港へ向かう道路が再び封鎖されています。空港の利用には、航空機の運航に加えて、利用者や従業員が地上から到着できることも必要です。滑走路や機体に問題がなくても、空港へ通じる道路が使えなければ、移動の計画に支障が出ます。今回伝えられているのは道路の封鎖であり、空港全体の閉鎖や、すべての便の欠航を示す情報とは異なります。\n\nバングラデシュ元首相の支持者ら、主要道路を封鎖。\nバングラデシュでは、退陣したハシナ元首相の支持者数千人が、主要道路を封鎖しました。BBCは、元首相が予定する帰国を前に、不穏な状況が強まっていると伝えています。元首相が実際に帰国したという段階ではなく、帰国計画をめぐって支持者の動きが広がっています。国を離れた元指導者の帰還は、単なる個人の移動にとどまらず、国内で支持を集める政治活動にも関わります。道路をふさぐ行動が起きていることで、政治的な対立が日常の交通にも及んでいる状況です。\n\nチャド軍、ボコ・ハラムの攻撃で兵士56人死亡と発表。\nチャドでは、武装組織ボコ・ハラムによる攻撃で、兵士56人が死亡し、145人が負傷したと軍が明らかにしました。BBCが報じています。攻撃は、チャド湖周辺で起きたとされています。ボコ・ハラムは、ナイジェリアを中心に活動してきた武装組織で、チャド湖の周囲には複数の国の国境が集まっています。そのため、この地域の治安の問題は、一つの国の国内だけでは収まりません。今回の死傷者数はチャド軍の発表に基づくもので、戦闘の被害を伝える際は、発表した主体も合わせて確認する必要があります。\n\n最後は、海外の社会・災害のニュースです。\n\nナイジェリアの群衆事故、少なくとも21人死亡。\nナイジェリア北部バウチ州の州政府庁舎で、群衆が密集する事故が起き、少なくとも21人が死亡し、複数の人がけがをしました。BBCが報じています。群衆事故は、人の集まりが高密度になることで、一人ひとりが自分の意思では動けなくなる状況などから発生します。参加者が全員走ったり、争ったりしていなくても、周囲から強い圧力を受ける危険があります。\n\nブラジル南部の高齢者施設で火災、少なくとも14人死亡。\nブラジル南部の高齢者施設で火災があり、少なくとも14人が死亡、8人がけがをしたと地元当局が明らかにしました。BBCが報じています。ガーディアンは、クリスマス当日の火災で、当局が調べていると伝えています。高齢者施設は生活の場であると同時に、移動などに支援が必要な人が滞在する場所でもあります。火災時には、出火を知らせる設備だけでなく、避難を助ける人員や経路も安全に関わります。今回の火元や避難の詳しい状況は確認できておらず、施設一般の課題と、実際の出火原因を混同できません。\n\nシドニーのクリスマス、60年以上で最も寒く。\nオーストラリアのシドニーでは、過去60年以上で最も寒いクリスマスとなりました。ガーディアンが報じています。また、ニューサウスウェールズ州の緊急対応機関は、1700件の緊急出動に対応したとしています。南半球のオーストラリアでは、12月は夏です。季節として夏でも、冷たい空気や荒れた天候によって、平年とは大きく異なる状況になることがあります。1700件は対応の件数であり、同じ人数の負傷者や、同じ数の被災世帯が確認されたという数字ではありません。",
+  "id": "test-20261227T220710Z",
+  "cutoff_at": "2026-12-27T22:02:25.3979836+00:00",
+  "written_at": "2026-12-27T22:07:10+00:00",
+  "manuscript": "まずは、政治・行政のニュースです。\n\n宮崎県知事選、東国原英夫氏が返り咲き当選。\n任期満了に伴う宮崎県知事選挙で、元職の東国原英夫氏が当選しました。FNNが報じています。選挙は、東国原氏と現職の河野氏が事実上争う構図でした。県知事は、県の行政を率い、予算案や政策を県議会に提案する立場です。当選は行政のトップを選ぶ結果で、掲げた政策のすべてが同時に実施されるわけではなく、予算や条例については議会での手続きも必要になります。\n\n関文科相への追及、予算審議への影響を懸念。\n政治資金パーティーをめぐる指摘が相次ぐ関文部科学大臣について、政府・与党内で、来年度予算案の審議への影響を懸念する声が出ています。NHKは、来年の通常国会でも野党の厳しい追及が続くとみられていると報じています。大臣の政治資金の問題が、担当する省の仕事だけでなく、国会全体の審議日程にも関わる局面です。予算案は政府が決めた後、国会で審議します。閣僚への説明要求が審議の中で続くと、政策の内容と、閣僚自身の説明責任の両方が問われることになります。\n\n重要技術の国外提供、事前届け出制度を検討へ。\n経済産業省は、民間企業などが重要な技術を国外へ提供する際、国に事前の届け出を求める新しい制度の導入を検討する方針です。NHKによると、経済安全保障上重要な技術をめぐり、国際競争が激しくなる中での動きです。事前届け出は、技術を渡す前に国へ情報を知らせる仕組みです。技術は、完成品の輸出だけでなく、設計や製造に関わる知識としても企業の競争力を支えます。今回は制度を検討する方針の段階で、対象となる技術や企業の具体的な手続きが、すでに一律に決まったという発表ではありません。\n\n続いて、社会・暮らしのニュースです。\n\n熊本地震から5か月、避難所に今も500人超。\n7月の熊本地震から、28日で5か月となりました。NHKによると、仮設住宅への入居が徐々に進む一方、今も避難所で暮らす人が500人を超えています。安心して暮らせる住まいを確保できないまま、年を越す被災者も多い見通しです。仮設住宅は、被災後の生活をつなぐための一時的な住まいです。避難所を出られたかと、その後も暮らす住宅を再建・確保できたかは、復興の異なる段階になります。発災からの月数だけでなく、どの住まいで生活を続けているかが、復旧の進み具合を示します。\n\nスキーキャンプの男児死亡、施設が保護者説明会。\n新潟県湯沢町のスキーキャンプで3歳の男の子が死亡した事故を受け、キャンプを実施した施設が、保護者向けの説明会を開きました。NHKが報じています。横浜市の男の子は、道路脇の側溝で見つかり、死亡が確認されていました。子どもを預かる施設の説明会は、参加時の管理や、その後の対応を保護者へ伝える場になります。説明会を開いたことと、事故原因が確定したことは同じではありません。\n\n北海道、パワハラで職員を減給処分。\n北海道は、部下にパワーハラスメントをした道職員を、減給の懲戒処分にしました。FNNが報じています。減給は、職員としての身分を保ちながら、処分として給与を減らすものです。職場のハラスメントが、当事者間の注意だけで終わらず、組織の正式な処分につながりました。仕事上の指示をする立場であっても、部下への接し方は組織の規律の対象になります。\n\n次は、経済・企業のニュースです。\n\n新潟市の秋葉運送、破産手続き開始決定。\n新潟市東区で一般貨物自動車運送業を営む秋葉運送が、新潟地方裁判所から破産手続きの開始決定を受けたことが分かりました。FNNが報じています。破産は、借金を返せなくなった場合などに、裁判所の手続きで財産を整理し、債権者への配分を進める仕組みです。申し立てをしただけの段階から、裁判所が手続きの開始を決めた段階へ進んだという意味があります。会社の経営が行き詰まったという一般的な表現と、法的な整理がどこまで進んだかを分けることで、今回の決定の位置づけが分かります。\n\nパリのBHVマレ、170年の歴史に幕。\nパリの老舗百貨店BHVマレが、170年にわたる営業を終え、恒久的に閉店します。BBCが、現地の日曜日にあたる27日の閉店を報じています。長い間、都市の商業を担ってきた店舗の営業終了です。「恒久的な閉店」は、改装などで一時的に休む休業とは異なり、その店の営業を終えるという案内です。一方、店舗の閉鎖という情報だけで、運営企業全体が破産したとまで受け止めることはできません。\n\n続いて、国際情勢のニュースです。\n\nヒズボラの軍事トップが死亡、ベイルートで葬儀。\nレバノンのベイルートで、ヒズボラの軍事部門のトップの葬儀が行われ、多くの支持者が街頭に出ました。BBCが報じています。前日の報道では、イスラエル軍がこの人物を攻撃の標的としたと発表していました。攻撃の際に標的を公表することと、その後に死亡が確認され、葬儀が行われることは、それぞれ異なる事実です。\n\nベイルート当局、抗議による道路封鎖で全便を一時停止。\nベイルートでは、当局がすべての航空便の運航を一時停止しました。BBCによると、ヒズボラ支持者の反政府抗議が再開し、空港へ向かう道路が再び封鎖されたためです。前日の道路封鎖の報道から、便の運航そのものにも影響が及んだという続報です。空港は、滑走路だけで成り立つ施設ではなく、利用者や職員、物資が地上から出入りできることも必要です。今回の運航停止は、そのアクセスが妨げられた状況に対応したものです。恒久的な閉港ではなく、一時的な停止として伝えられています。\n\nセルビア大統領選、学生主導の運動が勝利を宣言。\nセルビアの大統領選挙で、学生が主導する運動が勝利を宣言しました。BBCが報じています。同運動が支援するラドミル・サイチッチ氏について、暫定的な結果が示されています。選挙での勝利宣言は、候補者や支持する側が行う判断です。開票の途中や暫定集計に基づいて行われる場合があり、選挙を管理する機関による正式な結果の確定とは区別されます。\n\n最後は、海外の社会・文化のニュースです。\n\nボリビアの熱波、13人死亡と大統領が発表。\nボリビア南部で熱波によって13人が死亡したと、同国の大統領が明らかにしました。BBCは、今年の強いエルニーニョ現象と関連する熱波だと報じています。エルニーニョは、太平洋の赤道付近の海面水温が、平年より高い状態になる現象です。海の温度の変化は、遠く離れた地域の大気の流れや雨の降り方にも影響します。ただし、すべての場所が同じように暑くなる仕組みではなく、地域ごとに現れ方が異なります。今回は、ボリビア南部で命に関わる暑さの被害が出たという報道です。\n\nヒマラヤ西部の大雪と雨、少なくとも12人死亡。\nヒマラヤ西部の一部で、記録的な雪と雨に伴う雪崩や地滑りが起き、少なくとも12人が死亡しました。BBCによると、移動にも支障が出ています。山岳地帯では、雪が積もっている場所そのものだけでなく、斜面から雪や土砂が流れ下る先にも危険が及びます。雪崩は積雪が斜面を移動する現象で、地滑りは地面の土砂などが動く現象です。雪と雨の被害が重なると、道路が雪で覆われることに加え、斜面の崩れでも交通が妨げられます。\n\nカメルーンの競技場で群衆事故、少なくとも21人死亡。\nカメルーンの競技場で、コンサートの前に群衆事故があり、少なくとも21人が死亡したと当局が明らかにしました。BBCが報じています。ガーディアンによると、首都ヤウンデの会場では、数千人が小さな入口を通ろうとしていました。人が入る速さに対し、先へ通り抜けられる速さが小さいと、入口付近に人がたまります。多くの人が一度に通過しようとする場所では、会場の中の広さだけでなく、入口や通路で流れが詰まらないことも安全に関わります。\n\nフィギュア指導者タラソワさん死去、79歳。\nフィギュアスケートの名コーチとして知られる、ロシアのタチアナ・タラソワさんが亡くなりました。79歳でした。NHKによると、浅田真央さんや荒川静香さんを指導するなど、数々の実績を残しました。フィギュアスケートは、ジャンプなどの技術に加え、音楽に合わせた演技全体の組み立ても競う競技です。指導者は、選手が技を身につける過程と、試合で一つの演技として見せる過程の両方を支えます。日本の選手の競技生活にも関わった指導者の訃報として伝えられています。",
   "sources": [
     {
-      "title": "【大雪情報】東・西日本の日本海側 大雪おそれ 交通影響に警戒",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261227de98358"
+      "title": "「もう１回、宮崎を変えましょう。どげんかせんといかん」激戦の宮崎県知事選を振り返る",
+      "url": "https://www.fnn.jp/articles/-/1179922"
     },
     {
-      "title": "脱線事故から3日ぶりに　京成押上線 全線で運転再開",
-      "url": "https://www.fnn.jp/articles/-/1179630"
+      "title": "関文科相 政府与党内で辞任不可避の見方も 審議への影響懸念",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261227de98681"
     },
     {
-      "title": "新潟 湯沢町 側溝で3歳男児見つかり死亡 雪遊び後行方分からず",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261227de98352"
+      "title": "経済安全保障上 重要な技術の国外提供に事前届け出制を検討",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261227de98664"
     },
     {
-      "title": "名古屋連続強盗 「1億円以上持参を」やりとり詳細明らかに",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261227de98338"
+      "title": "熊本地震発生から5か月 住まい確保できず年を越す被災者も",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261227de98686"
     },
     {
-      "title": "福岡県議会 原口議員と松本議員への辞職勧告決議案提出へ",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261227de98336"
+      "title": "スキーキャンプで3歳児死亡 横浜の幼児教育施設が保護者説明会",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261228de98715"
     },
     {
-      "title": "Japan's defence minister admits failures over soldier's death",
-      "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss"
+      "title": "「何で終わっていない」大声で部下をしかりつけ【パワハラ】「仕事が忙しかったので、どうにかしようという思いが強かった」道庁が懲戒処分 〈北海道〉",
+      "url": "https://www.fnn.jp/articles/-/1179984"
     },
     {
-      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+      "title": "【倒産】負債約2億円…創業52年の新潟市東区の運送会社が破産　物価高でコスト増大、資金繰りが限界に",
+      "url": "https://www.fnn.jp/articles/-/1179982"
     },
     {
-      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
+      "title": "Historic Paris BHV department store closes after 170 years",
+      "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
       "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+      "title": "Beirut flights to resume after street protests stopped air travel",
       "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss"
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
+      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "At least 14 elderly people killed in retirement home fire in Brazil",
-      "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss"
+      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-      "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss"
+      "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "More wild weather on way for Australia’s south-east as Queensland braces for cyclone",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/26/more-wild-weather-on-way-for-australias-south-east-as-queensland-braces-for-cyclone"
+      "title": "タチアナ・タラソワさん死去 フィギュアで浅田真央さんら指導",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261227de98696"
     },
     {
-      "title": "大雪の影響 新千歳空港では便が欠航の利用客らが一夜過ごす",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261227de98348"
+      "title": "「１つの通過点。ここからロケットスタート」知事選で返り咲き当選果たした東国原さん決意語る",
+      "url": "https://www.fnn.jp/articles/-/1179920"
     },
     {
-      "title": "ロシア･ウクライナが戦闘再開　首都キーウで14人死傷",
-      "url": "https://www.fnn.jp/articles/-/1179632"
-    },
-    {
-      "title": "At least 14 die in retirement home fire in Brazil",
-      "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil"
+      "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+      "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon"
     }
   ],
   "edition": {
@@ -86,34 +82,44 @@
   "hosted_coverage": {
     "candidates": [
       {
-        "id": "c001",
-        "body_verified": true,
-        "facts_verified": true,
-        "in_window": true,
-        "newsworthy": true,
-        "source_urls": [
-          "https://news.web.nhk/newsweb/na/nd-20261227de98358",
-          "https://news.web.nhk/newsweb/na/nd-20261227de98348"
-        ]
-      },
-      {
         "id": "c036",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://www.fnn.jp/articles/-/1179630"
+          "https://www.fnn.jp/articles/-/1179922",
+          "https://www.fnn.jp/articles/-/1179920"
         ]
       },
       {
-        "id": "c002",
+        "id": "c000",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://news.web.nhk/newsweb/na/nd-20261227de98352"
+          "https://news.web.nhk/newsweb/na/nd-20261227de98681"
+        ]
+      },
+      {
+        "id": "c005",
+        "body_verified": true,
+        "facts_verified": true,
+        "in_window": true,
+        "newsworthy": true,
+        "source_urls": [
+          "https://news.web.nhk/newsweb/na/nd-20261227de98664"
+        ]
+      },
+      {
+        "id": "c001",
+        "body_verified": true,
+        "facts_verified": true,
+        "in_window": true,
+        "newsworthy": true,
+        "source_urls": [
+          "https://news.web.nhk/newsweb/na/nd-20261227de98686"
         ]
       },
       {
@@ -123,48 +129,37 @@
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://news.web.nhk/newsweb/na/nd-20261227de98338"
+          "https://news.web.nhk/newsweb/na/nd-20261228de98715"
         ]
       },
       {
-        "id": "c004",
+        "id": "c028",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://news.web.nhk/newsweb/na/nd-20261227de98336"
+          "https://www.fnn.jp/articles/-/1179984"
         ]
       },
       {
-        "id": "c017",
+        "id": "c031",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss"
+          "https://www.fnn.jp/articles/-/1179982"
         ]
       },
       {
-        "id": "c008",
+        "id": "c016",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-          "https://www.fnn.jp/articles/-/1179632"
-        ]
-      },
-      {
-        "id": "c009",
-        "body_verified": true,
-        "facts_verified": true,
-        "in_window": true,
-        "newsworthy": true,
-        "source_urls": [
-          "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
+          "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss"
         ]
       },
       {
@@ -178,7 +173,7 @@
         ]
       },
       {
-        "id": "c012",
+        "id": "c019",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
@@ -188,34 +183,23 @@
         ]
       },
       {
+        "id": "c011",
+        "body_verified": true,
+        "facts_verified": true,
+        "in_window": true,
+        "newsworthy": true,
+        "source_urls": [
+          "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+        ]
+      },
+      {
         "id": "c013",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss"
-        ]
-      },
-      {
-        "id": "c015",
-        "body_verified": true,
-        "facts_verified": true,
-        "in_window": true,
-        "newsworthy": true,
-        "source_urls": [
-          "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
-        ]
-      },
-      {
-        "id": "c016",
-        "body_verified": true,
-        "facts_verified": true,
-        "in_window": true,
-        "newsworthy": true,
-        "source_urls": [
-          "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-          "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil"
+          "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
         ]
       },
       {
@@ -225,27 +209,39 @@
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss"
+          "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss"
         ]
       },
       {
-        "id": "c028",
+        "id": "c015",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://www.theguardian.com/australia-news/2026/dec/26/more-wild-weather-on-way-for-australias-south-east-as-queensland-braces-for-cyclone"
+          "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+          "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon"
+        ]
+      },
+      {
+        "id": "c004",
+        "body_verified": true,
+        "facts_verified": true,
+        "in_window": true,
+        "newsworthy": true,
+        "source_urls": [
+          "https://news.web.nhk/newsweb/na/nd-20261227de98696"
         ]
       }
     ],
-    "elapsed_seconds": 289,
+    "elapsed_seconds": 316,
     "discovery_complete": true,
     "coverage_gaps": [
-      "Hosted search/primary-source browsing unavailable; authorized publisher body excerpts used.",
-      "No substantive new business/FC/self-employment or AI general-use change sufficiently verified; no forced section."
+      "Hosted search/primary-source browsing unavailable; publisher body excerpts used.",
+      "No verified new concrete AI model/general-use condition or FC/self-employed-specific change.",
+      "NHK election article empty body excluded; independent FNN bodies used."
     ],
-    "manuscript_characters": 3458,
+    "manuscript_characters": 3470,
     "research_passes": 3,
     "publisher_origins": [
       "NHK",
