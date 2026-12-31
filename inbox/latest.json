@@ -1,77 +1,97 @@
 {
   "schema_version": 1,
-  "id": "test-20261229T220654Z",
-  "cutoff_at": "2026-12-29T22:02:48.3371752Z",
-  "written_at": "2026-12-29T22:06:54+00:00",
-  "manuscript": "まずは、国際情勢のニュースです。\n\n国連安保理、キューバ攻撃で緊急会合。\nアメリカによるキューバへの軍事攻撃を受け、国連の安全保障理事会が29日、緊急会合を開きました。NHKとFNNによると、アメリカは攻撃は正当だと主張し、各国からは国際法違反だとする非難や懸念が相次ぎました。ガーディアンも、同盟国を含む各国が攻撃を非難したと報じています。前回の攻撃の発生から、その正当性を国連の場で問う段階へ移りました。安保理の会合で各国が意見を述べることと、国連として決議を採択することは別の手続きです。\n\n国連、スーダン東部の戦闘拡大に懸念。\n国連は、エチオピアとの国境に近いスーダン東部で、戦闘が激しくなっていることに懸念を表明しました。BBCが報じています。国境の近くで起きる戦闘は、住民が安全を求めて移動する際に、国内の避難だけでなく、隣国へ逃れる問題にもつながり得ます。一方、今回は国連が戦闘の拡大を懸念しているという報道で、隣国同士の戦争が始まったと確定する情報ではありません。\n\n続いて、行政・暮らしのニュースです。\n\n小笠原村、核のごみ調査の交付金の使い道を公表。\n東京の小笠原村は、核のごみの文献調査に伴う交付金を、新しいごみ処理施設の整備などに使う方針を明らかにしました。NHKが報じています。核のごみは、原子力発電に伴う高レベルの放射性廃棄物を指します。文献調査は、過去の資料を使って地域の地質などを調べる段階で、最終処分場を建設する決定とは異なります。今回示されたのは、調査に伴い受け取る交付金を村の施設整備などへ振り向ける方針です。\n\n警察庁、ストーカー加害者の再犯防止受講を義務化へ検討。\n警察庁は、一定のストーカー加害者に、再犯防止プログラムの受講を義務づける方向で検討を進めています。NHKによると、命令に従わず、行為を繰り返した人などが対象として考えられています。つきまといをやめるよう求める命令に加え、加害者が行動を繰り返さないための働きかけを組み合わせようという検討です。受講の義務化が、すでにすべての加害者に適用されているという段階ではありません。対象や実施方法を具体化する手続きが残ります。\n\nマイナポータル、1月4日朝まで計画停止。\nデジタル庁は、マイナポータルと関連サービスを年末年始のメンテナンスで計画停止しています。Impress Watchによると、期間は12月29日午前0時頃から、1月4日午前8時30分頃までです。計画停止は、事前に時間を区切って点検や更新をするもので、利用のたびに発生する通信障害とは性質が異なります。オンラインの行政手続きは、窓口の開庁時間とは別に、システムが利用できる時間にも左右されます。今回は年をまたいで停止が続く日程です。\n\n次は、企業・デジタルサービスのニュースです。\n\nSBI新生銀行、アプリ再開は1月下旬以降の見通し。\nSBI新生銀行は、一時停止している銀行アプリの再開が、1月下旬以降になる見通しだと発表しました。Impress Watchによると、アプリは12月18日から止まっており、安全性の確認に時間がかかるとしています。銀行のアプリは、口座そのものとは別に、残高の確認や取引へアクセスするための窓口です。アプリの停止だけで、口座の残高がなくなったと受け止める必要はありません。また、下旬以降という案内は再開日を確約する日付ではなく、さらに時間を要する可能性も含む見通しです。\n\nAnthropic、Claude Desktopのテストを終了。\nAnthropicは、Claude Desktopで、利用者への事前説明なしに不正利用対策のテストをしていた経緯を説明し、テストを終了しました。Impress Watchが、米国時間28日の説明を報じています。サービスの安全を守る目的があることと、利用者に何をするか説明し、同意を得ることは、別の課題です。アプリでは、自分が会話に入力した内容だけでなく、アプリ側がどのような情報を扱うかも利用条件の確認に関わります。今回の新しい動きは、テストの実施を説明し、終了したことです。\n\nキューバ攻撃を対象にした予測市場取引に疑念。\nガーディアンによると、分析会社は、米国のキューバ攻撃を対象にした予測市場ポリマーケットで、新しく作られた61口座が、計1万7000ドル相当を賭けていたと説明しました。これにより、内部情報を使った取引への懸念が出ています。予測市場は、将来の出来事が起きるかどうかを対象に売買する仕組みです。新しい口座の取引があったという情報だけで、参加者が秘密の情報を知っていたと証明できるわけではありません。今回は分析会社の指摘として伝えられています。\n\n続いて、社会・災害のニュースです。\n\n尼崎駅前で、時計買い取り用の約4500万円が盗難。\n29日午後、兵庫県尼崎市の駅前で、腕時計の買い取りに訪れた男性が、車内に置いていた現金約4500万円入りの紙袋を持ち去られました。NHKによると、2人の男が男性の目の前で持ち去り、警察は窃盗事件として捜査しています。高額品の商談では、品物だけでなく、代金の現金をどこで受け渡すかも事件に関わる場面になります。窃盗と強盗は法的には異なり、暴行や脅迫を伴うかなどによって扱いが変わります。今回は警察の捜査対象が窃盗事件とされています。\n\n米東海岸の暴風雨と雪で、少なくとも3人死亡。\nアメリカ東海岸が強い風や雨、雪に襲われ、少なくとも3人が死亡しました。BBCによると、強い嵐が急速に発達する低気圧になったとしています。いわゆる爆弾低気圧という表現は、被害の大きさそのものではなく、低気圧の中心気圧が短時間に大きく下がる発達の仕方を示します。雨、雪、風のどれが強く現れるかは場所や気温で変わり、一つの嵐でも地域ごとに影響が異なります。\n\n豪ビクトリア州、強風で支援要請が6時間に約1000件。\nオーストラリアのビクトリア州では、被害をもたらす強風が吹き、緊急対応機関への支援要請が、わずか6時間でおよそ1000件に上りました。ガーディアンが報じています。南半球では12月は夏ですが、強風とともに涼しい空気へ切り替わる変化が起きています。1000件は助けを求める連絡の件数で、死傷者数や、停電した世帯数そのものではありません。同じ災害の数字でも、何を数えた値かを区別すると、被害の規模を取り違えずに理解できます。\n\nナイジェリア南東部で航空機墜落、4人死亡。\nナイジェリア南東部で、空港に向かって接近していた航空機が墜落し、4人が死亡しました。BBCが、当局の説明として報じています。亡くなった人には、ウクライナ人の操縦士が含まれます。空港へ近づく過程の事故だという情報は、事故が起きた飛行の段階を示すものです。機体の状態、天候、操縦などのうち、何が原因だったかまでは、墜落した場所や段階だけでは分かりません。\n\n大阪・生野区の住宅で火事、隣の住宅にも延焼。\n30日未明、大阪市生野区の住宅で火事があり、隣接する住宅にも燃え広がりました。NHKが報じています。延焼は、火が最初に出た建物の中だけにとどまらず、周囲へ広がることを指します。住宅が接する場所では、一軒の火災が近隣の建物にも及び、被害の範囲が変わります。\n\n最後は、科学・文化のニュースです。\n\n国際宇宙ステーションの冷却設備、船外活動で修理。\n国際宇宙ステーションでは、宇宙飛行士2人が6時間半にわたって船外で作業し、冷却機能を戻すための修理を終えました。ガーディアンが報じています。冷却設備は、機器が発する熱を外へ逃がし、使える温度を保つためのものです。宇宙は冷たいというイメージがあっても、周りに空気がほとんどないため、風で熱を運び去ることはできません。機器の熱を計画的に外へ捨てる仕組みが、宇宙で施設を動かし続けるために必要になります。\n\nモンゴルの仏教最高指導者に11歳の少年。\nアメリカ生まれの11歳の少年が、モンゴルで最も地位の高い仏教指導者になりました。BBCによると、首都ウランバートルの僧院で儀式が行われたということです。宗教上の指導者は、国家の大統領や首相とは異なる立場です。信仰の世界での地位と、政治や行政を動かす役職を分けると、今回どのような立場を引き継いだのかが分かります。",
+  "id": "test-20261231T000758Z",
+  "cutoff_at": "2026-12-30T23:57:37.0109921Z",
+  "written_at": "2026-12-31T00:07:58+00:00",
+  "manuscript": "まずは、国際情勢のニュースです。\n\nロシアとウクライナ、年末年始の停戦が発効。\nロシアとウクライナが合意した一時的な停戦が、日本時間31日午前6時すぎに発効しました。NHKによると、発効前にはウクライナへのロシアの大規模な攻撃がありました。BBCも停戦の開始を報じています。停戦は、戦争を終わらせる条約とは異なり、一定の期間、戦闘を止める取り決めです。合意が効力を持つ時刻を迎えたことと、現場のすべての戦闘が止まったかどうかは分けて確かめる必要があります。\n\nキューバ大統領、米国の圧力に屈しない姿勢。\n米国による軍事攻撃を受けたキューバのディアスカネル大統領は、降伏はありえないと述べ、圧力には屈しない姿勢を示しました。NHKが報じています。ガーディアンによると、大統領はキューバは米国の脅威ではないと主張しています。攻撃は正当だという米側の説明に対し、攻撃を受けた側が反論を重ねた形です。政治指導者による強い発言は、その国の交渉上の立場を示しますが、発言だけで新たな軍事行動や合意が決まったと判断することはできません。\n\nモザンビーク、拉致された34人の遺体を発見と司教。\nモザンビークで、武装集団に拉致された34人が遺体で見つかったと、カトリックの司教がBBCに語りました。報道によると、人々は3つの教会から連れ去られていました。宗教施設は礼拝のためだけでなく、地域の人が日常的に集まる場所でもあります。今回の証言は、そのような場所から人が連れ去られた被害を伝えています。人数や経緯は司教の説明に基づくもので、実行した組織や動機までを、この証言だけで確定することはできません。\n\n韓国、海外への養子縁組が今年ゼロとなる見通し。\n韓国は今年、養子縁組のために子どもを海外へ送り出した人数が、ゼロのまま年末を迎える見通しです。BBCが報じています。かつて海外への養子縁組が多かった国で、子どもの暮らす場所を国境の外へ移す動きが大きく変わっています。海外への養子縁組は、国内で新しい家庭と暮らす養子縁組とは異なり、子どもが別の国へ移るものです。今回の見通しは海外への送り出しについてで、韓国のすべての養子縁組がなくなったという意味ではありません。\n\n続いて、気象・交通のニュースです。\n\n元日以降、広い範囲で大荒れと大雪の見込み。\n元日以降、北日本から西日本の広い範囲で天気が大荒れとなり、日本海側を中心に大雪が見込まれています。NHKによると、強い冬型の気圧配置などが影響し、北日本では猛吹雪のおそれもあります。FNNは、岩手県で元日昼前から2日にかけて雪を伴う強風、福岡県の沿岸の海域では元日明け方から昼前に暴風への警戒が必要だと伝えています。猛吹雪では積雪の量だけでなく、舞い上がる雪で前方が見えにくくなることも交通の危険につながります。\n\n新潟市の車3台の事故、4歳女児など3人死亡。\n30日夜、新潟市秋葉区で車3台が関係する事故があり、軽乗用車に乗っていた4歳の女の子など3人が死亡しました。NHKによると、当時、周辺の道路は凍結していたといい、警察が詳しい状況を調べています。路面が凍ると、タイヤと道路の間の摩擦が小さくなり、車を止めたり向きを変えたりしにくくなります。ただし、凍結していたという現場の状況と、今回の事故原因が確定することは別です。複数の車がどう衝突したかなどの調査が必要になります。\n\n米カリフォルニア南部、広い範囲に洪水リスクの注意情報。\nアメリカのカリフォルニア州南部では、広い範囲が洪水リスクの注意情報の対象になっています。BBCは、大気の川と呼ばれる気象現象によって、大雨や強い風が見込まれると報じています。大気の川は、大量の水蒸気が細長い帯のように運ばれる状態を指し、雨のもとになる水分を一度に供給することがあります。洪水の注意情報は、すでに各地で浸水が起きたという被害集計とは異なり、これからの危険を知らせるものです。\n\n次は、社会・福祉のニュースです。\n\n障害者への虐待、確認件数が昨年度4088件。\n障害がある人への虐待が確認された件数は、昨年度、全国で4088件となり、統計を取り始めてから最も多くなりました。NHKが報じています。虐待の統計で数えているのは、調査などを通じて確認された件数です。その数字は実際に起きた被害のすべてを直接表すものではなく、被害が表に出るかどうか、相談や通報が届くかどうかにも左右されます。\n\n京都市の中学校、生徒の暴力などで教師7人が退職・長期休職。\n京都市立の中学校で、生徒による暴力などの問題行動が相次ぎ、教師7人が退職や長期休職に追い込まれています。FNNが報じています。学校の安全は、生徒が授業を受ける環境に加え、教職員が仕事を続けられる環境にも関わります。教員の不在が続けば、授業や生徒への対応を、ほかの教職員が担う場面が増えることになります。今回の7人は退職と長期休職を合わせた人数で、全員が退職したという数字ではありません。\n\n宮崎の中山間地域で、住民の移動を支える実証運行。\n路線バスの廃止や減便が相次ぐ宮崎県の中山間地域で、住民の移動手段を確保する実証運行が始まりました。FNNによると、県は日向市や美郷町など4市町村で、スクールバス、介護施設の送迎車両、公用車などを活用します。専用の新しい車をそろえるだけでなく、地域ですでに使われている車両を移動支援へ振り向ける試みです。実証運行は、実際に走らせて需要や運用上の課題を確かめる段階で、恒久的な路線として続ける決定とは異なります。\n\n最後は、企業・AIのニュースです。\n\nグーグル、Geminiのコード流出を発表。\nグーグルの生成AI、Geminiのプログラムのコードが、サイバー攻撃で外部に流出しました。NHKが報じています。Impress Watchによると、侵入されたのはテスト環境で、Gemini 4 HydrogenとGemini 4 Carbonのコードのコピーが持ち出されました。テスト環境は、開発や動作確認に使う場所で、利用者が普段使うサービスの環境とは役割が異なります。どの環境から何が持ち出されたかを分けることで、今回確認された被害の範囲を理解できます。\n\nマツダの認証システムに不正アクセス、情報漏えいの可能性。\nマツダは30日、社内で運用する認証システムのサーバーが不正アクセスを受け、取引先の従業員などの個人情報が漏えいした可能性があると発表しました。FNNが報じています。認証システムは、利用しようとする人が正規の利用者かどうかを確かめる仕組みです。被害が社員だけの問題にとどまらず、仕事で関わる別の会社の人にも及ぶ可能性が示されています。現時点の発表は漏えいの可能性についてで、対象となる全員の情報流出が確定したという説明ではありません。\n\nSnapchat運営元、最大5億ドルの和解金支払いに合意。\n写真や動画をやり取りするアプリ、Snapchatの運営元Snapは、同社のサービスに関する申し立てを解決するため、最大5億ドルを支払うことで合意しました。BBCが報じています。和解は、争いを裁判所の判決だけで決着させる代わりに、当事者が条件を取り決めて終わらせる方法です。支払いの合意ができたことと、申し立ての内容がすべて裁判で認定されたことは同じではありません。最大5億ドルという金額も、必ずその全額が支払われると確定した数字とは区別されます。\n\nMetaのAI責任者、流出音声での発言を謝罪。\nMetaのAI部門の責任者アレクサンダー・ワン氏が、流出した音声に記録されていた、人間を愚かだとする発言や侮蔑的な表現について謝罪しました。BBCが報じています。AIをつくる企業では、技術の性能だけでなく、開発を率いる人が利用者や社会をどう捉えているかも信頼に関わります。\n\nグッチの親会社トップ、高額購入客への発言を謝罪。\nグッチを傘下に持つ会社のトップが、高額購入客を牛のように搾り取れると表現したことについて謝罪しました。BBCによると、顧客を常軌を逸しているとする発言もしていました。ブランドは、品物の品質に加え、顧客がどのように扱われるかという期待によっても支えられます。販売する側の経営トップの言葉が、その関係を傷つける問題になりました。",
   "sources": [
     {
-      "title": "アメリカのキューバ攻撃で安保理会合 国際法違反の指摘相次ぐ",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261230de99350"
+      "title": "ロシア ウクライナ 年末年始停戦合意発効も予断許さず",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261231de99566"
     },
     {
-      "title": "US isolated as UN security council members condemn attack on Cuba",
-      "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump"
+      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "国連安保理が緊急会合　攻撃の正当性でアメリカとキューバの代表が激しく対立",
-      "url": "https://www.fnn.jp/articles/-/1180823"
+      "title": "キューバ大統領「降伏ありえない」 米議会は攻撃制限決議準備",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261231de99567"
     },
     {
-      "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-      "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss"
+      "title": "Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes",
+      "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike"
     },
     {
-      "title": "東京 小笠原村 核のごみ文献調査の交付金 活用方針を明らかに",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261230de99351"
+      "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+      "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "ストーカーの再犯防止プログラム義務化で予算計上 警察庁",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261230de99344"
+      "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+      "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "マイナポータル、年末年始は計画停止　1月4日朝まで",
-      "url": "https://www.watch.impress.co.jp/docs/news/2168695.html"
+      "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
+      "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "SBI新生銀行、アプリ復活は27年1月下旬以降に",
-      "url": "https://www.watch.impress.co.jp/docs/news/2168679.html"
+      "title": "元日以降 冬型の気圧配置強まる 大雪や猛吹雪に警戒を",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261231de99563"
     },
     {
-      "title": "Claudeデスクトップアプリ、同意を得ずにシステム情報収集　批判受け削除",
-      "url": "https://www.watch.impress.co.jp/docs/news/2168731.html"
+      "title": "岩手県で元日昼前から2日にかけ雪を伴う強い風の見込み　盛岡地方気象台が風雪に十分注意呼びかけ　岩手県",
+      "url": "https://www.fnn.jp/articles/-/1181144"
     },
     {
-      "title": "Dozens of Polymarket accounts placed bets on US strike on Cuba hours before military action – report",
-      "url": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba"
+      "title": "元日は雪か　福岡地方で2センチ　北九州・筑豊・筑後で1センチ予想　沿岸は暴風に警戒　福岡県",
+      "url": "https://www.fnn.jp/articles/-/1181141"
     },
     {
-      "title": "兵庫 尼崎駅前で時計買い取りに用意した現金約4500万円盗難",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261230de99337"
+      "title": "新潟市 車3台関係する事故で4歳女児含む3人死亡",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261231de99569"
     },
     {
-      "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
-      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss"
+      "title": "California reels from another winter storm as New Year's parade faces uncertainty",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Widespread power outages in Victorian tourism hotspots as bushfire danger makes way for wild winds",
-      "url": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions"
+      "title": "障害者への虐待 昨年度4088件 統計開始以降最多 厚労省",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261230de99548"
     },
     {
-      "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-      "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss"
+      "title": "生徒からの暴力などで教師7人が休職・退職の京都市立中学校　「なぜ出席停止にしない？」保護者説明会では質問相次ぐ「問題行為を行う生徒には波がある」　学校は苦慮と現状説明",
+      "url": "https://www.fnn.jp/articles/-/1181142"
     },
     {
-      "title": "大阪 生野区の住宅で火事 家族3人と連絡取れず",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261230de99352"
+      "title": "中山間地域の公共ライドシェアなどを見据えた実証スタート　スクールバスや公用車を活用した宮崎の新たな移動支援",
+      "url": "https://www.fnn.jp/articles/-/1180295"
     },
     {
-      "title": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system",
-      "url": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk"
+      "title": "グーグルの生成AI「Gemini」 サイバー攻撃で外部にコード流出",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261231de99599"
     },
     {
-      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-      "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss"
+      "title": "グーグル、不正アクセスでGeminiのコードが流出　「Gemini 4 Carbon」など",
+      "url": "https://www.watch.impress.co.jp/docs/news/2168741.html"
+    },
+    {
+      "title": "Google、テスト環境へのサイバー攻撃でGemini 4の一部コードが持ち出される",
+      "url": "https://k-tai.watch.impress.co.jp/docs/news/2168772.html"
+    },
+    {
+      "title": "マツダ　社内システムに不正アクセス　１万件超の個人情報漏えいの可能性",
+      "url": "https://www.fnn.jp/articles/-/1181143"
+    },
+    {
+      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+      "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+      "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss"
     }
   ],
   "edition": {
@@ -82,145 +102,26 @@
   "hosted_coverage": {
     "candidates": [
       {
-        "id": "c002",
-        "body_verified": true,
-        "facts_verified": true,
-        "in_window": true,
-        "newsworthy": true,
-        "source_urls": [
-          "https://news.web.nhk/newsweb/na/nd-20261230de99350",
-          "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
-          "https://www.fnn.jp/articles/-/1180823"
-        ]
-      },
-      {
-        "id": "c018",
-        "body_verified": true,
-        "facts_verified": true,
-        "in_window": true,
-        "newsworthy": true,
-        "source_urls": [
-          "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss"
-        ]
-      },
-      {
-        "id": "c007",
-        "body_verified": true,
-        "facts_verified": true,
-        "in_window": true,
-        "newsworthy": true,
-        "source_urls": [
-          "https://news.web.nhk/newsweb/na/nd-20261230de99351"
-        ]
-      },
-      {
-        "id": "c008",
-        "body_verified": true,
-        "facts_verified": true,
-        "in_window": true,
-        "newsworthy": true,
-        "source_urls": [
-          "https://news.web.nhk/newsweb/na/nd-20261230de99344"
-        ]
-      },
-      {
-        "id": "c051",
-        "body_verified": true,
-        "facts_verified": true,
-        "in_window": true,
-        "newsworthy": true,
-        "source_urls": [
-          "https://www.watch.impress.co.jp/docs/news/2168695.html"
-        ]
-      },
-      {
-        "id": "c055",
-        "body_verified": true,
-        "facts_verified": true,
-        "in_window": true,
-        "newsworthy": true,
-        "source_urls": [
-          "https://www.watch.impress.co.jp/docs/news/2168679.html"
-        ]
-      },
-      {
-        "id": "c050",
-        "body_verified": true,
-        "facts_verified": true,
-        "in_window": true,
-        "newsworthy": true,
-        "source_urls": [
-          "https://www.watch.impress.co.jp/docs/news/2168731.html"
-        ]
-      },
-      {
-        "id": "c026",
-        "body_verified": true,
-        "facts_verified": true,
-        "in_window": true,
-        "newsworthy": true,
-        "source_urls": [
-          "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba"
-        ]
-      },
-      {
         "id": "c006",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://news.web.nhk/newsweb/na/nd-20261230de99337"
+          "https://news.web.nhk/newsweb/na/nd-20261231de99566",
+          "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
         ]
       },
       {
-        "id": "c015",
+        "id": "c005",
         "body_verified": true,
         "facts_verified": true,
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss"
-        ]
-      },
-      {
-        "id": "c028",
-        "body_verified": true,
-        "facts_verified": true,
-        "in_window": true,
-        "newsworthy": true,
-        "source_urls": [
-          "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions"
-        ]
-      },
-      {
-        "id": "c016",
-        "body_verified": true,
-        "facts_verified": true,
-        "in_window": true,
-        "newsworthy": true,
-        "source_urls": [
-          "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss"
-        ]
-      },
-      {
-        "id": "c004",
-        "body_verified": true,
-        "facts_verified": true,
-        "in_window": true,
-        "newsworthy": true,
-        "source_urls": [
-          "https://news.web.nhk/newsweb/na/nd-20261230de99352"
-        ]
-      },
-      {
-        "id": "c023",
-        "body_verified": true,
-        "facts_verified": true,
-        "in_window": true,
-        "newsworthy": true,
-        "source_urls": [
-          "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk"
+          "https://news.web.nhk/newsweb/na/nd-20261231de99567",
+          "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
+          "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
         ]
       },
       {
@@ -230,18 +131,142 @@
         "in_window": true,
         "newsworthy": true,
         "source_urls": [
-          "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss"
+          "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss"
+        ]
+      },
+      {
+        "id": "c017",
+        "body_verified": true,
+        "facts_verified": true,
+        "in_window": true,
+        "newsworthy": true,
+        "source_urls": [
+          "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss"
+        ]
+      },
+      {
+        "id": "c001",
+        "body_verified": true,
+        "facts_verified": true,
+        "in_window": true,
+        "newsworthy": true,
+        "source_urls": [
+          "https://news.web.nhk/newsweb/na/nd-20261231de99563",
+          "https://www.fnn.jp/articles/-/1181144",
+          "https://www.fnn.jp/articles/-/1181141"
+        ]
+      },
+      {
+        "id": "c003",
+        "body_verified": true,
+        "facts_verified": true,
+        "in_window": true,
+        "newsworthy": true,
+        "source_urls": [
+          "https://news.web.nhk/newsweb/na/nd-20261231de99569"
+        ]
+      },
+      {
+        "id": "c015",
+        "body_verified": true,
+        "facts_verified": true,
+        "in_window": true,
+        "newsworthy": true,
+        "source_urls": [
+          "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
+        ]
+      },
+      {
+        "id": "c007",
+        "body_verified": true,
+        "facts_verified": true,
+        "in_window": true,
+        "newsworthy": true,
+        "source_urls": [
+          "https://news.web.nhk/newsweb/na/nd-20261230de99548"
+        ]
+      },
+      {
+        "id": "c040",
+        "body_verified": true,
+        "facts_verified": true,
+        "in_window": true,
+        "newsworthy": true,
+        "source_urls": [
+          "https://www.fnn.jp/articles/-/1181142"
+        ]
+      },
+      {
+        "id": "c044",
+        "body_verified": true,
+        "facts_verified": true,
+        "in_window": true,
+        "newsworthy": true,
+        "source_urls": [
+          "https://www.fnn.jp/articles/-/1180295"
+        ]
+      },
+      {
+        "id": "c002",
+        "body_verified": true,
+        "facts_verified": true,
+        "in_window": true,
+        "newsworthy": true,
+        "source_urls": [
+          "https://news.web.nhk/newsweb/na/nd-20261231de99599",
+          "https://www.watch.impress.co.jp/docs/news/2168741.html",
+          "https://k-tai.watch.impress.co.jp/docs/news/2168772.html"
+        ]
+      },
+      {
+        "id": "c039",
+        "body_verified": true,
+        "facts_verified": true,
+        "in_window": true,
+        "newsworthy": true,
+        "source_urls": [
+          "https://www.fnn.jp/articles/-/1181143"
+        ]
+      },
+      {
+        "id": "c012",
+        "body_verified": true,
+        "facts_verified": true,
+        "in_window": true,
+        "newsworthy": true,
+        "source_urls": [
+          "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
+        ]
+      },
+      {
+        "id": "c016",
+        "body_verified": true,
+        "facts_verified": true,
+        "in_window": true,
+        "newsworthy": true,
+        "source_urls": [
+          "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss"
+        ]
+      },
+      {
+        "id": "c011",
+        "body_verified": true,
+        "facts_verified": true,
+        "in_window": true,
+        "newsworthy": true,
+        "source_urls": [
+          "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss"
         ]
       }
     ],
-    "elapsed_seconds": 285,
+    "elapsed_seconds": 312,
     "discovery_complete": true,
     "coverage_gaps": [
-      "一次資料・各社記事全文の直接閲覧機能は未提供。完結した本文抜粋だけを採用。",
-      "FC・個人事業主固有の制度変更や、新しい主要AIモデルの提供開始は確認できず。",
-      "ストーカー制度の予算額・実施開始日、Claude収集物削除の詳細、大阪火災の人的被害は未確認。"
+      "主要な日本政治・マクロ経済、FC/個人事業主固有の新制度、AI新モデル一般提供の具体変化は本文で確認できず。",
+      "独立した記事全文や一次資料の直接取得機能は未提供。完結した抜粋のみ採用。",
+      "米議会の決議細目、Snapの設計疑惑細目、マツダ情報件数の曖昧な上限表現は不採用。"
     ],
-    "manuscript_characters": 3423,
+    "manuscript_characters": 3415,
     "research_passes": 3,
     "publisher_origins": [
       "NHK",
